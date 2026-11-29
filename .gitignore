@@ -1,0 +1,8 @@
+/reference/
+/local/
+CLAUDE.md
+AGENTS.md
+.claude/
+node_modules/
+dist/
+.DS_Store

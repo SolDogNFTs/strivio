@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795903456622,
+  "seed": 1,
+  "input": {
+    "url": "https://nupload.my/iframe/?url=https%3A%2F%2Fvoe.sx%2Fe%2Fiaiwgnewdl1f",
+    "label": "Nupload"
+  },
+  "requests": [],
+  "expect": [
+    {
+      "url": "https://voe.sx/e/iaiwgnewdl1f",
+      "label": "Nupload"
+    }
+  ]
+}

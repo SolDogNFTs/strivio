@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795902032944,
+  "seed": 1,
+  "input": {
+    "url": "https://www.dailymotion.com/video/xzzzzzzzzzz",
+    "label": "Dailymotion"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://geo.dailymotion.com/video/xzzzzzzzzzz.json?legacy=true&player-id=xtv3w&is_native_app=0&app=com.dailymotion.neon&client_type=website&section_type=player&component_style=_&parallelCalls=1&locale=en&dmV1st=a08ff49b-6f77-4632-a16c-43069c43a8c3&dmTs=1795902032&dmViewId=zq19i1floif0uejbw5i",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"error\":{\"more_info\":\"https://developer.dailymotion.com/api#error-codes\",\"code\":\"404\",\"message\":\"Can't find object video for `id' parameter\",\"type\":\"not_found\",\"error_data\":{\"reason\":\"object_not_found\",\"object_type\":\"video\",\"object_id\":\"xzzzzzzzzzz\",\"param\":\"id\"}},\"data_center\":\"ix7\",\"view_id\":\"zq19i1floif0uejbw5i\",\"access_id\":\"xzzzzzzzzzz\",\"is_password_protected\":false,\"embed_rules\":{\"can_bypass_playback_on_dm\":false,\"allow\":{\"user\":{\"embedder\":[],\"nativeapp\":[]},\"video\":{\"embedder\":[],\"nativeapp\":[]}},\"block\":{\"user\":{\"embedder\":[],\"nativeapp\":[]},\"video\":{\"embedder\":[],\"nativeapp\":[]}}},\"blocked\":{\"countries\":[],\"devices\":[]},\"advertising\":{\"ima\":{\"enable\":false}},\"id\":\"xyqjuo\",\"owner\":{\"id\":\"\",\"parent_id\":null,\"screenname\":\"\",\"url\":\"\",\"username\":\"\",\"avatars\":{\"60\":null},\"type\":\"ugc\",\"watermark_image_url\":null,\"watermark_link_url\":null,\"country\":null,\"created_time\":null}}"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

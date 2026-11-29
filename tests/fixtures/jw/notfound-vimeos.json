@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795898677583,
+  "seed": 1,
+  "input": {
+    "url": "https://vimeos.net/embed-zzzzzzzzzzzz.html",
+    "label": "Lamovie"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://vimeos.net/embed-zzzzzzzzzzzz.html",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "text": "<html><body style=\"width:100%;height:100%;padding:0;margin:0;\">\r\n<center>\r\n<div style=\"position: absolute;top:50%;width:100%;text-align:center;font: 15px Verdana;\">File is no longer available as it expired or has been deleted.</div>\r\n</center>\r\n\r\n<img src=\"/images2/player_blank.jpg\" style=\"position:absolute;width:100%;height:100%\" id=\"over\" onclick=\"document.getElementById('over').style.display = 'none';\">\r\n\r\n</body></html>"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

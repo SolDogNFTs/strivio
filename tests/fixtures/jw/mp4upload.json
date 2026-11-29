@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795898745030,
+  "seed": 1,
+  "input": {
+    "url": "https://www.mp4upload.com/embed-a2idwattiqed.html",
+    "label": "Mp4Upload",
+    "headers": {
+      "Referer": "https://latanime.org/"
+    }
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://www.mp4upload.com/embed-a2idwattiqed.html",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "text": "<HTML>\n<HEAD>\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-28834041-1\" type=\"7c97cfb3886378f58d643eee-text/javascript\"></script>\n<script type=\"7c97cfb3886378f58d643eee-text/javascript\">\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'UA-28834041-1');\n</script>\n    <link href=\"https://www.mp4upload.com/player/videojs/skins/nuevo/videojs.min.css\" rel=\"stylesheet\" type=\"text/css\" />\n    <script src=\"https://www.mp4upload.com/player/videojs/video.min.js\" type=\"7c97cfb3886378f58d643eee-text/javascript\"></script>\n    <script src=\"https://www.mp4upload.com/player/videojs/plugins/videojs.hotkeys.min.js\" type=\"7c97cfb3886378f58d643eee-text/javascript\"></script>\n    <script src=\"https://www.mp4upload.com/player/videojs/plugins/vast.vpaid.min.js\" type=\"7c97cfb3886378f58d643eee-text/javascript\"></script>\n    <script src=\"https://www.mp4upload.com/player/videojs/nuevo.min.js\" type=\"7c97cfb3886378f58d643eee-text/javascript\"></script>\n    <script src=\"https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js\" type=\"7c97cfb3886378f58d643eee-text/javascript\"></script>\n    <script src=\"https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1\" type=\"7c97cfb3886378f58d643eee-text/javascript\"></script>\n    <script src=\"https://www.mp4upload.com/player/videojs/plugins/videojs-chromecast.min.js\" type=\"7c97cfb3886378f58d643eee-text/javascript\"></script>\n  \n  <style>\n#overlayads { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 300px; height: 250px; background-color: transparent; opacity: 1; z-index: 9999; }  \n</style>\n<script data-cfasync=\"false\" async type=\"text/javascript\" src=\"//fj.cortahewt.com/r1pxFBUPkA2/136845\"></script>\n<script data-cfasync=\"false\" async type=\"text/javascript\" src=\"//cd.dirdumaigre.com/sofkvzXIf92Z/116810\"></script>\n<script data-cfasync=\"false\" src=\"https://sxlzbz.com/1/aa5545ca463f4d2e3bfcc5c61a317cd5\"></script>\n\n</HEAD>\n<BODY topmargin=0 leftmargin=0>\n \n\n\n\n<div id=\"overlayads\">\n        \n            <iframe id=\"aa1fa\" name=\"aa1fa\" src=\"\" frameborder=\"0\" scrolling=\"no\" MARGINWIDTH=0 MARGINHEIGHT=0 width=310 height=260></iframe>           \n        \n\n\n</div>\n\n\n<div class=\"media-parent\"><video id=\"player\" class=\"video-js vjs-fill responsive\" controls preload playsinline webkit-playsinline ></video></div>\n<script type=\"7c97cfb3886378f58d643eee-text/javascript\">\n         var player = videojs(\"player\", {}, function(){\n        player.src({\n            type: \"video/mp4\",\n            src: \"https://a3.mp4upload.com:183/d/xsxwg7fuz3b4quuon6sbwycjixhbjvmonzkjywqkwekd7jryo6uzmzd5vlnpr3pvv36zogvx/video.mp4\"           \n           });\n            if (\"https://a3.mp4upload.com/i/03171/a2idwattiqed.jpg\") {\n             player.poster(\"https://a3.mp4upload.com/i/03171/a2idwattiqed.jpg\");\n            }\n          });    \n         player.nuevo({ \n            title: \"\",\n            url: \"https://mp4upload.com/a2idwattiqed\",\n            embed: '<IFRAME SRC=\"https://mp4upload.com/embed-a2idwattiqed.html\" FRAMEBORDER=0 MARGINWIDTH=0 MARGINHEIGHT=0 SCROLLING=NO WIDTH=1920 HEIGHT=1080 allowfullscreen></IFRAME>',\n            buttonForward: true,\n            timetooltip: false,\n            logo: \"https://mp4upload.com/images/fhd.png\",\n            logoposition: \"RT\",\n            logomin: true,\n            video_id: \"a2idwattiqed\",\n            downloadButton: true,\n            resume: true,\n            contextMenu: false,\n         });   \n         player.chromecast({ button: \"controlbar\",overlayButton:false});\n         player.hotkeys({\n            volumeStep: 0.1,\n            seekStep: 5\n         });\n    //     player.vastAds ([{tagURL: \"\",id:\"x1\"}]);\n      player.on('downloadVideo', function(event,data){\n         window.open(\"https://mp4upload.com/a2idwattiqed\", \"_blank\");\n});   \n      </script>\n\n\n<script type=\"7c97cfb3886378f58d643eee-text/javascript\">\n    var player = videojs('player');\nplayer.on('ready', function() {\n  document.getElementById('overlayads').style.display = 'block';\n});\nplayer.on('play', function() {\n  document.getElementById('overlayads').style.display = 'none';\n  for(var a=document.getElementsByTagName(\"iframe\");a.length;)a[0].parentNode.removeChild(a[0]);\n});\nplayer.on('pause', function() {\n  document.getElementById('overlayads').style.display = 'block';\n});\n</script>\n\n<script src=\"/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js\" data-cf-settings=\"7c97cfb3886378f58d643eee-|49\" defer></script></BODY></HTML>\n"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://a3.mp4upload.com:183/d/xsxwg7fuz3b4quuon6sbwycjixhbjvmonzkjywqkwekd7jryo6uzmzd5vlnpr3pvv36zogvx/video.mp4",
+      "kind": "mp4",
+      "label": "Mp4Upload",
+      "headers": {
+        "Referer": "https://www.mp4upload.com/",
+        "Origin": "https://www.mp4upload.com"
+      }
+    }
+  ]
+}

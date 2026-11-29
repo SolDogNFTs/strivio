@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795902908423,
+  "seed": 1,
+  "input": {
+    "url": "https://upzur.com/embed-abcdefghijkl.html",
+    "label": "UpZur"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://upzur.com/embed-abcdefghijkl.html",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "text": "\n<!DOCTYPE html>\n<html id='embed_not_found'>\n<head>\n  <meta charset='utf-8'>\n  <title>File was deleted</title>\n  <meta name='viewport' content='width=device-width, initial-scale=1.0'>\n  <link rel='stylesheet' type='text/css' href='https://upzur.com/css/style_mega.css?v=1.2.5'/>\n</head>\n<body id='embed_not_found_body'>\n  <div id='embed_not_found_title'>File was deleted</div>\n</body>\n</html>\n"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

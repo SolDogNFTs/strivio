@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795901382367,
+  "seed": 1,
+  "input": {
+    "url": "https://byselapuix.com/e/zzzzzzzzzzzz",
+    "label": "Filemoon"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://byselapuix.com/api/videos/zzzzzzzzzzzz/embed/details",
+      "status": 404,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"error\":\"video record missing: video not found\"}\n"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

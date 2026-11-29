@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.turbovio",
+  "name": "Turbovio",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["turboembed.com"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["turboembed.com"]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.hexload",
+  "name": "Hexload",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["hexload.com"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["hexload.com"]
+}

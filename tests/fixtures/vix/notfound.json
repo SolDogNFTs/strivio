@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795901540859,
+  "seed": 1,
+  "input": {
+    "url": "https://vixsrc.to/movie/99999999",
+    "label": "VixSrc"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://vixsrc.to/api/movie/99999999",
+      "status": 404,
+      "headers": {
+        "content-length": "39",
+        "content-type": "application/json"
+      },
+      "text": "{\n    \"message\": \"\"\n}"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

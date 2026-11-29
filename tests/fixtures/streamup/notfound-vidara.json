@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795901619598,
+  "seed": 1,
+  "input": {
+    "url": "https://vidara.to/e/zzzzzzzz",
+    "label": "Vidara"
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://vidara.to/api/stream",
+      "body": "{\"filecode\":\"zzzzzzzz\",\"device\":\"web\"}",
+      "status": 404,
+      "headers": {
+        "content-length": "28",
+        "content-type": "text/plain; charset=utf-8"
+      },
+      "setCookies": [
+        "__ddg8_=REDACTED_2; Domain=.vidara.to; Path=/; Expires=Sat, 28-Nov-2026 21:53:39 GMT",
+        "__ddg10_=REDACTED_4; Domain=.vidara.to; Path=/; Expires=Sat, 28-Nov-2026 21:53:39 GMT",
+        "__ddg9_=REDACTED_3; Domain=.vidara.to; Path=/; Expires=Sat, 28-Nov-2026 21:53:39 GMT",
+        "__ddg1_=REDACTED_1; Domain=.vidara.to; HttpOnly; Path=/; Expires=Sun, 28-Nov-2027 21:33:39 GMT"
+      ],
+      "text": "{\"error\":\"Video not found\"}\n"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

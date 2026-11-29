@@ -1,0 +1,50 @@
+{
+  "id": "dev.strivio.extractor.mixdrop",
+  "name": "MixDrop",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": [
+      "m1xdrop.bz",
+      "m1xdrop.net",
+      "miiixdrop.net",
+      "miixdrop.net",
+      "mixdroop.bz",
+      "mixdrop.ag",
+      "mixdrop.bz",
+      "mixdrop.ch",
+      "mixdrop.club",
+      "mixdrop.co",
+      "mixdrop.cv",
+      "mixdrop.si",
+      "mixdrop.to",
+      "mixdrop.top",
+      "mixdrop.vip",
+      "mxdrop.click",
+      "mxdrop.to"
+    ],
+    "eval": false,
+    "browser": false
+  },
+  "handles": [
+    "m1xdrop.bz",
+    "m1xdrop.net",
+    "miiixdrop.net",
+    "miixdrop.net",
+    "mixdroop.bz",
+    "mixdrop.ag",
+    "mixdrop.bz",
+    "mixdrop.ch",
+    "mixdrop.club",
+    "mixdrop.co",
+    "mixdrop.cv",
+    "mixdrop.si",
+    "mixdrop.to",
+    "mixdrop.top",
+    "mixdrop.vip",
+    "mxdrop.click",
+    "mxdrop.to"
+  ]
+}

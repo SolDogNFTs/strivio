@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795901581998,
+  "seed": 1,
+  "input": {
+    "url": "https://rpmvid.com/#zzzzzz",
+    "label": "Rpmvid"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://rpmvid.com/api/public/resolve?file1=zzzzzz",
+      "status": 404,
+      "headers": {
+        "content-length": "32",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"ok\":false,\"error\":\"not found\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://rpmvid.com/api/v1/video?id=zzzzzz&w=1920&h=1080&r=",
+      "status": 404,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "text": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /api/v1/video</pre>\n</body>\n</html>\n"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

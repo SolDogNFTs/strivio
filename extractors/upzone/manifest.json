@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.upzone",
+  "name": "Upzone",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["upzone.cc"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["upzone.cc"]
+}

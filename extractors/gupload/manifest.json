@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.gupload",
+  "name": "Gupload",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["gupload.site"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["gupload.site"]
+}

@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795902124650,
+  "seed": 1,
+  "input": {
+    "url": "https://my.mail.ru/video/embed/123",
+    "label": "MailRu"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://my.mail.ru/+/video/meta/123?ext=1&_=1795902124650",
+      "status": 404,
+      "headers": {
+        "content-length": "70",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"error\":\"video_not_found\",\"error_description\":\"Video 123 not found\"}\n"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.mailru",
+  "name": "Mail.ru",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["my.mail.ru"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["my.mail.ru"]
+}

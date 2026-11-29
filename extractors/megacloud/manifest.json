@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.megacloud",
+  "name": "Megacloud",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["megacloud.blog"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["megacloud.blog"]
+}

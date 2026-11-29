@@ -1,0 +1,15 @@
+{
+  "id": "dev.strivio.extractor.nekostream",
+  "name": "Nekostream",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["megaplay.buzz", "vidtube.site", "vidwish.live"],
+    "eval": false,
+    "browser": false
+  },
+  "config": { "mirrorHost": "megap.mikora.top", "proxyHost": "yoot.akirax.buzz" },
+  "handles": ["megaplay.buzz", "vidtube.site", "vidwish.live"]
+}

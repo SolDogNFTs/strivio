@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.okru",
+  "name": "OK.ru",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["ok.ru"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["ok.ru", "m.ok.ru"]
+}

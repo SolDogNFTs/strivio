@@ -1,0 +1,26 @@
+{
+  "name": "strivio",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24.15"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.tools.json",
+    "knip": "knip",
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "build": "node tools/build.ts",
+    "publish-index": "node tools/publish.ts",
+    "record": "node tools/record.ts",
+    "health": "node tools/health.ts"
+  },
+  "devDependencies": {
+    "@types/jsdom": "30.0.0",
+    "@types/node": "24.19.4",
+    "esbuild": "0.28.2",
+    "jsdom": "31.0.1",
+    "knip": "6.49.0",
+    "typescript": "7.0.2"
+  }
+}

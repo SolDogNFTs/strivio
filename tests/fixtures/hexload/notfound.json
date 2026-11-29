@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795902030544,
+  "seed": 1,
+  "input": {
+    "url": "https://hexload.com/embed-zzzzzzzzzzzz",
+    "label": "Hexload"
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://hexload.com/download",
+      "body": "op=download3&id=zzzzzzzzzzzz&ajax=1&method_free=1&dataType=json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"status\":404,\"server_time\":\"2026-11-28 22:40:31\",\"msg\":\"No such file\"}"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

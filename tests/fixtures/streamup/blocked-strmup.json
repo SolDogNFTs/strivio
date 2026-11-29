@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795901620276,
+  "seed": 1,
+  "input": {
+    "url": "https://strmup.to/v/zzzzzzzz",
+    "label": "StreamUp"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://strmup.to/ajax/stream?filecode=zzzzzzzz",
+      "status": 200,
+      "headers": {
+        "content-length": "500",
+        "content-type": "text/html; charset=utf-8"
+      },
+      "setCookies": [
+        "sid=REDACTED_1; path=/; domain=.strmup.to; expires=Fri, 17 Dec 2094 00:47:47 GMT; max-age=2147483647; secure; HttpOnly"
+      ],
+      "text": "<html><head><title>Loading...</title></head><body><script type='text/javascript'>window.location.replace('https://strmup.to/ajax/stream?ch=1&filecode=zzzzzzzz&js=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJKb2tlbiIsImV4cCI6MTc5NTkwODgyMCwiaWF0IjoxNzk1OTAxNjIwLCJpc3MiOiJKb2tlbiIsImpzIjoxLCJqdGkiOiIzM201NjBpNTFpb3VjM2o0cjQzMGpwYzEiLCJuYmYiOjE3OTU5MDE2MjAsInRzIjoxNzk1OTAxNjIwNjI3NDM4fQ.b_tp1UESOrXhO3v_dJFf8zAD6VNjFkGEM612U4qM5z8&sid=REDACTED_1');</script></body></html>"
+    }
+  ],
+  "expect": {
+    "error": "blocked"
+  }
+}

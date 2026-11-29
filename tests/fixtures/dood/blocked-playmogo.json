@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-29",
+  "now": 1795955813129,
+  "seed": 1,
+  "input": {
+    "url": "https://playmogo.com/e/tfh8sfc4ak3a",
+    "label": "Playmogo",
+    "headers": {
+      "Referer": "https://latanime.org/"
+    }
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://playmogo.com/e/tfh8sfc4ak3a",
+      "status": 403,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "text": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-XaGZHIzizsRptb1ShEUYGB&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"XaGZHIzizsRptb1ShEUYGB\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'S2y4mfHSrUCnfbxPGGQKOi0tcdSuLeXDUxuKcCSvuyA-1795955813-1.2.1.1-vUfpnQq7q.Mq8FccVAkwij2BVqBHUagIE9VTRjOy4kNjilFlfRdKQ3O2Aeu7PFc5',cITimeS: '1795955813',cN: 'XaGZHIzizsRptb1ShEUYGB',cRay: 'a621a91b99cc07d4',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/e/tfh8sfc4ak3a?__cf_chl_tk=53lDSHYSpCmxPAoksU4i0.QAhuU_D5KRor4gJoOKR70-1795955813-1.0.1.1-ywTMaEQkBIKX09lYHhVKezz4hMCBKvYoNsXuvWZWVuk\",cvId: '3',cZone: 'playmogo.com',fa:\"/e/tfh8sfc4ak3a?__cf_chl_f_tk=53lDSHYSpCmxPAoksU4i0.QAhuU_D5KRor4gJoOKR70-1795955813-1.0.1.1-ywTMaEQkBIKX09lYHhVKezz4hMCBKvYoNsXuvWZWVuk\",md: '78s4uqbGsZoBkL5MlTCDrY2QAoMPaI57SJy7sl6qIYU-1795955813-1.2.1.1-Cb6YgBubUxsBcA9tDx_de0pvaXkw0yHjP5dwfuKZhp5O0mZnTBRfZPD4vg37kQqZUCI_9rsh7N9hHpjUy4L6W4huASE8WIn1c_OWgdzYsUr5MgIZ2Og1kRQOxnHvpW2N9dwhxj4lT8C8B7uy43obCiTN4StArQDGFoZBTZBg.2nwJ3N3ORVZ.6tMwLBepKE_hnA0OB2ezhYfX.FPsIuBDgTETo_TP4ESib20ieSMjL1Xc.sMUPVTPJlNPlR_J0b9Q0l2KGBzBbRx6NIhumOMs.dp3k2bMekbiP_f_Te6G2eqXWqi4qbB4TniJGMVaAJNz5.ORht_nIw6bBEQiQQVYRxiCMFIE27JRoBLl_obHs3pm3lqqYe2XqhM.sjaLWK3PXbGbsi0kPwQ6.TAcZW006EbHUMAfHz5Hy16.VMaUEKbR.WXdkGuZQlZquS8Uum8.5pgCcY3FC_u_IfjA.u9rKZjAtGZJmgzUBKTvFNz9.0I7kHzrfxM.e0zwVT4UEGpvRHQicydtpd6HAAjyCzWOgDywaUMKteZWwGJbZP0a0VLcYKVCv0JBXRyq.pnk9Ywat1R5KyEBzqjsE1fWV23.uXk9M3J9Bxxps2A.Qk8F2moFtbbT2RMYz_zuLGz2r4Xv2jXeF.hXCAxZU24lSg3j89KbpGNMVBJrRw0rZenEmcLBwjLqaUn_Q230vHGcTfY__354JMDs.GCF8erjDsiDBVL2xWFl2oZL72L8zh1BYgwau.zKhKxzLl1.JS4FbE6PmY4x2ujte5Ii4c2DzmhbFkUuCAzvC4FBCvnoJ5DGkyub0tZFIsCN6Vp0ycCQVDbQi0EfFoD4pfUCXUxKB3.04wke1NeiPjnf6IQGdj8iEiyAjLjTQRDBloeoAbNc1cuVMZlDRo259BT7Bq1lVnFtDiX8j8bmNSpbrxzetU6.JhsguPKLAk8PZUb8oiLNibWa5h0g5AVsVRSVV7un3pubF3MQLfEjW4PH_p8laFFISxmlZ.BGmm8l9y_aJ2eER.OgYHlkOMlfRZPHmwaSLIX80jlPoJ2NmQxrShiiLovptpBUvZ8lyEHvQt.KNbuH0olTbjTwyRc5fQMoVl26gJEyrhGYyK9g3Ouih9KutoL_I4.V3SUh0jzlszqZgfiCuSIpXRFcpNFzuM0qTCJ9crClUY0eHcyoji1O3Sv8TEcUrwim.Wt_I4W67.1JrSXNPV3',mdrd: 'WWBxmVBz1CZzPDDMS0_yDjFC2MoO_QaXaOt6GS..hU0-1795955813-1.2.1.1-S.l2f4vEsmTL94FED2gSv3r2PjZWtD93xN_3RZ.23M_sVp27kd8.npOMTv.5gaDLKduwOeXNhW6kEt_PDuBD6kCV_CPgoosYUbW0DYB5g3vLN3UOvs2HRMiHAiLMAvvv6yItdZT7vSqi_KXcwTeY.qU0LfMAtdse21f7Tig35yBMZ8GIiDyupApoAR1JEj4_N8g7CQA2GBTEk3GtwsbiuTz6_r28.SFDfhN07iStNCxAABEcEMFNryhiTYrZDD8xkccPY_tGcXsXwepFrtsI5fZataghS5Qyqk6vHooEgv.qn_EGKr4tn3awMpl6IBfnzbm_aMxzGUv0Dc_oUv88tSPEvPi1.oyq_hDJprH_3aKSRKLvrAAeUPjJMWli_gYu95ARKGTS3SrNsHDLk3kpjaepL32eUe2PHL9J2wN.pZSgpMt8gNzYIvac7rXDUDwwFDcSAzWM1CMReAzNAJZgMg',};var a = document.createElement('script');a.nonce = 'XaGZHIzizsRptb1ShEUYGB';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a621a91b99cc07d4';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/e/tfh8sfc4ak3a?__cf_chl_rt_tk=53lDSHYSpCmxPAoksU4i0.QAhuU_D5KRor4gJoOKR70-1795955813-1.0.1.1-ywTMaEQkBIKX09lYHhVKezz4hMCBKvYoNsXuvWZWVuk\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>"
+    }
+  ],
+  "browser": [
+    {
+      "url": "https://playmogo.com/e/tfh8sfc4ak3a",
+      "waitForSelector": "video, iframe",
+      "finalUrl": "https://playmogo.com/e/tfh8sfc4ak3a",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    }
+  ],
+  "expect": {
+    "error": "blocked"
+  }
+}

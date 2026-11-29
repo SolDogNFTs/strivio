@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.vidsonic",
+  "name": "Vidsonic",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["vidsonic.net"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["vidsonic.net"]
+}

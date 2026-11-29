@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.nuupload",
+  "name": "Nuupload",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["ap.nupload.me", "nupload.me", "nupload.my", "nupload.top"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["ap.nupload.me", "nupload.me", "nupload.my", "nupload.top"]
+}

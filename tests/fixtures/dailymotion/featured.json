@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795902032200,
+  "seed": 1,
+  "input": {
+    "url": "https://www.dailymotion.com/video/xc0j3yq",
+    "label": "Dailymotion"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://geo.dailymotion.com/video/xc0j3yq.json?legacy=true&player-id=xtv3w&is_native_app=0&app=com.dailymotion.neon&client_type=website&section_type=player&component_style=_&parallelCalls=1&locale=en&dmV1st=a08ff49b-6f77-4632-a16c-43069c43a8c3&dmTs=1795902032&dmViewId=zq19i1floif0uejbw5i",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"url\":\"https://www.dailymotion.com/video/xc0j3yq\",\"filmstrip_url\":\"https://s2.dmcdn.net/k/hJKhI1h2Qm9b1rPBi\",\"protected_delivery\":false,\"aspect_ratio\":0.5625,\"country\":\"FR\",\"created_time\":1795794746,\"custom_classification\":[],\"description\":\"\",\"detected_language\":\"fr\",\"duration\":72,\"explicit\":false,\"has_paid_partnership\":false,\"id\":\"xc0j3yq\",\"is_created_for_kids\":false,\"language\":\"fr\",\"media_type\":\"video\",\"partner\":true,\"live_show_viewers\":false,\"seeker_url\":\"https://s1.dmcdn.net/n/hJKhI1h2Qm9GEvDF3\",\"stream_altered_with_ai\":false,\"stream_formats\":{\"380\":\"fMP4\",\"480\":\"fMP4\",\"720\":\"fMP4\",\"1080\":\"fMP4\"},\"tags\":[],\"title\":\"Fous rires, idées en pagaille et moments qu’on n’oubliera pas, le best of de DayOne est là 🔥\",\"verified\":true,\"mode\":\"vod\",\"private\":false,\"data_center\":\"ix7\",\"view_id\":\"zq19i1floif0uejbw5i\",\"access_id\":\"xc0j3yq\",\"is_password_protected\":false,\"embed_rules\":{\"can_bypass_playback_on_dm\":true,\"allow\":{\"user\":{\"embedder\":[],\"nativeapp\":[]},\"video\":{\"embedder\":[],\"nativeapp\":[]}},\"block\":{\"user\":{\"embedder\":[\"sekai.one\"],\"nativeapp\":[]},\"video\":{\"embedder\":[],\"nativeapp\":[]}}},\"blocked\":{\"countries\":[],\"devices\":[]},\"channel_id\":0,\"video_class\":\"official\",\"advertising\":{\"ima\":{\"enable\":false}},\"thumbnails\":{\"60\":\"https://s2.dmcdn.net/v/hJKhI1h2Qm9Kmj2h6/x60\",\"120\":\"https://s2.dmcdn.net/v/hJKhI1h2Qm90X4TRz/x120\",\"180\":\"https://s1.dmcdn.net/v/hJKhI1h2Qm9BO4FCZ/x180\",\"240\":\"https://s2.dmcdn.net/v/hJKhI1h2Qm9qez-Nl/x240\",\"360\":\"https://s1.dmcdn.net/v/hJKhI1h2Qm9Yr-0e8/x360\",\"480\":\"https://s1.dmcdn.net/v/hJKhI1h2Qm9QFzSDR/x480\",\"720\":\"https://s2.dmcdn.net/v/hJKhI1h2Qm9lyHAlY/x720\",\"1080\":\"https://s1.dmcdn.net/v/hJKhI1h2Qm9sTuItQ/x1080\"},\"first_frames\":{\"60\":\"https://s1.dmcdn.net/1/hJKhI1h2Qm9FDbBQA/108x60f\",\"120\":\"https://s1.dmcdn.net/1/hJKhI1h2Qm9wKLrYl/216x120f\",\"180\":\"https://s1.dmcdn.net/1/hJKhI1h2Qm9qXZn-X/320x180f\",\"240\":\"https://s1.dmcdn.net/1/hJKhI1h2Qm9kHRPsJ/428x240f\",\"360\":\"https://s1.dmcdn.net/1/hJKhI1h2Qm9Rsq71e/640x360f\",\"480\":\"https://s1.dmcdn.net/1/hJKhI1h2Qm9FBStUE/856x480f\",\"720\":\"https://s1.dmcdn.net/1/hJKhI1h2Qm9CWbhSC/1280x720f\",\"1080\":\"https://s2.dmcdn.net/1/hJKhI1h2Qm9cGDPCU/1920x1080f\"},\"owner\":{\"id\":\"x43py0\",\"parent_id\":null,\"screenname\":\"Dailymotion\",\"url\":\"https://www.dailymotion.com/dailymotion\",\"username\":\"dailymotion\",\"avatars\":{\"60\":\"https://s1.dmcdn.net/u/QIeO1h2QTG9d83Sc/60x60\"},\"type\":\"vpartner\",\"watermark_image_url\":\"https://s2.dmcdn.net/w/QIeO1h2QTGQrT8Na\",\"watermark_link_url\":\"https://www.dailymotion.com/dailymotion\",\"country\":\"FR\",\"created_time\":1179315946},\"watermark\":{\"image_url\":null,\"link_url\":null},\"qualities\":{\"auto\":[{\"type\":\"application/x-mpegURL\",\"url\":\"https://cdndirector.dailymotion.com/cdn/manifest/video/xc0j3yq.m3u8?sec=7DovkVio9OJAQveBCWh64T3TeM6imWPd-PRsu2UEOVH-Syx6mOWcR0f555tA6nqV6QGB79n_VSYr2Nz-HjxX2GmyrLfshiRhPP2Puqr6yAw&dmTs=&dmV1st=a08ff49b-6f77-4632-a16c-43069c43a8c3\"}]},\"reporting\":{\"enable\":true,\"tracking\":{\"history\":\"https://www.dailymotion.com/history/log/user/dailymotion/video/xc0j3yq?action=start&dmTs=&dmV1st=a08ff49b-6f77-4632-a16c-43069c43a8c3\",\"history@80%|10m\":\"https://www.dailymotion.com/history/log/user/dailymotion/video/xc0j3yq?action=complete&dmTs=&dmV1st=a08ff49b-6f77-4632-a16c-43069c43a8c3\",\"internal\":\"https://www.dailymotion.com/logger/video/access/xc0j3yq?session_id=&referer=&country=LB&user_agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F142.0.0.0+Safari%2F537.36&channel_id=&class=official&mode=vod&visitor_embedder=&src_ref=&client_embedder=com.dailymotion.neon&video_id=726485714&v1st=a08ff49b-6f77-4632-a16c-43069c43a8c3&pid=6615d06b557b38&visitor_referer=&view_id=zq19i1floif0uejbw5i&traffic_segment=&bot_risk_score=-1&owner_id=6892056&parent_id=&blog_key=&user_id=&key=fwagkwj2di1fiuo17tp8n6o&v=6b0b7460&i=b9b1d32b&h=fa8cc45ad37aae6c57bbf2da5cbdc677\"},\"ias\":{\"anid\":\"923995\",\"partner\":\"dailymotion\"}},\"sharing\":[{\"service\":\"embed\",\"url\":\"https://www.dailymotion.com/video/xc0j3yq#tab_embed\"},{\"service\":\"permalink\",\"url\":\"https://dai.ly/xc0j3yq\"},{\"service\":\"facebook\",\"url\":\"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.dailymotion.com%2Fvideo%2Fxc0j3yq\"},{\"service\":\"twitter\",\"url\":\"https://twitter.com/intent/tweet?text=Fous+rires%2C+id%C3%A9es+en+pagaille+et+moments+qu%E2%80%99on+n%E2%80%99oubliera+pas%2C+le+best+of+de+Day+-&url=https%3A%2F%2Fwww.dailymotion.com%2Fvideo%2Fxc0j3yq&via=Dailymotion&hashtags=\"}],\"stream_type\":\"recorded\",\"subtitles\":{\"enable\":false,\"data\":[]},\"info\":{\"enable\":true},\"consent\":{},\"chapters_url\":null,\"dynamic_thumbnail_url\":\"https://www.dailymotion.com/cdn/H264-848x480/video/xc0j3yq.pmp4?sec=AIxcLEY5DN0zJexZ9RkS8X-Hr-vJQsxPZ57c6QXcEFI8PU_6lZJJlvPL6Ys5otSzyYWWxt1Xxj0BtOgJL2MUTPa0ssbT5B_2AC120dRUzlSoVUBCelGg9e5a3S1G-5fr&preview=1\"}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://cdndirector.dailymotion.com/cdn/manifest/video/xc0j3yq.m3u8?sec=7DovkVio9OJAQveBCWh64T3TeM6imWPd-PRsu2UEOVH-Syx6mOWcR0f555tA6nqV6QGB79n_VSYr2Nz-HjxX2GmyrLfshiRhPP2Puqr6yAw&dmTs=&dmV1st=a08ff49b-6f77-4632-a16c-43069c43a8c3",
+      "kind": "hls",
+      "label": "Dailymotion",
+      "headers": {
+        "Referer": "https://geo.dailymotion.com/"
+      }
+    }
+  ]
+}

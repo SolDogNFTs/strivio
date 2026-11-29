@@ -1,0 +1,10 @@
+{
+  "id": "dev.strivio.extractor.videoapp",
+  "name": "Videoapp",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": { "hosts": ["videoapp.zip"], "eval": false, "browser": false },
+  "handles": ["videoapp.zip"]
+}

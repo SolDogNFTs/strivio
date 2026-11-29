@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.gxplayer",
+  "name": "GxPlayer",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["watch.gxplayer.xyz"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["watch.gxplayer.xyz"]
+}

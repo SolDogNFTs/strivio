@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795902929306,
+  "seed": 1,
+  "input": {
+    "url": "https://pixeldrain.com/u/ExkhFTyB?embed",
+    "label": "PDrain"
+  },
+  "requests": [],
+  "expect": [
+    {
+      "url": "https://pixeldrain.com/api/file/ExkhFTyB",
+      "kind": "mp4",
+      "label": "PDrain",
+      "headers": {
+        "Referer": "https://pixeldrain.com/u/ExkhFTyB?embed",
+        "Origin": "https://pixeldrain.com"
+      }
+    }
+  ]
+}

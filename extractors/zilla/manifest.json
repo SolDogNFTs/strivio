@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.zilla",
+  "name": "Zilla",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": [],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["player.zilla-networks.com"]
+}

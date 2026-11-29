@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-29",
+  "now": 1795955713525,
+  "seed": 1,
+  "input": {
+    "url": "https://videoapp.zip/e/movie/999999999",
+    "label": "Videoapp"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://videoapp.zip/e/movie/999999999",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "text": "<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><link rel=\"icon\" href=\"/favicon.ico\" sizes=\"any\"><title>No disponible</title><style>body{margin:0;height:100vh;display:grid;place-items:center;background:#070014;color:#fff;font-family:system-ui;text-align:center}.box{max-width:420px;padding:24px;opacity:.92}</style></head><body><div class=\"box\"><h2>Contenido no disponible</h2><p>El enlace del reproductor no es válido o ya no está disponible.</p></div></body></html>"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

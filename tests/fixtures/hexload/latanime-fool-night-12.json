@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795902029809,
+  "seed": 1,
+  "input": {
+    "url": "https://hexload.com/embed-1cwqy36a5ys2",
+    "label": "Hexload"
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://hexload.com/download",
+      "body": "op=download3&id=1cwqy36a5ys2&ajax=1&method_free=1&dataType=json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"status\":200,\"msg\":\"OK\",\"server_time\":\"2026-11-28 22:40:30\",\"result\":{\"size\":234108188,\"md5\":\"3UZCbxV38xlPfTISQc+slA\",\"file_name\":\"Fool12.mp4\",\"image_url\":\"https://ynll3vo5a4qr.drewimplemnt.top/i/01438/1cwqy36a5ys2.jpg\",\"folder\":null,\"thumb_url\":\"https://ynll3vo5a4qr.drewimplemnt.top/i/01438/1cwqy36a5ys2_t.jpg\",\"url\":\"https://ynll3vo5a4qr.drewimplemnt.top/d/gkzpundko7hvw4m6jkvin6kt3vlfregrfymhn75yhxify3fptqdkimo33h7uymuwj2mhqyht/Fool12.mp4\",\"content_type\":\"video/mp4\"}}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://ynll3vo5a4qr.drewimplemnt.top/d/gkzpundko7hvw4m6jkvin6kt3vlfregrfymhn75yhxify3fptqdkimo33h7uymuwj2mhqyht/Fool12.mp4",
+      "kind": "mp4",
+      "label": "Hexload"
+    }
+  ]
+}

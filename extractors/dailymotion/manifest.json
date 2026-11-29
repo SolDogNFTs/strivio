@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.dailymotion",
+  "name": "Dailymotion",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["geo.dailymotion.com"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["dai.ly", "dailymotion.com", "geo.dailymotion.com", "www.dailymotion.com"]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "dev.strivio.extractor.closeload",
+  "name": "Closeload",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["closeload.top", "ridorapid.closeload.top"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["closeload.top", "ridorapid.closeload.top"],
+  "config": { "referer": "https://ridomovies.su/" }
+}

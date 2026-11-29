@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-29",
+  "health": true,
+  "now": 1795955615544,
+  "seed": 1,
+  "input": {
+    "url": "https://turboembed.com/5vxo",
+    "label": "Turbovio"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://turboembed.com/api/stream?s=5vxo",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"data\":{\"title\":\"S01E01-Dr. Le Quack Amnesia Specialist [1080p].mkv\",\"poster\":\"https://turboembed.com/img/kxjavdis/w2a5a/poster.jpg\",\"ads_default\":{\"status\":0},\"ads_onload\":[{\"type\":\"direct_link\",\"code\":\"https://heroagigo.com/s/OTA3bB4qO5148jRb\",\"time\":0},{\"type\":\"direct_link\",\"code\":\"https://heroagigo.com/s/5tLYOa5Vm0plgro3\",\"time\":0}],\"settings\":{\"allow_adblock\":true},\"download\":true,\"slide\":null,\"subtitles\":[],\"player_ui\":{\"main_color\":\"#2563eb\",\"controlbar_icons\":\"#ffffff\",\"show_title\":false,\"logo\":{\"url\":\"\",\"target_url\":\"\",\"position\":\"hidden\"},\"font_family\":\"sans\",\"poster_shade\":true,\"badge\":{\"mode\":\"default\",\"text\":\"\",\"icon_url\":\"\",\"target_url\":\"\"}}}}\n"
+    },
+    {
+      "method": "GET",
+      "url": "https://turboembed.com/api/stream/tracking?c=1e3ac1601db6083e6a740b7141d35c6f",
+      "status": 204,
+      "headers": {
+        "x-tracking": "ded405ccfed8ce2865a554c9c46c5813a9f0196a52da659c7c95120fea9622edb61761f6eff71631b28b15fa07b1c16b440e944b53788c3282abe2fa0ac9e5ec037349ce6960add10202d4853df71dd493a4454d4dea7c104fd0f7f31783fdac2a8bbb7bb084f258a842c0ccdf6c85adae2f1fc4f5a4917f05fe3106a5d886d4172429614ec0b22228466ca9e171f646aff9bc909d80211196e67a2279d2885604882b0e7437669c7e13f8fba2e94368f8888931cab1245d0135dbbd8f8bece4efcb25269eaca022b1aba1a8c0b6dc5e7cba9dce0062331a9517645582b49a09d217d78113754ed6869913a7a55571a84ab49a91cf659e7f66fbb264193952852e096aeb8f604624c4630923e1876b1e0eeffe9a950b40392bcecf32d44e2de643005aaee97bdce34801db075000992bd168458d41ea6346f524cf05059e58613e120662f8b866d7114402789d7332338a85095481276592bc1c78a344f2cd7c9fa55ac58f6fd9ac295b56cb50c34874ac41136bd584c90a701d841a76c43103b7f65a29bd282c474a2e71f1e7c08d49dbdfb5ca486ba6e7607f1d471726084bd508b32c9cac01d10f91f51ab3cc73ff957cb98b7b6b9d3b927dd695a4b1ddcd213db217d1b6bd64563c1386611c030e81da463c4498cdf70a323162163f6e9bce4f6f02b5fdaca11bac54e7f0f1b4bd6c99d336927ef7789221e127e4efd8e64045b9d8d8886743e717d3dc19d5106b26c81477b13df479c6d3485ad0241ca47c1a1c1c81720f6305652110e5f7c552697baf51271d238c0a285f0797b51c490738a4525e7d55b60820d44fa6550c08381ddff3519216b4f1b243392d67a8c396c29e3e7b56cc5bdfbefb3a9ee9dedf57a198e01308f82a0eede01a6690e6b6ea80d7f440351e69d128e002bfcf77c5993a9ab8271af241bdf760a0c1118d456f8ff62268d7546b32484467b16470b0554088752ae61d34b18c46710eb26c8c690df55bcd331907678b04cccd3abadd1d146ade37cefaa8e41995852625fd26860bac07b7d3273f043d1956c597795d7f081f34365da3105fdc8ca244e551ded4054e6197ecd0d38f5986b09d3f6593359f90a16ff95e32890385153f11d349"
+      },
+      "text": ""
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://turboembed.com/e/1795977216/IhbNbDh0Im1EEF5G5Kk0bA/kxjavdis/play-tt/w2a5a/master.txt",
+      "kind": "hls",
+      "label": "Turbovio",
+      "headers": {
+        "Referer": "https://turboembed.com/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795902122554,
+  "seed": 1,
+  "input": {
+    "url": "https://my.mail.ru/video/embed/-13136393698017018",
+    "label": "MailRu"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://my.mail.ru/+/video/meta/-13136393698017018?ext=1&_=1795902122554",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "setCookies": [
+        "video_key=REDACTED_1; Path=/; Domain=.my.mail.ru; Expires=Sun, 29 Nov 2026 21:42:04 GMT; Secure; SameSite=None"
+      ],
+      "text": "{\"version\":3, \"service\":\"mail\", \"provider\":\"ugc\", \"author\":{\"email\":\"gotivim.mm\", \"name\":\"gotivim.mm\", \"profile\":\"/community/gotivim.mm/\"}, \"meta\":{\"id\":\"-13136393698017018\", \"title\":\"Ароматный крем-суп из шампиньонов  [Мужская Кулинария]\", \"externalId\":\"community/gotivim.mm/_groupvideo/262\", \"itemId\":262, \"accId\":61781974, \"poster\":\"//filed10-12.my.mail.ru/pic?url=http%3A%2F%2Fmy.mail.ru%2F%2B%2Fvideo%2Furl%2Fsc01%2F-13136393698017018&sigt=a66dcd7fb3571d53da7e2054ec2d7c41&ts=1795905724\", \"url\":\"//my.mail.ru/community/gotivim.mm/video/_groupvideo/262.html\", \"duration\":94, \"timestamp\":1491828577, \"viewsCount\":613}, \"cluster\":{\"id\":0, \"name\":\"\"}, \"videos\":[{\"key\":\"1080p\", \"url\":\"//cdn64.my.mail.ru/hv/61781974.mp4?slave[]=s%3Ahttp%3A%2F%2F10.146.243.13%3A9090%2Fvideo%2F61781974-hv&p=f&video_key=REDACTED_1&expire_at=1795914000&touch=1491828595&reg=402&sign=REDACTED_2\", \"seekSchema\":3}, {\"key\":\"360p\", \"url\":\"//cdn64.my.mail.ru/v/61781974.mp4?slave[]=s%3Ahttp%3A%2F%2F10.146.243.13%3A9090%2Fvideo%2F61781974-v&p=f&video_key=REDACTED_1&expire_at=1795914000&touch=1491828595&reg=402&sign=REDACTED_3\", \"seekSchema\":3}], \"flags\":19459, \"encoding\":true, \"targetParent\":false, \"isChannel\":false, \"isCommunity\":true, \"isPrivate\":false, \"skipAd\":false, \"skipOverlay\":false, \"adSlot\":null, \"relatedHost\":null, \"backscreenCounter\":null, \"sitezone\":null, \"spAccess\":null, \"region\":402, \"multiOverlay\":3, \"overlayTime\":10, \"admanUrl\":\"//ad.mail.ru/static/admanhtml/2.1.66/rbadman-html5.min.js\", \"savePoint\":0}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://cdn64.my.mail.ru/hv/61781974.mp4?slave[]=s%3Ahttp%3A%2F%2F10.146.243.13%3A9090%2Fvideo%2F61781974-hv&p=f&video_key=REDACTED_1&expire_at=1795914000&touch=1491828595&reg=402&sign=REDACTED_2",
+      "kind": "mp4",
+      "label": "MailRu",
+      "height": 1080
+    },
+    {
+      "url": "https://cdn64.my.mail.ru/v/61781974.mp4?slave[]=s%3Ahttp%3A%2F%2F10.146.243.13%3A9090%2Fvideo%2F61781974-v&p=f&video_key=REDACTED_1&expire_at=1795914000&touch=1491828595&reg=402&sign=REDACTED_3",
+      "kind": "mp4",
+      "label": "MailRu",
+      "height": 360
+    }
+  ]
+}

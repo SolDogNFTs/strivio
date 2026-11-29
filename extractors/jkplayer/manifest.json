@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.jkplayer",
+  "name": "JKPlayer",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["jkanime.net"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["jkanime.net"]
+}

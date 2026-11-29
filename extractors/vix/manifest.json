@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.vix",
+  "name": "VixSrc / Vixcloud",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["vixcloud.cc", "vixcloud.co", "vixsrc.to"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["vixcloud.cc", "vixcloud.co", "vixsrc.to"]
+}

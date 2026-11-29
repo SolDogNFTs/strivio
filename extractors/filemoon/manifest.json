@@ -1,0 +1,45 @@
+{
+  "id": "dev.strivio.extractor.filemoon",
+  "name": "Filemoon",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": [
+      "bf0skv.org",
+      "bysebuho.com",
+      "bysefujedu.com",
+      "bysejikuar.com",
+      "bysekoze.com",
+      "byselapuix.com",
+      "bysesayeveum.com",
+      "bysewihe.com",
+      "bysezejataos.com",
+      "bysezoxexe.com",
+      "filemoon.site",
+      "filemoon.sx",
+      "filemoon.to",
+      "fpgvjbo5k8c8rd.org",
+      "moflix-stream.link"
+    ],
+    "eval": false,
+    "browser": false
+  },
+  "handles": [
+    "bf0skv.org",
+    "bysebuho.com",
+    "bysefujedu.com",
+    "bysejikuar.com",
+    "bysekoze.com",
+    "byselapuix.com",
+    "bysesayeveum.com",
+    "bysewihe.com",
+    "bysezejataos.com",
+    "bysezoxexe.com",
+    "filemoon.site",
+    "filemoon.sx",
+    "filemoon.to",
+    "moflix-stream.link"
+  ]
+}

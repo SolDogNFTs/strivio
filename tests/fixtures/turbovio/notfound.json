@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795902821156,
+  "seed": 1,
+  "input": {
+    "url": "https://turboembed.com/abcdefgh",
+    "label": "Turbovio"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://turboembed.com/api/stream?s=abcdefgh",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"message\":\"Player not found, please try again later.\"}\n"
+    },
+    {
+      "method": "GET",
+      "url": "https://turboembed.com/api/stream/tracking?c=25ebc7f31c1ba5919f445b9616ff732b",
+      "status": 204,
+      "headers": {},
+      "text": ""
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

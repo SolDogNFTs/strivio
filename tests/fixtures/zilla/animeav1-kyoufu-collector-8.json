@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795902077578,
+  "seed": 1,
+  "input": {
+    "url": "https://player.zilla-networks.com/play/e6601e8d2c25528c7e1b88c5148cc3c1",
+    "label": "Zilla"
+  },
+  "requests": [],
+  "expect": [
+    {
+      "url": "https://player.zilla-networks.com/m3u8/e6601e8d2c25528c7e1b88c5148cc3c1",
+      "kind": "hls",
+      "label": "Zilla",
+      "headers": {
+        "Referer": "https://player.zilla-networks.com/play/e6601e8d2c25528c7e1b88c5148cc3c1",
+        "Origin": "https://player.zilla-networks.com"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795902159700,
+  "seed": 1,
+  "input": {
+    "url": "https://video.sibnet.ru/shell.php?videoid=4000000",
+    "label": "Sibnet"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://video.sibnet.ru/shell.php?videoid=4000000",
+      "status": 403,
+      "headers": {
+        "content-length": "93",
+        "content-type": "text/html"
+      },
+      "text": "<html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>\n"
+    }
+  ],
+  "expect": {
+    "error": "blocked"
+  }
+}

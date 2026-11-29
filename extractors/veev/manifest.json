@@ -1,0 +1,24 @@
+{
+  "id": "dev.strivio.extractor.veev",
+  "name": "Veev",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": [
+      "doods.to",
+      "kinoger.pw",
+      "poophq.com",
+      "veev.to"
+    ],
+    "eval": false,
+    "browser": false
+  },
+  "handles": [
+    "doods.to",
+    "kinoger.pw",
+    "poophq.com",
+    "veev.to"
+  ]
+}

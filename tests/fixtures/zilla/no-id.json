@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795902077745,
+  "seed": 1,
+  "input": {
+    "url": "https://player.zilla-networks.com/play/",
+    "label": "Zilla"
+  },
+  "requests": [],
+  "expect": {
+    "error": "notFound"
+  }
+}

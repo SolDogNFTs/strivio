@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.fsvid",
+  "name": "FsVid / Vidzy",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["fsvid.lol", "vidzy.live", "vidzy.org"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["fsvid.lol", "vidzy.live", "vidzy.org"]
+}

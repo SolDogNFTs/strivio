@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.extractor.upzur",
+  "name": "UpZur",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": ["upzur.com"],
+    "eval": false,
+    "browser": false
+  },
+  "handles": ["upzur.com"]
+}

@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1795903531888,
+  "seed": 1,
+  "input": {
+    "url": "https://closeload.top/video/embed/abc123/",
+    "label": "Closeload"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://closeload.top/video/embed/abc123/",
+      "status": 404,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "setCookies": [
+        "PHPSESSID=REDACTED_1; path=/"
+      ],
+      "text": ""
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "dev.strivio.extractor.rpmvid",
+  "name": "Rpmvid",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": [
+      "anibum.playerp2p.online",
+      "animeav1.uns.bio",
+      "bummi.upns.xyz",
+      "cubeembed.rpmvid.com",
+      "dismoiceline.uns.bio",
+      "doremifasol.ezplayer.me",
+      "flemmix.upns.pro",
+      "flix2day.xyz",
+      "loadm.cam",
+      "marcus.p2pstream.vip",
+      "moflix.rpmplay.xyz",
+      "moflix.upns.xyz",
+      "pelisplus.rpmstream.live",
+      "pelisplus.strp2p.com",
+      "pelisplus.upns.pro",
+      "primevid.click",
+      "rpmvid.com",
+      "totocoutouno.rpmlive.online"
+    ],
+    "eval": false,
+    "browser": false
+  },
+  "config": {
+    "key": "kiemtienmua911ca",
+    "iv": "1234567890oiuytr"
+  },
+  "handles": [
+    "anibum.playerp2p.online",
+    "animeav1.uns.bio",
+    "bummi.upns.xyz",
+    "cubeembed.rpmvid.com",
+    "dismoiceline.uns.bio",
+    "doremifasol.ezplayer.me",
+    "flemmix.upns.pro",
+    "flix2day.xyz",
+    "loadm.cam",
+    "marcus.p2pstream.vip",
+    "moflix.rpmplay.xyz",
+    "moflix.upns.xyz",
+    "pelisplus.rpmstream.live",
+    "pelisplus.strp2p.com",
+    "pelisplus.upns.pro",
+    "primevid.click",
+    "rpmvid.com",
+    "totocoutouno.rpmlive.online"
+  ]
+}

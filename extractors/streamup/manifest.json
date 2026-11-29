@@ -1,0 +1,34 @@
+{
+  "id": "dev.strivio.extractor.streamup",
+  "name": "StreamUp / Vidara / Streamix",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "extractor",
+  "languages": [],
+  "permissions": {
+    "hosts": [
+      "ano.cx",
+      "bufsao.com",
+      "odysseusa.cc",
+      "stmix.io",
+      "streamix.so",
+      "strmup.to",
+      "vidara.so",
+      "vidara.to",
+      "vidaraa.cc"
+    ],
+    "eval": false,
+    "browser": false
+  },
+  "handles": [
+    "ano.cx",
+    "bufsao.com",
+    "odysseusa.cc",
+    "stmix.io",
+    "streamix.so",
+    "strmup.to",
+    "vidara.so",
+    "vidara.to",
+    "vidaraa.cc"
+  ]
+}

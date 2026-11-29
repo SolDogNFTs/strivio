@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://videzz.net/embed-abc.html",
+    "label": "Vidoza"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://videzz.net/embed-abc.html",
+      "status": 200,
+      "headers": {},
+      "text": "<video><source src=\"https://str1.vidoza.net/x/v.mp4\" type=\"video/mp4\"></video>"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://str1.vidoza.net/x/v.mp4",
+      "kind": "mp4",
+      "label": "Vidoza"
+    }
+  ]
+}

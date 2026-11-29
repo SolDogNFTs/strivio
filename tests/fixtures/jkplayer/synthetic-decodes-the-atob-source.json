@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://jkanime.net/jkplayer/um?e=abc",
+    "label": "JKPlayer"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://jkanime.net/jkplayer/um?e=abc",
+      "status": 200,
+      "headers": {},
+      "text": "<script>player.setup({ url: atob('aHR0cHM6Ly9jZG4udGxkL2EvbWFzdGVyLm0zdTg=') });</script>"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://cdn.tld/a/master.m3u8",
+      "kind": "hls",
+      "label": "JKPlayer",
+      "headers": {
+        "Origin": "https://jkanime.net",
+        "Referer": "https://jkanime.net/"
+      }
+    }
+  ]
+}

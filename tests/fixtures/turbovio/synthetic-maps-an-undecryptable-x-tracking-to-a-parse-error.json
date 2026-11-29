@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://turboembed.com/abc123",
+    "label": "Turbovio"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://turboembed.com/api/stream?s=abc123",
+      "status": 200,
+      "headers": {},
+      "text": "{\"data\":{\"subtitles\":[{\"url\":\"https://cdn.tld/s/en.vtt\",\"lang\":\"English\"},{\"url\":\"\"}]}}"
+    },
+    {
+      "method": "GET",
+      "url": "https://turboembed.com/api/stream/tracking?c=6bd54dda807413104839daa825090caa",
+      "status": 200,
+      "headers": {
+        "x-tracking": "00ff"
+      },
+      "text": ""
+    }
+  ],
+  "expect": {
+    "error": "parse"
+  }
+}

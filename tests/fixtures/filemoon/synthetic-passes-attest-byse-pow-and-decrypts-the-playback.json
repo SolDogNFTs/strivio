@@ -1,0 +1,79 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://bysewihe.com/e/abc",
+    "label": "Filemoon"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://bysewihe.com/api/videos/abc/embed/details",
+      "status": 200,
+      "headers": {},
+      "text": "{\"embed_frame_url\":\"https://bf0skv.org/f/abc\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://bysewihe.com/api/videos/abc/embed/settings",
+      "status": 200,
+      "headers": {},
+      "text": "{\"captcha_required\":true}"
+    },
+    {
+      "method": "POST",
+      "url": "https://bf0skv.org/api/videos/access/challenge",
+      "status": 200,
+      "headers": {},
+      "text": "{\"challenge_id\":\"c1\",\"nonce\":\"n1\"}",
+      "body": "{}"
+    },
+    {
+      "method": "POST",
+      "url": "https://bf0skv.org/api/videos/access/attest",
+      "status": 200,
+      "headers": {},
+      "text": "{\"token\":\"tok\",\"viewer_id\":\"v1\",\"device_id\":\"d1\",\"confidence\":0.5}",
+      "body": "{}",
+      "matchBody": false
+    },
+    {
+      "method": "POST",
+      "url": "https://bf0skv.org/api/videos/abc/embed/captcha",
+      "status": 200,
+      "headers": {},
+      "text": "{\"pow_nonce\":\"pn\",\"pow_difficulty\":4,\"pow_token\":\"pt\"}",
+      "body": "{\"fingerprint\":{\"token\":\"tok\",\"viewer_id\":\"v1\",\"device_id\":\"d1\",\"confidence\":0.5}}"
+    },
+    {
+      "method": "POST",
+      "url": "https://bf0skv.org/api/videos/abc/embed/captcha/verify",
+      "status": 200,
+      "headers": {},
+      "text": "{\"status\":\"ok\",\"token\":\"cap\"}",
+      "body": "{\"pow_token\":\"pt\",\"solution\":\"9\",\"fingerprint\":{\"token\":\"tok\",\"viewer_id\":\"v1\",\"device_id\":\"d1\",\"confidence\":0.5}}"
+    },
+    {
+      "method": "POST",
+      "url": "https://bf0skv.org/api/videos/abc/embed/playback",
+      "status": 200,
+      "headers": {},
+      "text": "{\"playback\":{\"iv\":\"CQkJCQkJCQkJCQkJ\",\"payload\":\"VU6tFlmUufR6qsRpoPfTa2aCjtaI8KkSQ6UHOAaL4gAtIz2ReDL45MIlbUlN06dGJPuL6bng8QS1v3FCBXa-O3J_gW_0\",\"key_parts\":[\"AQEBAQEBAQEBAQEBAQEBAQ\",\"AgICAgICAgICAgICAgICAg\",\"AwMDAwMDAwMDAwMDAwMDAw\",\"BAQEBAQEBAQEBAQEBAQEBA\",\"BQUFBQUFBQUFBQUFBQUFBQ\",\"BgYGBgYGBgYGBgYGBgYGBg\",\"BwcHBwcHBwcHBwcHBwcHBw\",\"CAgICAgICAgICAgICAgICA\",\"CQkJCQkJCQkJCQkJCQkJCQ\",\"CgoKCgoKCgoKCgoKCgoKCg\",\"CwsLCwsLCwsLCwsLCwsLCw\",\"DAwMDAwMDAwMDAwMDAwMDA\",\"DQ0NDQ0NDQ0NDQ0NDQ0NDQ\",\"Dg4ODg4ODg4ODg4ODg4ODg\",\"Dw8PDw8PDw8PDw8PDw8PDw\",\"EBAQEBAQEBAQEBAQEBAQEA\",\"EREREREREREREREREREREQ\",\"EhISEhISEhISEhISEhISEg\",\"ExMTExMTExMTExMTExMTEw\",\"FBQUFBQUFBQUFBQUFBQUFA\",\"FRUVFRUVFRUVFRUVFRUVFQ\",\"FhYWFhYWFhYWFhYWFhYWFg\",\"FxcXFxcXFxcXFxcXFxcXFw\",\"GBgYGBgYGBgYGBgYGBgYGA\",\"GRkZGRkZGRkZGRkZGRkZGQ\",\"GhoaGhoaGhoaGhoaGhoaGg\",\"GxsbGxsbGxsbGxsbGxsbGw\",\"HBwcHBwcHBwcHBwcHBwcHA\",\"HR0dHR0dHR0dHR0dHR0dHQ\",\"Hh4eHh4eHh4eHh4eHh4eHg\"],\"version\":\"3\"}}",
+      "body": "{\"fingerprint\":{\"token\":\"tok\",\"viewer_id\":\"v1\",\"device_id\":\"d1\",\"confidence\":0.5}}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://cdn.tld/x/master.m3u8",
+      "kind": "hls",
+      "label": "Filemoon",
+      "headers": {
+        "Referer": "https://bf0skv.org/f/abc",
+        "Origin": "https://bf0skv.org"
+      }
+    }
+  ]
+}

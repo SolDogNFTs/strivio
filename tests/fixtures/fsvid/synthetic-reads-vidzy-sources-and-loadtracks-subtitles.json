@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://vidzy.org/embed-x.html",
+    "label": "Vidzy"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://vidzy.org/embed-x.html",
+      "status": 200,
+      "headers": {},
+      "text": "<script>player.src({sources: [{src: \"https:\\/\\/u1.vidzy.org\\/hls2\\/x\\/master.m3u8?t=a\", type: \"application/x-mpegURL\"}]});\nplayer.loadTracks([{kind: 'subtitles', srclang: 'fre', label: 'French', src: (function(u){try{var i=u.indexOf('://');return location.protocol+'//'+location.host+u.slice(i);}catch(e){return u;}})('https://vidzy.org/srtproxy/x_fre.vtt?dx=1')}]);</script>"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://u1.vidzy.org/hls2/x/master.m3u8?t=a",
+      "kind": "hls",
+      "label": "Vidzy",
+      "headers": {
+        "Referer": "https://vidzy.org/embed-x.html"
+      },
+      "subtitles": [
+        {
+          "url": "https://vidzy.org/srtproxy/x_fre.vtt?dx=1",
+          "format": "vtt",
+          "label": "French",
+          "lang": "fr"
+        }
+      ]
+    }
+  ]
+}

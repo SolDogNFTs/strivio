@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://video.sibnet.ru/shell.php?videoid=1",
+    "label": "Sibnet"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://video.sibnet.ru/shell.php?videoid=1",
+      "status": 200,
+      "headers": {},
+      "text": "<script>var x = 1;</script>"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

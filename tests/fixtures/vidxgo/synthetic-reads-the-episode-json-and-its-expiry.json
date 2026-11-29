@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://v.vidxgo.co/t/11041332/1/1",
+    "label": "VidxGo"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://v.vidxgo.co/t/11041332/1/1",
+      "status": 200,
+      "headers": {},
+      "text": "{\"url\":\"https:\\/\\/cdn.tld\\/hls\\/index.m3u8?t=a\",\"expire\":1800000000000}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://cdn.tld/hls/index.m3u8?t=a",
+      "kind": "hls",
+      "label": "VidxGo",
+      "headers": {
+        "Referer": "https://v.vidxgo.co/",
+        "Origin": "https://v.vidxgo.co"
+      },
+      "expiresAtMs": 1800000000000
+    }
+  ]
+}

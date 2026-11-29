@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://voe.sx/e/abc",
+    "label": "Voe"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://voe.sx/e/abc",
+      "status": 200,
+      "headers": {},
+      "text": "<script>window.location.href = 'https://caseyseemavoid.com/e/abc';</script>"
+    },
+    {
+      "method": "GET",
+      "url": "https://caseyseemavoid.com/e/abc",
+      "status": 200,
+      "headers": {},
+      "text": "<script>var base = 'https://caseyseemavoid.com';</script><script type=\"application/json\">[\"CQEM@$nJ9MpJLmp21ZZ3gnM2gqJy1hGHMCoTb1MaA7AI14JJ5ZBHkTMJ9AJyk2GHMCoSEYMmH4sS14JGIonmkTMmAqAx9fpz1Zo3gnMUOAsTuyp21ZsGt1MKAIF2MeHKOZqxkTHwEEI2I4GSgqZ1SoKUp8oTq5IRcyZmufMJ5EAH95pa1zryIYM3WAoSWfJQIpsSx2MK1AsTt=\"]</script>"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://cdn.tld/v/master.m3u8",
+      "kind": "hls",
+      "label": "Voe",
+      "subtitles": [
+        {
+          "url": "https://caseyseemavoid.com/vtt/a_eng.vtt",
+          "format": "vtt",
+          "default": true,
+          "label": "English",
+          "lang": "en"
+        }
+      ]
+    }
+  ]
+}

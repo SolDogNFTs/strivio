@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://closeload.top/video/embed/abc/",
+    "label": "Closeload"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://closeload.top/video/embed/abc/",
+      "status": 200,
+      "headers": {},
+      "text": "<script>function dc_x1(value_parts){var value=atob(value_parts.join(''));value=value.split('').reverse().join('');value=value.replace(/[a-zA-Z]/g,function(c){var base=c<='Z'?65:97;var o=c.charCodeAt(0);return String.fromCharCode((o - base + 13) % 26 + base)});var unmix='';var acc = 5;for(var i=0;i<value.length;i++){acc = (acc + 3) % 256;}return unmix;} var src = dc_x1([\"tFinXqMO7v\", \"r/9b9EBuNNpvURp10F4jGd6lH2+fkfYA==\"]);</script>"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://cdn.tld/hls/master.m3u8",
+      "kind": "hls",
+      "label": "Closeload",
+      "headers": {
+        "Referer": "https://closeload.top/"
+      }
+    }
+  ]
+}

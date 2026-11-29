@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://vidmoly.net/embed-abc.html",
+    "label": "Vidmoly"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://vidmoly.biz/embed-abc.html",
+      "status": 200,
+      "headers": {},
+      "text": "<script>jwplayer().setup({sources: [{file:\"https://cdn.tld/hls2/x/master.m3u8\"}]});</script>"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://cdn.tld/hls2/x/master.m3u8",
+      "kind": "hls",
+      "label": "Vidmoly",
+      "headers": {
+        "Referer": "https://vidmoly.biz/",
+        "Origin": "https://vidmoly.biz"
+      }
+    }
+  ]
+}

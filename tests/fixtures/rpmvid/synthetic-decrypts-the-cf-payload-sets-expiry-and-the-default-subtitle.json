@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://rpmvid.com/#abc",
+    "label": "Rpmvid"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://rpmvid.com/api/public/resolve?file1=abc",
+      "status": 404,
+      "headers": {},
+      "text": "{\"ok\":false,\"error\":\"not found\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://rpmvid.com/api/v1/video?id=abc&w=1920&h=1080&r=",
+      "status": 200,
+      "headers": {},
+      "text": "dad73f6332c1a58ff33e0d4634d7888709ef9caaefcb0bbc4a06e38ed9355e472e2303cced25a682be7fc6d0f633a57905501b56b30587fd69b017d4e036437fb7d0aad3b43b0e5d5ec641d11bde131627d6aea62d85716d68870f912138f17c48ac389d3052d41f6a9a69beb4bb62bbcb1d890875644b737ba30a6331c681b05d49cb4fcf32599c57dd81baf6b7d4180e13dda37b8779a4aef94f0c4743b460e59c45d9e3a73abeafd1e7e3cacecdebfba54543ec73ea64201b745acd0ae29459e60f275be15bb3ac846cc1caab6129"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://cdn.tld/v/master.m3u8?t=tok&e=1800000000",
+      "kind": "hls",
+      "label": "Rpmvid",
+      "headers": {
+        "Referer": "https://rpmvid.com",
+        "Origin": "https://rpmvid.com"
+      },
+      "expiresAtMs": 1800000000000,
+      "subtitles": [
+        {
+          "url": "https://cdn.tld/en.vtt",
+          "format": "vtt",
+          "default": true,
+          "label": "English [CC]",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn.tld/en2.vtt",
+          "format": "vtt",
+          "label": "English",
+          "lang": "en"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://fsvid.lol/embed-x.html",
+    "label": "Vidzy"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://fsvid.lol/embed-x.html",
+      "status": 200,
+      "headers": {},
+      "text": "<div style=\"width:calc(1in + 56px)\"></div><script>videojs('p',{sources:[{src:(function(s){var r='';for(var i=0;i<b.length;i++){var kk=(0x21 + i * 7 + H + bc)&255;}var w='width:40%';return r;})(\"wITZjvKnq7Oz2N+E3LKk/OTpVR8DCXAzOT8xXRocVTA3K3lziIGG\")}]});</script>"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://s1.fsvid.lol/hls2/x/master.m3u8",
+      "kind": "hls",
+      "label": "Vidzy",
+      "headers": {
+        "Referer": "https://fsvid.lol/embed-x.html"
+      }
+    }
+  ]
+}

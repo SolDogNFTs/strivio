@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://hlswish.com/e/abc",
+    "label": "Hlswish"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://hlswish.com/e/abc",
+      "status": 200,
+      "headers": {},
+      "text": "<script>location.href = \"http://other.tld/e/abc\"</script>"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

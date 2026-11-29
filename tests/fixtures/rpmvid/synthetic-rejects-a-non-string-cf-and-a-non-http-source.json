@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://rpmvid.com/#abc",
+    "label": "Rpmvid"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://rpmvid.com/api/public/resolve?file1=abc",
+      "status": 404,
+      "headers": {},
+      "text": "{\"ok\":false,\"error\":\"not found\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://rpmvid.com/api/v1/video?id=abc&w=1920&h=1080&r=",
+      "status": 200,
+      "headers": {},
+      "text": "1a7c80c1acaa3d5e0cb29b38c330d287cd48fb0fe530c143e31e538a38d07da04bdba4811b2790fbefe417772f02a05c"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

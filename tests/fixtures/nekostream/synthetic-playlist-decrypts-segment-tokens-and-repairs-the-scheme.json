@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "kind": "playlist",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://megaplay.buzz/v/index.m3u8",
+    "text": "#EXTM3U\n#EXT-X-KEY:METHOD=AES-128,URI=\"/segment/F9SP1o2tZNYtpDwPaCX1UHs5gwj34OcdGySbwXBt_S2EYqeL1FrNfRhaS1K3lrOr\"\n#EXTINF:3.84,\nhttps://megaplay.buzz/segment/wQIaNHTUOq0u-mZfT06_HcLIcQhFi8m6FbnSONW66P7D5QYGBdEJB1uMwIlh4CrI\n#EXTINF:2.44,\nhttps://p16-ad-site-sign-sg.tiktokcdn.com/b.image?x=1\n#EXTINF:2.00,\nseg-3.ts\n",
+    "hook": {
+      "key": "i?LMTAx0Q6,:}50U",
+      "iv": "W0;27ToaUpl_P%'c"
+    }
+  },
+  "requests": [],
+  "expect": "#EXTM3U\n#EXT-X-KEY:METHOD=AES-128,URI=\"https://ncdn.imgnex.top/anime/a/key.bin\"\n#EXTINF:3.84,\nhttps://fetch.nexabloom.top/anime/a/seg-1.ts\n#EXTINF:2.44,\nhttps://p16-ad-site-sign-sg.tiktokcdn.com/b.image?x=1\n#EXTINF:2.00,\nseg-3.ts\n"
+}

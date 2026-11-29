@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://rpmvid.com/#abc",
+    "label": "Rpmvid"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://rpmvid.com/api/public/resolve?file1=abc",
+      "status": 200,
+      "headers": {},
+      "text": "{\"ok\":true,\"url\":null,\"link2\":\"https://turbovid.tld/e/xyz\"}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://turbovid.tld/e/xyz",
+      "label": "Rpmvid"
+    }
+  ]
+}

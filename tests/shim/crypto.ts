@@ -7,7 +7,7 @@ const out = (b: Buffer, e: Enc) => b.toString(e);
 const algo = (mode: AesOpts["mode"], keyLen: number) => `aes-${keyLen * 8}-${mode}`;
 
 // EVP_BytesToKey(MD5, 1 round) → 32-byte key + 16-byte IV, as OpenSSL's "Salted__" format uses.
-export function evp(pass: Buffer, salt: Buffer): { key: Buffer; iv: Buffer } {
+function evp(pass: Buffer, salt: Buffer): { key: Buffer; iv: Buffer } {
   let d = Buffer.alloc(0);
   let all = Buffer.alloc(0);
   while (all.length < 48) {

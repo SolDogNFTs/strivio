@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://video.sibnet.ru/shell.php?videoid=1",
+    "label": "Sibnet"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://video.sibnet.ru/shell.php?videoid=1",
+      "status": 200,
+      "headers": {},
+      "text": "<script>var player = videojs(\"p\"); player.src([{src: \"/v/ab12/1.mp4\", type: \"video/mp4\"}]);</script>"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://video.sibnet.ru/v/ab12/1.mp4",
+      "kind": "mp4",
+      "label": "Sibnet",
+      "headers": {
+        "Referer": "https://video.sibnet.ru/"
+      }
+    }
+  ]
+}

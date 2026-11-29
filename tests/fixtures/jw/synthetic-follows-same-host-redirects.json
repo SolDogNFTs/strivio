@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://hlswish.com/e/abc",
+    "label": "Hlswish"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://hlswish.com/e/abc",
+      "status": 200,
+      "headers": {},
+      "text": "<script>location.replace(\"/e/real\")</script>"
+    },
+    {
+      "method": "GET",
+      "url": "https://hlswish.com/e/real",
+      "status": 200,
+      "headers": {},
+      "text": "<script>var l={\"hls2\":\"/stream/b/master.m3u8\"};</script>"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://hlswish.com/stream/b/master.m3u8",
+      "kind": "hls",
+      "label": "Hlswish",
+      "headers": {
+        "Referer": "https://hlswish.com/",
+        "Origin": "https://hlswish.com"
+      }
+    }
+  ]
+}

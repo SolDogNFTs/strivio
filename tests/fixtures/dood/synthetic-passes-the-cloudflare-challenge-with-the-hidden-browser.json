@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://dood.to/e/xyz",
+    "label": "Dood"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://dood.to/e/xyz",
+      "status": 403,
+      "headers": {},
+      "text": "<title>Just a moment...</title>"
+    },
+    {
+      "method": "GET",
+      "url": "https://playmogo.com/pass_md5/9-8/xyz",
+      "status": 200,
+      "headers": {},
+      "text": "https://cdn.tld/plain.mp4"
+    }
+  ],
+  "browser": [
+    {
+      "url": "https://dood.to/e/xyz",
+      "waitForSelector": "video, iframe",
+      "finalUrl": "https://playmogo.com/e/xyz",
+      "html": "<video></video><script>$.get('/pass_md5/9-8/xyz')</script>",
+      "cookies": [
+        "cf_clearance=x"
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://cdn.tld/plain.mp4",
+      "kind": "mp4",
+      "label": "Dood",
+      "headers": {
+        "Referer": "https://playmogo.com/e/xyz",
+        "Origin": "https://playmogo.com"
+      }
+    }
+  ]
+}

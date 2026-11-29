@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "title": "Matrix",
+    "year": 1999
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://fs012.lol/engine/ajax/search.php",
+      "body": "query=Matrix&page=1",
+      "status": 200,
+      "headers": {},
+      "text": "<script>document.cookie=\"fsschal=k7x2m9q4v3b8; path=/\";</script>"
+    },
+    {
+      "method": "POST",
+      "url": "https://fs012.lol/engine/ajax/search.php",
+      "body": "query=Matrix&page=1",
+      "status": 200,
+      "headers": {},
+      "text": "<div class='search-item' onclick=\"location.href='/9841-matrix.html'\"><div class='search-title'>Matrix (1999)</div></div>"
+    },
+    {
+      "method": "GET",
+      "url": "https://fs012.lol/engine/ajax/film_api.php?id=9841",
+      "status": 200,
+      "headers": {},
+      "text": "<script>document.cookie=\"fsschal=k7x2m9q4v3b8; path=/\";</script>"
+    },
+    {
+      "method": "GET",
+      "url": "https://fs012.lol/engine/ajax/film_api.php?id=9841",
+      "status": 200,
+      "headers": {},
+      "text": "{\"players\":{\"voe\":{\"vostfr\":\"https://voe.sx/e/a\",\"default\":\"netu-id\"}}}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://voe.sx/e/a",
+      "label": "Voe (VOSTFR)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "subLangs": [
+        "fr"
+      ]
+    }
+  ]
+}

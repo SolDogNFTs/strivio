@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://vidara.so/e/abc",
+    "label": "Vidara"
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://vidara.so/api/stream",
+      "body": "{\"filecode\":\"abc\",\"device\":\"web\"}",
+      "status": 200,
+      "headers": {},
+      "text": "{\"streaming_url\":\"https://cdn.tld/v/master.m3u8\",\"default_sub_lang\":\"German\",\"subtitles\":[{\"language\":\"English\",\"file_path\":\"https://cdn.tld/en.vtt\"},{\"language\":\"German\",\"file_path\":\"https://cdn.tld/de.vtt\"}]}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://cdn.tld/v/master.m3u8",
+      "kind": "hls",
+      "label": "Vidara",
+      "subtitles": [
+        {
+          "url": "https://cdn.tld/en.vtt",
+          "format": "vtt",
+          "label": "English",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn.tld/de.vtt",
+          "format": "vtt",
+          "default": true,
+          "label": "German",
+          "lang": "de"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://megacloud.blog/embed-2/v3/e-1/AbC123?k=1",
+    "label": "Megacloud"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://megacloud.blog/embed-2/v3/e-1/AbC123?k=1",
+      "status": 200,
+      "headers": {},
+      "text": "<script>window._xy_ws = { a: \"tokenPartOne\", b: \"tokenPartTwo\" };</script>"
+    },
+    {
+      "method": "GET",
+      "url": "https://megacloud.blog/embed-2/v3/e-1/getSources?id=AbC123&_k=tokenPartOnetokenPartTwo",
+      "status": 200,
+      "headers": {},
+      "text": "{\"sources\":{\"file\":\"https://cdn.tld/v/master.m3u8\"},\"tracks\":{}}"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

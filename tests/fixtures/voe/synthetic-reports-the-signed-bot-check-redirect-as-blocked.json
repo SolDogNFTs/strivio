@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://sandratableother.com/e/abc",
+    "label": "Voe"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://sandratableother.com/e/abc",
+      "status": 200,
+      "headers": {},
+      "text": "<script>location.replace('https://sandratableother.com/e/abc?ch=1&js=eyJ');</script>"
+    }
+  ],
+  "expect": {
+    "error": "blocked"
+  }
+}

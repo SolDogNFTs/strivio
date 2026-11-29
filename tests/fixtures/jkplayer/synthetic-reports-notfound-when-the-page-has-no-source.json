@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://jkanime.net/jkplayer/um?e=abc",
+    "label": "JKPlayer"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://jkanime.net/jkplayer/um?e=abc",
+      "status": 200,
+      "headers": {},
+      "text": "<html></html>"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

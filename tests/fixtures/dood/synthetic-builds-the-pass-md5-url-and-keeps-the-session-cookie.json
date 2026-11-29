@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 1000,
+  "seed": 1,
+  "input": {
+    "url": "https://dood.to/d/abc",
+    "label": "Dood"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://dood.to/e/abc",
+      "url_final": "https://playmogo.com/e/abc",
+      "status": 200,
+      "headers": {},
+      "setCookies": [
+        "lang=1; path=/"
+      ],
+      "text": "<script>$.get('/pass_md5/123-45/abc', function(data){ return data + makePlay(); });\nfunction makePlay(){ return a + \"?token=tok123&expiry=\" + Date.now(); }</script>"
+    },
+    {
+      "method": "GET",
+      "url": "https://playmogo.com/pass_md5/123-45/abc",
+      "status": 200,
+      "headers": {},
+      "text": "https://cdn.tld/u/abc~\n"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://cdn.tld/u/abc~mAg88Rlsa9?token=tok123&expiry=1000",
+      "kind": "mp4",
+      "label": "Dood",
+      "headers": {
+        "Referer": "https://playmogo.com/e/abc",
+        "Origin": "https://playmogo.com",
+        "Cookie": "lang=1"
+      }
+    }
+  ]
+}

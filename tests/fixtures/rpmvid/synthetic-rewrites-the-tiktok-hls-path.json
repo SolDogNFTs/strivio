@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://rpmvid.com/#abc",
+    "label": "Rpmvid"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://rpmvid.com/api/public/resolve?file1=abc",
+      "status": 404,
+      "headers": {},
+      "text": "{\"ok\":false,\"error\":\"not found\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://rpmvid.com/api/v1/video?id=abc&w=1920&h=1080&r=",
+      "status": 200,
+      "headers": {},
+      "text": "1713df96b735a72597b2b0c5d00caa39936074d3daff1076f5cc124ec5a8b572177200492b0071aa3d31ccef38a9128289a2732072597d27499caf1939225699ea282fbc58230df424e1d98d9b7968e178e15290cf7d34125f7cadd0c99fa16b41fd8b05b76d9c333b4c9987c9c435318d4f99353ea118a9423c89a4310b8f36ed3d24810184565aea726bcc5f277ec9"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://rpmvid.com/hlsmod/tt.tld/abc/master.m3u8?v=7",
+      "kind": "hls",
+      "label": "Rpmvid",
+      "headers": {
+        "Referer": "https://rpmvid.com"
+      }
+    }
+  ]
+}

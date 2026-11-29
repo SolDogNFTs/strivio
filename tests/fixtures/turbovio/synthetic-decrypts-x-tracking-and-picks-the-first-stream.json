@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://turboembed.com/abc123",
+    "label": "Turbovio"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://turboembed.com/api/stream?s=abc123",
+      "status": 200,
+      "headers": {},
+      "text": "{\"data\":{\"subtitles\":[{\"url\":\"https://cdn.tld/s/en.vtt\",\"lang\":\"English\"},{\"url\":\"\"}]}}"
+    },
+    {
+      "method": "GET",
+      "url": "https://turboembed.com/api/stream/tracking?c=6bd54dda807413104839daa825090caa",
+      "status": 200,
+      "headers": {
+        "x-tracking": "ded405ccfed8ce2865a554c9c46c581375b1a7512ef942a1ec647b32c749dbc9ab4636c5b2b4602d3c4f577718ff507fa0a9fbc12372ab058854c2c25bd4eb85a59449e1ee55645baa5c1c8c25cc932855754dc3dd8ed88f06c1a63bc70b59513a75897455d814d35155ed3873d20e2d"
+      },
+      "text": ""
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://cdn.tld/h/master.m3u8",
+      "kind": "hls",
+      "label": "Turbovio",
+      "headers": {
+        "Referer": "https://turboembed.com/"
+      },
+      "subtitles": [
+        {
+          "url": "https://cdn.tld/s/en.vtt",
+          "format": "vtt",
+          "label": "English",
+          "lang": "en"
+        }
+      ]
+    }
+  ]
+}

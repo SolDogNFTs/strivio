@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://voe.sx/e/abc",
+    "label": "Voe"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://voe.sx/e/abc",
+      "status": 200,
+      "headers": {},
+      "text": "<script>window.location.href = 'https://caseyseemavoid.com/e/abc';</script>"
+    },
+    {
+      "method": "GET",
+      "url": "https://caseyseemavoid.com/e/abc",
+      "status": 200,
+      "headers": {},
+      "text": "<script>var base = 'https://caseyseemavoid.com';</script><script type=\"application/json\">[\"DQAk@$GUAVE04mGIgqqxyjHwASJ2E8HGIzn11oKUEAoSWfJQIpsSx2MK1AsTt=\"]</script>"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

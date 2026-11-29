@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://upzone.cc/abc",
+    "label": "Upzone"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://upzone.cc/abc",
+      "status": 200,
+      "headers": {},
+      "text": "<iframe src=\"//voe.sx/e/xyz\"></iframe>"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://voe.sx/e/xyz",
+      "label": "Upzone"
+    }
+  ]
+}

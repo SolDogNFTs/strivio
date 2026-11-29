@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://veev.to/d/abc",
+    "label": "Veev",
+    "headers": {
+      "Referer": "https://site.tld/"
+    }
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://veev.to/e/abc",
+      "status": 200,
+      "headers": {},
+      "text": "<script>var x = {fc: \"plain\", y: 1}; window.fc = \"1Ā1\";</script>"
+    },
+    {
+      "method": "GET",
+      "url": "https://veev.to/dl?op=player_api&cmd=gi&file_code=abc&r=https%3A%2F%2Fsite.tld%2F&ch=1111&ie=1",
+      "status": 200,
+      "headers": {},
+      "text": "{\"file\":{\"file_status\":\"OK\",\"dv\":[{\"s\":\"921382472756c616a3470796273637166716a6\"}]}}"
+    }
+  ],
+  "expect": {
+    "error": "parse"
+  }
+}

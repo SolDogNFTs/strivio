@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "title": "Game of Thrones",
+    "season": 1,
+    "episode": 1
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://serienstream.to/suche?term=Game%20of%20Thrones&tab=shows",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html"
+      },
+      "text": "<div class=\"search-results-list\"><div class=\"card cover-card\"><a href=\"/serie/game-of-thrones\"></a><h6 class=\"show-title\">Game of Thrones</h6></div></div>"
+    },
+    {
+      "method": "GET",
+      "url": "https://serienstream.to/serie/game-of-thrones/staffel-1/episode-1",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html"
+      },
+      "text": "<meta name=\"csrf-token\" content=\"x\"><div id=\"episode-redirect-gate-root\" data-redirect-gate-tier=\"turnstile\"></div><button class=\"link-box\" data-play-url=\"/r?t=a\"></button>"
+    }
+  ],
+  "expect": {
+    "error": "blocked"
+  }
+}

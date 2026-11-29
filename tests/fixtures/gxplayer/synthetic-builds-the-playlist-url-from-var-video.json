@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://watch.gxplayer.xyz/watch?v=abc",
+    "label": "GxPlayer"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://watch.gxplayer.xyz/watch?v=abc",
+      "status": 200,
+      "headers": {},
+      "text": "<script>var video = {\"id\":\"42\",\"uid\":\"u1\",\"md5\":\"m5\",\"status\":\"1\"};</script>"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://watch.gxplayer.xyz/m3u8/u1/m5/master.txt?s=1&id=42&cache=1",
+      "kind": "hls",
+      "label": "GxPlayer",
+      "headers": {
+        "Referer": "https://watch.gxplayer.xyz/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://v.vidxgo.co/20969586",
+    "label": "VidxGo"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://v.vidxgo.co/20969586",
+      "status": 200,
+      "headers": {},
+      "text": "<script>(function(){ var k = 'zz'; eval(atob('bm9vcA==')); })();</script><script>(function(){ var k = 's3cr3t'; eval(atob('H1YXUlABAUEGHEcnAVBDTxNTG0cXAkBOXBwAFl1aB18HXVVbGl0HF0taHgAWSgwATlFESRMYFkdDEUYGAVYNBmcbGFYNUg5UVEtESRMYFkdDEUYGAVYNBnYMA1oRFxNJUwJbQgNEQwNTQgNEQwNY')); })();</script>"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://cdn.tld/f/index.m3u8?t=b",
+      "kind": "hls",
+      "label": "VidxGo",
+      "headers": {
+        "Referer": "https://v.vidxgo.co/",
+        "Origin": "https://v.vidxgo.co"
+      },
+      "expiresAtMs": 1800000000000
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://streamtape.com/e/abc",
+    "label": "Streamtape"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://streamtape.com/e/abc",
+      "status": 200,
+      "headers": {},
+      "text": "<script>document.getElementById('botlink').innerHTML = '//streamtape.com/get_video?id=abc&expires=9&ip=IP&token=' + ('xcdtok123').substring(1).substring(2);</script>"
+    },
+    {
+      "method": "GET",
+      "url": "https://streamtape.com/get_video?id=abc&expires=9&ip=IP&token=tok123&stream=1",
+      "status": 302,
+      "headers": {
+        "location": "https://x.tapecontent.net/radosgw/abc/v.mp4?stream=1"
+      },
+      "text": ""
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://x.tapecontent.net/radosgw/abc/v.mp4?stream=1",
+      "kind": "mp4",
+      "label": "Streamtape"
+    }
+  ]
+}

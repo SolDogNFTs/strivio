@@ -1,0 +1,45 @@
+name: publish
+on:
+  push:
+    branches: [main]
+    paths: [repo.json, "providers/**", "extractors/**", "lib/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: publish
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - id: pages
+        uses: actions/configure-pages@v6
+      # Lets publish.ts refuse a changed bundle that kept its version; absent on the first deploy.
+      - run: curl -fsSL "${{ steps.pages.outputs.base_url }}/index.json" -o "$RUNNER_TEMP/previous.json" || true
+      - run: |
+          umask 077
+          printf '%s' "$SIGNING_KEY" > "$RUNNER_TEMP/key.pem"
+          STRIVIO_SIGNING_KEY="$RUNNER_TEMP/key.pem" npm run publish-index -- "$RUNNER_TEMP/previous.json"
+          rm "$RUNNER_TEMP/key.pem"
+        env:
+          SIGNING_KEY: ${{ secrets.STRIVIO_SIGNING_KEY }}
+      - run: curl -fsSL "${{ steps.pages.outputs.base_url }}/status.json" -o dist/status.json || true
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v5

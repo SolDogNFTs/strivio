@@ -1,0 +1,40 @@
+# Records a fixture from a GitHub runner, so the recorder's own IP never ends up in a case (some hosts embed it in encoded payloads).
+name: record
+on:
+  workflow_dispatch:
+    inputs:
+      dir:
+        description: "extension dir, e.g. extractors/voe"
+        required: true
+      case:
+        description: "case name"
+        required: true
+      input:
+        description: "input JSON"
+        required: true
+      health:
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: |
+          RECORD_SCRUB="$(curl -fsS https://api.ipify.org)" node tools/record.ts "$DIR" "$CASE" "$INPUT" ${HEALTH:+--health}
+        env:
+          DIR: ${{ inputs.dir }}
+          CASE: ${{ inputs.case }}
+          INPUT: ${{ inputs.input }}
+          HEALTH: ${{ inputs.health && '1' || '' }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: fixture
+          path: tests/fixtures/

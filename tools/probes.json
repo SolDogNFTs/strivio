@@ -1,0 +1,102 @@
+{
+  "dev.strivio.extractor.voe": {
+    "url": "https://voe.sx/e/yox46jxeexx7",
+    "pattern": "window\\.location\\.href\\s*=\\s*'https://([^/']+)"
+  },
+  "dev.strivio.extractor.filemoon": {
+    "url": "https://byselapuix.com/api/videos/eda7c1g5zy1l/embed/details",
+    "pattern": "\"embed_frame_url\":\"https://([^/\"]+)"
+  },
+  "dev.strivio.provider.cuevana": {
+    "url": "https://cuevana.gs/",
+    "base": true
+  },
+  "dev.strivio.provider.pelisflixhd": {
+    "url": "https://pelisflixhd.win/",
+    "base": true
+  },
+  "dev.strivio.provider.cb01": {
+    "url": "https://cb01official.uno/",
+    "base": true
+  },
+  "dev.strivio.provider.guardaflix": {
+    "url": "https://guardaplay.cam/",
+    "base": true
+  },
+  "dev.strivio.extractor.firestream": {
+    "url": "https://firestream.to/"
+  },
+  "dev.strivio.provider.megakino": {
+    "url": "https://megakino12.com/",
+    "base": true
+  },
+  "dev.strivio.provider.filmo": {
+    "url": "https://filmo.to/",
+    "base": true
+  },
+  "dev.strivio.provider.serienstream": {
+    "url": "https://serienstream.to/",
+    "base": true
+  },
+  "dev.strivio.provider.frenchstream": {
+    "url": "https://fstream.info/",
+    "pattern": "class=\"url-card\">[\\s\\S]*?<a href=\"https://([^/\"]+)",
+    "base": true
+  },
+  "dev.strivio.provider.kidraz": {
+    "url": "https://zotrof.com/",
+    "base": true
+  },
+  "dev.strivio.provider.doramasflix": {
+    "url": "https://doramasflix.in/",
+    "base": true
+  },
+  "dev.strivio.provider.seriesflix": {
+    "url": "https://seriesflixhd.lol/",
+    "base": true
+  },
+  "dev.strivio.provider.seriesturcas": {
+    "url": "https://tbg.seriesturcastv.to/",
+    "base": true
+  },
+  "dev.strivio.provider.animeunity": {
+    "url": "https://animeunity.cx/",
+    "base": true
+  },
+  "dev.strivio.provider.animesaturn": {
+    "url": "https://www.animesaturn.net/",
+    "base": true
+  },
+  "dev.strivio.provider.animeworld": {
+    "url": "https://www.animeworld.ac/",
+    "base": true
+  },
+  "dev.strivio.provider.aniworld": {
+    "url": "https://aniworld.to/",
+    "base": true
+  },
+  "dev.strivio.provider.frenchmanga": {
+    "url": "https://w16.french-manga.net/",
+    "base": true
+  },
+  "dev.strivio.provider.anikoto": {
+    "url": "https://anikototv.to/",
+    "base": true
+  },
+  "dev.strivio.provider.animeav1": {
+    "url": "https://animeav1.com/",
+    "base": true
+  },
+  "dev.strivio.provider.latanime": {
+    "url": "https://latanime.org/",
+    "base": true
+  },
+  "dev.strivio.provider.tioanime": {
+    "url": "https://tioanime.com/",
+    "base": true
+  },
+  "dev.strivio.provider.vidflix": {
+    "url": "https://vidflix.club/movie/603",
+    "base": true
+  }
+}

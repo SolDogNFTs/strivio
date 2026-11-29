@@ -1,0 +1,126 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795905874001,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 67915,
+    "title": "Guardian: The Lonely and Great God",
+    "year": 2016,
+    "season": 1,
+    "episode": 1,
+    "titles": [
+      {
+        "lang": "es",
+        "title": "Goblin"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://user-api.seriesapi.co/graphql",
+      "body": "{\"query\":\"query($input:String!){searchFullDoramas(input:$input,perPage:32){items{_id name name_es original_name first_air_date tmdb_id}}}\",\"variables\":{\"input\":\"Goblin\"}}",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"data\":{\"searchFullDoramas\":{\"items\":[{\"_id\":\"5f2c3daaca7ff72d546e4982\",\"name\":\"Goblin\",\"name_es\":\"Goblin\",\"original_name\":\"쓸쓸하고 찬란하神-도깨비\",\"first_air_date\":\"2016-12-02\",\"tmdb_id\":67915},{\"_id\":\"5f5804db967893b5f82d5de9\",\"name\":\"Kiss Goblin\",\"name_es\":\"Beso Goblin\",\"original_name\":\"키스요괴\",\"first_air_date\":\"2020-07-30\",\"tmdb_id\":106935},{\"_id\":\"68def746dab02149a2b915d7\",\"name\":\"The Story of Bihyung: Enchanted Master of the Goblin\",\"name_es\":\"La historia de Bihyung: Maestro encantado de los duendes\",\"original_name\":\"비형전: 도깨비의 주인\",\"first_air_date\":\"2025-10-03\",\"tmdb_id\":300432},{\"_id\":\"6a471c527ac052730d0126ad\",\"name\":\"Guardian: The Lonely and Great God 10th Anniversary\",\"name_es\":\"Guardián: el gran dios solitario, décimo aniversario\",\"original_name\":null,\"first_air_date\":\"2026-07-04\",\"tmdb_id\":325828}]}}}\n"
+    },
+    {
+      "method": "POST",
+      "url": "https://user-api.seriesapi.co/graphql",
+      "body": "{\"query\":\"query($s:ID!,$n:Int,$e:Int){listEpisodes(filter:{serie_id:$s,season_number:$n,episode_number:$e}){_id}}\",\"variables\":{\"s\":\"5f2c3daaca7ff72d546e4982\",\"n\":1,\"e\":1}}",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"data\":{\"listEpisodes\":[{\"_id\":\"5f2c3dc8ca7ff72d546e4987\"}]}}\n"
+    },
+    {
+      "method": "POST",
+      "url": "https://user-api.seriesapi.co/graphql",
+      "body": "{\"query\":\"query($id:ID!){getEpisodeLinks(id:$id,app:\\\"com.asiapp.doramasgo\\\"){links_online{lang link subtitles{language_code}}}}\",\"variables\":{\"id\":\"5f2c3dc8ca7ff72d546e4987\"}}",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"data\":{\"getEpisodeLinks\":{\"links_online\":[{\"lang\":\"13109\",\"link\":\"https://embedshortener.co/e/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJsaW5rIjoiYUhSMGNITTZMeTl3Y21sdFpXeHZZV1F1WTI4dlpXMWlaV1F2U1ZsNGNtcFhTSFI0VTJVeCIsInNlcnZlciI6IjQ3MjEiLCJhcHAiOiJjb20uYXNpYXBwLmRvcmFtYXNnbyIsImlhdCI6MTc5NTkwNTg3NSwiZXhwIjoxNzk2MDc4Njc1fQ.YQNPvZaIbnl9SJjdsZfTWQ51aO008hEmtFr-KqTREC4\",\"subtitles\":[{\"language_code\":\"es\"}]},{\"lang\":\"13109\",\"link\":\"https://embedshortener.co/e/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJsaW5rIjoiYUhSMGNITTZMeTkxY1d4dllXUXVkbU12WlcxaVpXUXROMll6TW5sd1kyUm5NWGR4TG1oMGJXdz0iLCJzZXJ2ZXIiOiIxMjMzIiwiYXBwIjoiY29tLmFzaWFwcC5kb3JhbWFzZ28iLCJpYXQiOjE3OTU5MDU4NzUsImV4cCI6MTc5NjA3ODY3NX0.uFkd7nf98LF4BKhERy30CIDqm3VczCMT9RlEfOwu0FM\",\"subtitles\":[{\"language_code\":\"es\"}]},{\"lang\":\"13109\",\"link\":\"https://embedshortener.co/e/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJsaW5rIjoiYUhSMGNITTZMeTlrYnpkbmJ5NWpiMjB2WlM4M2QybzJhV2d5Ym1NMll6ST0iLCJzZXJ2ZXIiOiI3Mjg2IiwiYXBwIjoiY29tLmFzaWFwcC5kb3JhbWFzZ28iLCJpYXQiOjE3OTU5MDU4NzUsImV4cCI6MTc5NjA3ODY3NX0.rUvm7V_hdAJ4o5MX7-N010lCMDjFx8wGOrZmEUc1V7k\",\"subtitles\":[{\"language_code\":\"es\"}]},{\"lang\":\"38\",\"link\":\"https://embedshortener.co/e/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJsaW5rIjoiYUhSMGNITTZMeTl3Y21sdFpXeHZZV1F1WTI4dlpXMWlaV1F2VkdOVGFqbEpWblZPVHpSdSIsInNlcnZlciI6IjQ3MjEiLCJhcHAiOiJjb20uYXNpYXBwLmRvcmFtYXNnbyIsImlhdCI6MTc5NTkwNTg3NSwiZXhwIjoxNzk2MDc4Njc1fQ.gSIQSjkdNby_r5C_UmfLFOafs97dTlEBWDMACGnfglg\",\"subtitles\":null},{\"lang\":\"38\",\"link\":\"https://embedshortener.co/e/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJsaW5rIjoiYUhSMGNITTZMeTl3Y21sdFpXeHZZV1F1WTI4dlpXMWlaV1F2V2toUGIxVTJObkpMUVhSNiIsInNlcnZlciI6IjQ3MjEiLCJhcHAiOiJjb20uYXNpYXBwLmRvcmFtYXNnbyIsImlhdCI6MTc5NTkwNTg3NSwiZXhwIjoxNzk2MDc4Njc1fQ.TuH5jVSYVeWqAkOhp7OjVS6zcYjDY7a0Zcc6-5gHrKQ\",\"subtitles\":null},{\"lang\":\"38\",\"link\":\"https://embedshortener.co/e/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJsaW5rIjoiYUhSMGNITTZMeTlpZVhObFpuVnFaV1IxTG1OdmJTOWxMM0o1ZFRWNmFERTBhVGhyTkE9PSIsInNlcnZlciI6Ijk1ODY5NSIsImFwcCI6ImNvbS5hc2lhcHAuZG9yYW1hc2dvIiwiaWF0IjoxNzk1OTA1ODc1LCJleHAiOjE3OTYwNzg2NzV9.4kHDi4Dopz5btXAU3xW83xvHXSDg9Z3hIMptBJpJWFE\",\"subtitles\":null},{\"lang\":\"38\",\"link\":\"https://embedshortener.co/e/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJsaW5rIjoiYUhSMGNITTZMeTl2YXk1eWRTOTJhV1JsYjJWdFltVmtMek16TVRrd09UZ3pOemc0TWpVPSIsInNlcnZlciI6IjExMTMiLCJhcHAiOiJjb20uYXNpYXBwLmRvcmFtYXNnbyIsImlhdCI6MTc5NTkwNTg3NSwiZXhwIjoxNzk2MDc4Njc1fQ.RfQXmsemTlMH9vxxQZ1IYZwvvvNbBzesjptfC0XS8eI\",\"subtitles\":null}]}}}\n"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://primeload.co/embed/IYxrjWHtxSe1",
+      "label": "primeload.co | Coreano",
+      "headers": {
+        "Referer": "https://doramasflix.co/"
+      },
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://uqload.vc/embed-7f32ypcdg1wq.html",
+      "label": "uqload.vc | Coreano",
+      "headers": {
+        "Referer": "https://doramasflix.co/"
+      },
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://do7go.com/e/7wj6ih2nc6c2",
+      "label": "do7go.com | Coreano",
+      "headers": {
+        "Referer": "https://doramasflix.co/"
+      },
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://primeload.co/embed/TcSj9IVuNO4n",
+      "label": "primeload.co | Latino",
+      "headers": {
+        "Referer": "https://doramasflix.co/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://primeload.co/embed/ZHOoU66rKAtz",
+      "label": "primeload.co | Latino",
+      "headers": {
+        "Referer": "https://doramasflix.co/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://bysefujedu.com/e/ryu5zh14i8k4",
+      "label": "bysefujedu.com | Latino",
+      "headers": {
+        "Referer": "https://doramasflix.co/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://ok.ru/videoembed/3319098378825",
+      "label": "ok.ru | Latino",
+      "headers": {
+        "Referer": "https://doramasflix.co/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    }
+  ]
+}

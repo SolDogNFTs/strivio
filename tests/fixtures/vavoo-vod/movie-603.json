@@ -1,0 +1,105 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795902031020,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 603,
+    "imdb": "tt0133093",
+    "title": "The Matrix",
+    "year": 1999,
+    "titles": [
+      {
+        "lang": "de",
+        "title": "Matrix"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://geil.to/vod/source/video/tmdb:603.json",
+      "status": 200,
+      "headers": {
+        "content-length": "313",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"sources\":[{\"url\":\"https://dood.to/e/kcgfx3zmb59l\",\"name\":\"Server A1\",\"quality\":\"HD\",\"languages\":[\"de\"]},{\"url\":\"https://supervideo.cc/e/xv7aaegss8c0\",\"name\":\"Server M2\",\"languages\":[\"de\"]},{\"url\":\"https://vidsonic.net/e/expkaoyejy3d\",\"name\":\"Server R2\",\"quality\":\"1080p\",\"languages\":[\"de\"]},{\"url\":\"https://voe.sx/e/sa3zwywzxm9w\",\"name\":\"Server C1\",\"languages\":[\"de\"]},{\"url\":\"https://dood.yt/w/ixrhufopZu\",\"name\":\"Server B1\",\"languages\":[\"de\"]},{\"url\":\"https://dood.to/d/99tt0bu2oqta\",\"name\":\"Server A1\",\"quality\":\"HD\",\"languages\":[\"de\"]},{\"url\":\"https://dood.yt/w/B6nEhbJXeA\",\"name\":\"Server B1\",\"quality\":\"800p\",\"languages\":[\"de\"]},{\"url\":\"https://dood.to/d/abuak7j0dc9o\",\"name\":\"Server A1\",\"quality\":\"HD\",\"languages\":[\"de\"]},{\"url\":\"https://dood.yt/w/xQZoAsamAl\",\"name\":\"Server B1\",\"quality\":\"800p\",\"languages\":[\"de\"]},{\"url\":\"https://dood.to/d/2c56n0at3evo\",\"name\":\"Server A1\",\"quality\":\"HD\",\"languages\":[\"de\"]},{\"url\":\"https://dood.yt/w/PbO1pTbn4h\",\"name\":\"Server B1\",\"quality\":\"800p\",\"languages\":[\"en\"]},{\"url\":\"https://dood.yt/w/va1WBJWfLu\",\"name\":\"Server B1\",\"quality\":\"800p\",\"languages\":[\"en\"]}]}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://dood.to/e/kcgfx3zmb59l",
+      "label": "Vavoo Server A1 HD",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://supervideo.cc/e/xv7aaegss8c0",
+      "label": "Vavoo Server M2",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://vidsonic.net/e/expkaoyejy3d",
+      "label": "Vavoo Server R2 1080p",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://voe.sx/e/sa3zwywzxm9w",
+      "label": "Vavoo Server C1",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://dood.yt/w/ixrhufopZu",
+      "label": "Vavoo Server B1",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://dood.to/d/99tt0bu2oqta",
+      "label": "Vavoo Server A1 HD",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://dood.yt/w/B6nEhbJXeA",
+      "label": "Vavoo Server B1 800p",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://dood.to/d/abuak7j0dc9o",
+      "label": "Vavoo Server A1 HD",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://dood.yt/w/xQZoAsamAl",
+      "label": "Vavoo Server B1 800p",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://dood.to/d/2c56n0at3evo",
+      "label": "Vavoo Server A1 HD",
+      "audioLangs": [
+        "de"
+      ]
+    }
+  ]
+}

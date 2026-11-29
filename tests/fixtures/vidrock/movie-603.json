@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795902301786,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 603,
+    "imdb": "tt0133093",
+    "title": "The Matrix",
+    "year": 1999
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://vidrock.net/api/movie/603",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"Nova\":{\"url\":\"CyEc2YGb7-Zu-xB-D1LBrABTDdwcgNcu-BpmdJcLLNYTM5z8vQxlULOjsgl03MA6OUMGSeEoaf-_bMuMcFaa14KefLvv-tK-7Qj2Hd-PzKutz1H_Eopj1VQEPgVvdjkppsAv-uEG62Fy8YLusyGzhnRVtm00N05J\",\"language\":\"English\",\"flag\":\"us\",\"type\":\"hls\"},\"Atlas\":{\"url\":\"i7YKh0TTGKRzpy5R3eZMBg8A7oDjrdiv1VgN39aR-X5eIRgTaUpNYSBAERhTA0mgSk14A1oyNiunWJNT3dYbTc-lGSI6NHwnTKPw-3MScozR2-yZmbA-KT9mPyf8--urgpQx2WuBchcD50pn8G7APJ-2hqZuVqvtD90byw\",\"language\":\"English\",\"flag\":\"us\",\"type\":\"hls\"},\"Astra\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Orion\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Luna\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Lyra\":{\"url\":\"ReWAakVfUCCka5UK_iFbxbOoJBUi4XIDFYJ0_hVnQxgUal7nvV0Rh7THpKbcLJ4OUaabeq4Lq03B4UZSIxDge6BUi7mvF4cSVw4uzkTFdZIr3f1Vr6PrH0WClDlft1B3yow0ZqJcB8L2k6UGMzB_BBkn64suGtDAAcxn1GO3VlaoAqVb6mi_WSR24f1IWlU6OJYZW_iPrKp1EgwcqIIE5qtGepjUpYXN3CP3DETKT_wCJRIu0zSaOAjWTe37P9z4CxY81kGymazTfUAqIE5ffEk6SHWJjfWi3Wz4dp0P_AXP1Z_G3A\",\"language\":\"Hindi\",\"flag\":\"ind\",\"type\":\"hls\"},\"Elara\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Vega\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Aether\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Solara\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Altair\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Cyra\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Seren\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Aeris\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Vela\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"}}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://vercetti.org/movie/k7XUShNY_WyAVb8ZmCSxU6XyCWchSNATREG5dSLYEeY.QryQmf3q/bigtits.m3u8",
+      "kind": "hls",
+      "label": "Nova (English)",
+      "headers": {
+        "Referer": "https://vidrock.net/",
+        "Origin": "https://vidrock.net"
+      }
+    },
+    {
+      "url": "https://cdn2.ngcloud.app/movie/dJYYwPLJbSZfLrcOwr9UycJdHyCZsBOOJkpHdNeGqzY.bo6yY16K/bigtits.m3u8",
+      "kind": "hls",
+      "label": "Atlas (English)",
+      "headers": {
+        "Referer": "https://vidrock.net/",
+        "Origin": "https://vidrock.net"
+      }
+    },
+    {
+      "url": "https://img1.fcxmb.com/myhls/6yue/The_Matrix_Hindi/index_266.m3u8?Expires=1795912778&KeyName=Signature&Signature=8wsHI69-H7wgSxzS5U-4Nh_eEhzbVcggA0d1ZuqkSHyKeFvpyWOdigkXzI-0liotS8hJrBmnQvh7WvutN1upCg==",
+      "kind": "hls",
+      "label": "Lyra (Hindi)",
+      "headers": {
+        "Referer": "https://vidrock.net/",
+        "Origin": "https://vidrock.net"
+      }
+    }
+  ]
+}

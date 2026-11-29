@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795902986253,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 999999999,
+    "title": "None"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://vidlink.pro/api/b/movie/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA_Ib7tMdXSo76f16jRsUeQcmKAcd0eW8g4MRKiKZT3MKm?multiLang=1",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "null"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

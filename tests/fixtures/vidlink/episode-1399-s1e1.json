@@ -1,0 +1,111 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795903127602,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 1399,
+    "imdb": "tt0944947",
+    "title": "Game of Thrones",
+    "year": 2011,
+    "season": 1,
+    "episode": 1
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://vidlink.pro/api/b/tv/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA7x-F8hK0T9NdgCMOaH1D-cGAAcdNQFYZss8Fhw/1/1?multiLang=1",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"sourceId\":\"mwVault\",\"stream\":{\"id\":\"primary\",\"captions\":[{\"id\":\"3806904176530047608\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/59d0cd9fd10728c6a56d6e3e2fc0f6b1.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4\",\"language\":\"اَلْعَرَبِيَّةُ\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"2798097859999056504\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/2ba47704a3e2b896df01d784de14d133.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4\",\"language\":\"বাংলা\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"1501061167316435248\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/b840d496ebea755acb7cf9b033f0ec82.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4\",\"language\":\"English\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"8167952166993517912\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/9862f35a90ad0830825e95463b886377.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4\",\"language\":\"Español\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"1933406731544004536\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/d5cf10607a56102e44de24ff81dfc92f.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4\",\"language\":\"Filipino\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"8995050947260942264\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/fd376b0ba1c310a9602fc328c2f9fc3f.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4\",\"language\":\"Français\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"6082794868189871192\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/b2f1785e65d0fb116b2a2c245edd938f.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4\",\"language\":\"हिन्दी\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"5536286433440400176\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/66e07f780f01d2bbb28ade411785ddcb.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4\",\"language\":\"Indonesian\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"4199830964169752824\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/0f1a400fdb383cf5f3dfc398a028b637.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4\",\"language\":\"Malay\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"780485226937155888\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/8c76052dc9587dc7a75cd56f22f94338.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4\",\"language\":\"Português\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"1441298627443472472\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/d2984b11ec58cad601d9ac9aeeec3c3e.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4\",\"language\":\"Русский\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"1356945979240581048\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/464f7d6d668c1142239e36ba4418f27e.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4\",\"language\":\"اُردُو\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"7121553502274732664\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/0b526e38eb1794c0d77aa3556884d7f5.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4\",\"language\":\"中文\",\"type\":\"srt\",\"hasCorsRestrictions\":false}],\"flags\":[\"cors-allowed\"],\"TTL\":3600,\"type\":\"dash\",\"deliveryType\":\"dash\",\"playlist\":\"https://sbcdn7.hakunaymatata.com/dash/2036860087691609120_1_1_1080_h265_169/index_web.mpd\",\"playlistHeaders\":{\"Cookie\":\"REDACTED_3\"},\"requiresProxy\":true,\"playbackMetadata\":{\"format\":\"DASH\",\"codecName\":\"hevc\",\"resolutions\":[\"1080\",\"720\",\"480\"],\"size\":\"1132719198\",\"duration\":3697},\"expiresAt\":1795782906}}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://sbcdn7.hakunaymatata.com/dash/2036860087691609120_1_1_1080_h265_169/index_web.mpd",
+      "kind": "dash",
+      "label": "VidLink",
+      "headers": {
+        "Referer": "https://vidlink.pro/",
+        "Origin": "https://vidlink.pro",
+        "Cookie": "REDACTED_3"
+      },
+      "subtitles": [
+        {
+          "url": "https://cacdn.hakunaymatata.com/subtitle/59d0cd9fd10728c6a56d6e3e2fc0f6b1.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4",
+          "format": "srt",
+          "label": "اَلْعَرَبِيَّةُ"
+        },
+        {
+          "url": "https://cacdn.hakunaymatata.com/msubt/2ba47704a3e2b896df01d784de14d133.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4",
+          "format": "srt",
+          "label": "বাংলা"
+        },
+        {
+          "url": "https://cacdn.hakunaymatata.com/subtitle/b840d496ebea755acb7cf9b033f0ec82.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4",
+          "format": "srt",
+          "label": "English",
+          "lang": "en"
+        },
+        {
+          "url": "https://cacdn.hakunaymatata.com/msubt/9862f35a90ad0830825e95463b886377.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4",
+          "format": "srt",
+          "label": "Español",
+          "lang": "es"
+        },
+        {
+          "url": "https://cacdn.hakunaymatata.com/msubt/d5cf10607a56102e44de24ff81dfc92f.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4",
+          "format": "srt",
+          "label": "Filipino"
+        },
+        {
+          "url": "https://cacdn.hakunaymatata.com/subtitle/fd376b0ba1c310a9602fc328c2f9fc3f.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4",
+          "format": "srt",
+          "label": "Français",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cacdn.hakunaymatata.com/msubt/b2f1785e65d0fb116b2a2c245edd938f.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4",
+          "format": "srt",
+          "label": "हिन्दी"
+        },
+        {
+          "url": "https://cacdn.hakunaymatata.com/subtitle/66e07f780f01d2bbb28ade411785ddcb.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4",
+          "format": "srt",
+          "label": "Indonesian"
+        },
+        {
+          "url": "https://cacdn.hakunaymatata.com/msubt/0f1a400fdb383cf5f3dfc398a028b637.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4",
+          "format": "srt",
+          "label": "Malay"
+        },
+        {
+          "url": "https://cacdn.hakunaymatata.com/subtitle/8c76052dc9587dc7a75cd56f22f94338.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4",
+          "format": "srt",
+          "label": "Português",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cacdn.hakunaymatata.com/msubt/d2984b11ec58cad601d9ac9aeeec3c3e.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4",
+          "format": "srt",
+          "label": "Русский"
+        },
+        {
+          "url": "https://cacdn.hakunaymatata.com/msubt/464f7d6d668c1142239e36ba4418f27e.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4",
+          "format": "srt",
+          "label": "اُردُو"
+        },
+        {
+          "url": "https://cacdn.hakunaymatata.com/subtitle/0b526e38eb1794c0d77aa3556884d7f5.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgzMDgzfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4",
+          "format": "srt",
+          "label": "中文"
+        }
+      ],
+      "expiresAtMs": 1795782906000
+    }
+  ]
+}

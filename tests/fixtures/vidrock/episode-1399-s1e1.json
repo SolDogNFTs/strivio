@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795902314309,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 1399,
+    "imdb": "tt0944947",
+    "title": "Game of Thrones",
+    "year": 2011,
+    "season": 1,
+    "episode": 1
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://vidrock.net/api/tv/1399/1/1",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"Nova\":{\"url\":\"8DYZgwCoZDjuLipkz5MZx4K6CAoJHewmQRKQI7e6iQRZrUfnTRpOjkoyzAwE7DVnk9W24XbBlnvsTL7zm-IoanPOZmn1UleWWbRSvMxaFUVYFkHHYuRjXGuLPPwCX0QKbZKFtviNDTJ3P7XRtrJlvMoBRB1D\",\"language\":\"English\",\"flag\":\"us\",\"type\":\"hls\"},\"Atlas\":{\"url\":\"eN4GvSqcz3KB4UpMAhXHAFy3bZHd2ZoFXcbrxIaXKoL5VUo81T6rJV90_ONg-M80KOYTkz4wx8a5Q1wqMM3flE4WZnsWpB351CczkYlVCWxCbgCG8rBT2vNCLh8H9oDK-Sxx1rMeo9_x9z6ulwotxzwt0MM1qyXPWQ\",\"language\":\"English\",\"flag\":\"us\",\"type\":\"hls\"},\"Astra\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Orion\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Luna\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Lyra\":{\"url\":\"qh_dE1h-OwaJeE7DoMUs-E5HBomgRSowu06aSQvUV3bMsq3n8YTl7xp3UV6nr3RTQNO3AZ8XLi1aZ3wnAlCAj3lUe-4PC0wvn9jdXw9VCajZ8OhPbTKqNxcrocqzNxFk8jyZIGYXJltUy1aAwcYuInv-tyHsCtHbLmonMlHkZUxkrjo4hgj1pRo4FjHUe67ABNGJFkUN3fOHfw5waLnC3y7r6nY-QL0JvSA91GQP5B0lLkxtaf33oyaozjfhyEitDuxZ3h70_YrnrLsU9pQcNsAuDQMkmwXshONGCpYI3NgRaKFLY30b7UA05SWN87JFzXEaoZl0Xdb7Hbb8WP8\",\"language\":\"English\",\"flag\":\"us\",\"type\":\"hls\"},\"Elara\":{\"url\":\"Q6jsjASrrol0zOM8QIxz0FPAuwT3XP2DycSP7ABQx9xNybjH62DpKBn0t332Krs1dSebdKUh9fyV_mqVfY3SjJ96zvjWrVrr9dOoIEFgxuAqApy-VDF8-ZuEjOhgGUyVXYA3wdPGyi_fo4iS9fQqs0aEln73O4FFdmdH9e-_ci9NLCpyrEXijXjy7JaVBIbyR3BjnnsFk6h97AQ19dweFjpUbohXX2uDwRJUsvYXliWpJZRG5xfPPFx4gjAkc-3cBIKXzPwnwejisOc89Qnqug09yM8My_wfJtXhvP8i2wzDkA_bqtS8OwOHqy8_WZpKNW9A__J_Jd-oZwvsyt8\",\"language\":\"Hindi\",\"flag\":\"ind\",\"type\":\"hls\"},\"Vega\":{\"url\":\"BvuFQlLmCxQ05Y7UFfDx2igRnqUBtI7CMzaz14r0MXa2cZNN7dFWPTecDs_lNbnoosGa_isnLP7tVEtHVFROA_-RbH1j4SxkSIsjZoGvdQc4wJ1fSoRWQaB7EhBElA0xQlxw_b0-ygq40wW6acdB3I47xNrFpRxTGjp6SGyZ3CABLFd240OOYGUa_bF3RFYULk1VFeDcTZzi_yFvatUsxa5Gxr1mL_t_kHMpOMby5NN3cJvu-Yu6ELkkNylrSU5Nmsn3mm1tX1-irZw-YduyWUsrsffkGS1dFnA4FQcEjaSU3CVOGJi4fvhIQS5DWPZPc-TBOzmuU-th2s9trt4\",\"language\":\"Tamil\",\"flag\":\"ind\",\"type\":\"hls\"},\"Aether\":{\"url\":\"6OiuF8XxssTW6BHc0sDack5mqWE1jx8sbm7aXf-bBybkrvonfywSvpoUkCqmNAfF_iHAuOjMoKD7f13UKspORCltlWXFmZ61WqYP6Sf0BiPR04jykbx2upqa2eW6rqogC0ULQGpjXOOyNTibQdw5qYVoPXTwEj0yOcBVwhslY9nqbEbffjITq2rsNshdKq4BAS9HdUDQvcbi1RXpXoQDZpg46M9u-lQ6uPXGj9EdIyBNvJWX9N2OYny6Gk3hLH9p54mK65Yi14X-L1FMblKFos35NNhF1s_-EP5qJ7kCzPnPPTLjFLOSuSoMyV59SC-sRTZEP9SYd_gACioNMGM\",\"language\":\"Hindi\",\"flag\":\"ind\",\"type\":\"hls\"},\"Solara\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Altair\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Cyra\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Seren\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Aeris\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Vela\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"}}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://vercetti.org/tv/O79RYxkvyykO1abfM-O9ca9hebe5xyWSC54rU2dq_R4.EOVZWRGp/bigtits.m3u8",
+      "kind": "hls",
+      "label": "Nova (English)",
+      "headers": {
+        "Referer": "https://vidrock.net/",
+        "Origin": "https://vidrock.net"
+      }
+    },
+    {
+      "url": "https://cdn2.ngcloud.app/tv/KrocDNwwmxJo7g9w9oXlBwAT-BuXh_wnbpXjyOFEYSI.Ln-eWiDy/bigtits.m3u8",
+      "kind": "hls",
+      "label": "Atlas (English)",
+      "headers": {
+        "Referer": "https://vidrock.net/",
+        "Origin": "https://vidrock.net"
+      }
+    },
+    {
+      "url": "https://img1.hscow.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/480/index_287.m3u8?Expires=1795912927&KeyName=Signature&Signature=PHvPp22NJzmpknKVC_NoIRIO5EMLrsidBN1RgKA-hUKm3YTPlQbfItDZiMg8bpfHeexXzi1OpRpWQAdPd3o9Dg==",
+      "kind": "hls",
+      "label": "Lyra (English)",
+      "headers": {
+        "Referer": "https://vidrock.net/",
+        "Origin": "https://vidrock.net"
+      }
+    },
+    {
+      "url": "https://img1.hscow.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/720/index_287.m3u8?Expires=1795912927&KeyName=Signature&Signature=i_XHTDijNH0cveEJe0KRJc8pZ_-j12Hd7kz0w_QcO27NM2bfDib9qanHOYkk_8BhjxJysde7M_URvch1V5LEDw==",
+      "kind": "hls",
+      "label": "Elara (Hindi)",
+      "headers": {
+        "Referer": "https://vidrock.net/",
+        "Origin": "https://vidrock.net"
+      }
+    },
+    {
+      "url": "https://img1.fcxmb.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/720/index_266.m3u8?Expires=1795912927&KeyName=Signature&Signature=Yn_dovNBI70nFk0mv7TwrB6Mo7CrXcoR738fj5e724Ap8Ni1hNZnuXzq1Zp_ohtM53bgtJEdxWvgmMDUyh2tCA==",
+      "kind": "hls",
+      "label": "Vega (Tamil)",
+      "headers": {
+        "Referer": "https://vidrock.net/",
+        "Origin": "https://vidrock.net"
+      }
+    },
+    {
+      "url": "https://img1.fcxmb.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/480/index_266.m3u8?Expires=1795912927&KeyName=Signature&Signature=_L2vWzSiVeaHLhXklyaKMg3Y8rOXX7l_DEjHiqu36WYE2NlVXio2J1_h6WdrjEEVL_4MSJm1C6Bs0JPHFVHxBQ==",
+      "kind": "hls",
+      "label": "Aether (Hindi)",
+      "headers": {
+        "Referer": "https://vidrock.net/",
+        "Origin": "https://vidrock.net"
+      }
+    }
+  ]
+}

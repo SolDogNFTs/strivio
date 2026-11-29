@@ -1,0 +1,10 @@
+{
+  "id": "dev.strivio.provider.animesaturn",
+  "name": "AnimeSaturn",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["it"],
+  "permissions": { "hosts": ["www.animesaturn.net", "play.saturncdn.net"], "eval": false, "browser": false },
+  "config": { "base_url": "https://www.animesaturn.net", "player_url": "https://play.saturncdn.net" }
+}

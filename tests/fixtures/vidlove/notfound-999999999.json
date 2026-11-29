@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795902950292,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 999999999,
+    "title": "None"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://punkflix.net/movie/999999999.json",
+      "status": 403,
+      "headers": {
+        "content-type": "text/html"
+      },
+      "text": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n"
+    }
+  ],
+  "expect": {
+    "error": "blocked"
+  }
+}

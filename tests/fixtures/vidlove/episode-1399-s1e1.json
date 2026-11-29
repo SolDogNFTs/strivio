@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795902949598,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 1399,
+    "imdb": "tt0944947",
+    "title": "Game of Thrones",
+    "year": 2011,
+    "season": 1,
+    "episode": 1
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://punkflix.net/tv/1399/1/1.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json;charset=utf-8"
+      },
+      "text": "{\"id\":\"db796ef3260a0a703fad096f7e992a20\",\"title\":\"Winter Is Coming\",\"year\":2011,\"type\":\"Episode\",\"direct_playable\":true,\"duration_ms\":3697000,\"container\":\"mov\",\"quality\":{\"resolution\":\"1920x1080\",\"video_codec\":\"h264\",\"video_bitrate_kbps\":1957,\"total_bitrate_kbps\":2123,\"hdr\":\"SDR\"},\"stream\":{\"original\":\"https://media.punkflix.net/s/a00e5970e257eeb9898769c6e447db5b2dfdb531/index.m3u8?t=REDACTED_1&s=5e9ffffd1877ecadc0d6893d21a4cc273b76fd96937b7ced040661245bfda0fa\",\"remux\":null,\"hls\":\"https://media.punkflix.net/s/a00e5970e257eeb9898769c6e447db5b2dfdb531/index.m3u8?t=REDACTED_1&s=5e9ffffd1877ecadc0d6893d21a4cc273b76fd96937b7ced040661245bfda0fa\"},\"remux_playable\":true,\"expires_in_sec\":14400,\"audio\":[{\"codec\":\"aac\",\"language\":\"und\",\"channels\":2,\"default\":true}],\"subtitles\":[],\"series\":\"Game of Thrones\",\"season\":1,\"episode\":1}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://media.punkflix.net/s/a00e5970e257eeb9898769c6e447db5b2dfdb531/index.m3u8?t=REDACTED_1&s=5e9ffffd1877ecadc0d6893d21a4cc273b76fd96937b7ced040661245bfda0fa",
+      "kind": "hls",
+      "label": "Vidlove Darkmatter",
+      "headers": {
+        "Referer": "https://player.vidmario.net/",
+        "Origin": "https://player.vidmario.net"
+      }
+    }
+  ]
+}

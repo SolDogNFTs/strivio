@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-29",
+  "now": 1795955733386,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "title": "Zzqx",
+    "year": 2030
+  },
+  "requests": [],
+  "expect": {
+    "error": "notFound"
+  }
+}

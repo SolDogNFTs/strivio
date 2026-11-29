@@ -1,0 +1,10 @@
+{
+  "id": "dev.strivio.provider.doramasflix",
+  "name": "Doramasflix",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["es"],
+  "permissions": { "hosts": ["user-api.seriesapi.co"], "eval": false, "browser": false },
+  "config": { "base_url": "https://doramasflix.co", "api_url": "https://user-api.seriesapi.co/graphql", "app": "com.asiapp.doramasgo" }
+}

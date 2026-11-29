@@ -1,0 +1,10 @@
+{
+  "id": "dev.strivio.provider.altadefinizione01",
+  "name": "Altadefinizione01",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["it"],
+  "permissions": { "hosts": [], "eval": false, "browser": false },
+  "config": { "base_url": "https://altadefinizione-01.ws", "player_url": "https://v.vidxgo.co" }
+}

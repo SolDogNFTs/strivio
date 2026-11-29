@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795901676918,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 603,
+    "imdb": "tt0133093",
+    "title": "The Matrix",
+    "year": 1999,
+    "titles": [
+      {
+        "lang": "de",
+        "title": "Matrix"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://einschalten.in/api/movies/603/watch",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"releaseName\":\"The.Matrix.1999.GERMAN.iNTERNAL.AC3.DVDRip.x264-UPRiSiNG\",\"streamUrl\":\"https://vide0.net/e/u47sxo1mqsco\"}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://vide0.net/e/u47sxo1mqsco",
+      "label": "Einschalten",
+      "audioLangs": [
+        "de"
+      ]
+    }
+  ]
+}

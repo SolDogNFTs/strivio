@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.provider.einschalten",
+  "name": "Einschalten",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["de"],
+  "permissions": {
+    "hosts": ["einschalten.in"],
+    "eval": false,
+    "browser": false
+  },
+  "config": { "base_url": "https://einschalten.in" }
+}

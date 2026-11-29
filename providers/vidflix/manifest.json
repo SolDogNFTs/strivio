@@ -1,0 +1,10 @@
+{
+  "id": "dev.strivio.provider.vidflix",
+  "name": "Vidflix",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["en"],
+  "permissions": { "hosts": ["vidprime.top"], "eval": false, "browser": false },
+  "config": { "base_url": "https://vidprime.top", "player_key": "f3b72e73c80c9a996574379798703796a1936efa3516a7105cb0e43048b46b5a" }
+}

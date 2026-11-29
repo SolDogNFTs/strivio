@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795903618581,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 999999999,
+    "title": "Zzqx Nonexistent Title Qq",
+    "year": 2030
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://zotrof.com/770fbb7/api_search.php?searchword=Zzqx%20Nonexistent%20Title%20Qq&offset=0&limit=20&folder=770fbb7&pr=zotrof",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"films\":[],\"hasMore\":false,\"total\":0}"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

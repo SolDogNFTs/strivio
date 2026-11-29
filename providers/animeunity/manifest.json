@@ -1,0 +1,10 @@
+{
+  "id": "dev.strivio.provider.animeunity",
+  "name": "AnimeUnity",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["it"],
+  "permissions": { "hosts": ["animeunity.cx"], "eval": false, "browser": false },
+  "config": { "base_url": "https://animeunity.cx" }
+}

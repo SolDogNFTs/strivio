@@ -1,0 +1,10 @@
+{
+  "id": "dev.strivio.provider.videm",
+  "name": "Videm",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["en", "es", "fr"],
+  "permissions": { "hosts": ["videm.buzz"], "eval": false, "browser": false },
+  "config": { "base_url": "https://videm.buzz", "lang": "en" }
+}

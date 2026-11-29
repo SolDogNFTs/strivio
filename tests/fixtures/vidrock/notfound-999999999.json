@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795902315264,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 999999999,
+    "title": "None"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://vidrock.net/api/movie/999999999",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"Nova\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Atlas\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Astra\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Orion\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Luna\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Lyra\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Elara\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Vega\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Aether\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Solara\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Altair\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Cyra\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Seren\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Aeris\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Vela\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"}}"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "dev.strivio.provider.filmpalast",
+  "name": "FilmPalast",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["de"],
+  "permissions": { "hosts": ["filmpalast.to"], "eval": false, "browser": false },
+  "config": { "base_url": "https://filmpalast.to" }
+}

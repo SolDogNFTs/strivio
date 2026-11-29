@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795903658373,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 603,
+    "imdb": "tt0133093",
+    "title": "The Matrix",
+    "year": 1999,
+    "titles": [
+      {
+        "lang": "fr",
+        "title": "Matrix"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://fs012.lol/engine/ajax/search.php",
+      "body": "query=Matrix&page=1",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "text": "<div class='search-item' onclick=\"location.href='/9841-matrix-film-streaming-complet-vf.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w400/pEoqbqtLc4CcwDUDqxmEDSWpWTZ.jpg' alt='Matrix' loading='lazy'></div><div class='search-info'><div class='search-title'>Matrix (1999)</div></div></div><div class='search-item' onclick=\"location.href='/15110262-matrix-resurrections.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w400/8c4a8kE7PizaGQQnditMmI1xbRp.jpg' alt='Matrix Resurrections' loading='lazy'></div><div class='search-info'><div class='search-title'>Matrix Resurrections (2021)</div></div></div><div class='search-item' onclick=\"location.href='/2972-matrix-reloaded-film-streaming-complet-vf.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w400/4ZVnFZUjahpLz7B42mkVjtEl9Wl.jpg' alt='Matrix Reloaded' loading='lazy'></div><div class='search-info'><div class='search-title'>Matrix Reloaded (2003)</div></div></div><div class='search-item' onclick=\"location.href='/2270-matrix-revolutions-film-streaming-complet-vf.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w400/xOCeckuZDzqydvt3vLlzftZkef1.jpg' alt='Matrix Revolutions' loading='lazy'></div><div class='search-info'><div class='search-title'>Matrix Revolutions (2003)</div></div></div><div class='search-item' onclick=\"location.href='/15136642-a-glitch-in-the-matrix.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w300/bn0BLVadmvzq6MmJ0n97MLxGpNQ.jpg' alt='A Glitch in the Matrix' loading='lazy'></div><div class='search-info'><div class='search-title'>A Glitch in the Matrix (2021)</div></div></div><div class='search-item' onclick=\"location.href='/3111-animatrix-film-streaming-complet-vf.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w300/qjypQ8NtQsKl8lEtD5Rr1ezI0e2.jpg' alt='Animatrix' loading='lazy'></div><div class='search-info'><div class='search-title'>Animatrix (2003)</div></div></div><div class='search-item' onclick=\"location.href='/15136514-armitage-iii-poly-matrix.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w300/7sUCRdjGe7VggDCGIHywfguYdAK.jpg' alt='Armitage III: Poly-Matrix' loading='lazy'></div><div class='search-info'><div class='search-title'>Armitage III: Poly-Matrix (1996)</div></div></div><div class='search-item' onclick=\"location.href='/16335-agence-matrix-saison-1-streaming-complet-vf-vostfr.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w400/b6IOwEhu19ebZIKCUxIplSZZw4A.jpg' alt='Agence Matrix' loading='lazy'></div><div class='search-info'><div class='search-title'>Agence Matrix - Saison 1</div></div></div>"
+    },
+    {
+      "method": "GET",
+      "url": "https://fs012.lol/engine/ajax/film_api.php?id=9841",
+      "status": 200,
+      "headers": {
+        "content-length": "4132",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"players\":{\"premium\":{\"default\":\"https://fsvid.lol/embed-cmgdh4w8tx8k.html\",\"vff\":\"https://fsvid.lol/embed-cmgdh4w8tx8k.html\",\"vfq\":\"https://fsvid.lol/embed-fjrzk6oxqudo.html\"},\"vidzy\":{\"default\":\"https://vidzy.org/embed-yti6xqjp2ulr.html\",\"vff\":\"https://vidzy.org/embed-i6kzujc5kvzq.html\",\"vfq\":\"https://vidzy.org/embed-273f1agjykjj.html\"},\"uqload\":{\"default\":\"https://uqload.vc/embed-p44nkmonx8pe.html\",\"vff\":\"https://uqload.vc/embed-p44nkmonx8pe.html\",\"vfq\":\"https://uqload.vc/embed-wm0lt6don3xj.html\"},\"dood\":{\"default\":\"https://playmogo.com/e/hx4cb40eo4mv\",\"vff\":\"https://playmogo.com/e/hx4cb40eo4mv\",\"vfq\":\"https://trakx.lol/tokyo/newPlayer.php?id=b3d5ca2d-33a5-478e-87b1-944f8789ce7d\"},\"voe\":{\"default\":\"https://sandratableother.com/e/2ybio0inso1j\",\"vff\":\"https://sandratableother.com/e/2ybio0inso1j\"},\"netu\":{\"default\":\"c4uCOLtf8qr7\",\"vff\":\"c4uCOLtf8qr7\",\"vfq\":\"IQ6u3GUtOv9H\"}},\"meta\":{\"affiche\":\"https://image.tmdb.org/t/p/w400/pEoqbqtLc4CcwDUDqxmEDSWpWTZ.jpg\",\"affiche2\":\"https://image.tmdb.org/t/p/w300/icmmSD4vTTDKOq2vvdulafOGw93.jpg\",\"trailer\":\"8xx91zoASLY\",\"tagz\":\"f-603\",\"bkp\":\"\\\\\\\"Keanu Reeves (Neo) - https://image.tmdb.org/t/p/w300/8RZLOyYGsoRe9p44q3xin9QkMHv.jpg\\\\\\\", \\\\\\\"Laurence Fishburne (Morpheus) - https://image.tmdb.org/t/p/w300/iwx7h0AfWMm9K4sMmhru3ShSra.jpg\\\\\\\", \\\\\\\"Carrie-Anne Moss (Trinity) - https://image.tmdb.org/t/p/w300/xD4jTA3KmVp5Rq3aHcymL9DUGjD.jpg\\\\\\\", \\\\\\\"Hugo Weaving (Agent Smith) - https://image.tmdb.org/t/p/w300/t4ScpYIHlXVD41scEyiGdQDYflX.jpg\\\\\\\", \\\\\\\"Gloria Foster (Oracle) - https://image.tmdb.org/t/p/w300/AriGXtC9fjBOia9Zr8CZjn4o3rx.jpg\\\\\\\", \\\\\\\"Joe Pantoliano (Cypher) - https://image.tmdb.org/t/p/w300/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg\\\\\\\", \\\\\\\"Marcus Chong (Tank) - https://image.tmdb.org/t/p/w300/q9HQttibTj2MoXVtLjq2kKqmPrE.jpg\\\\\\\", \\\\\\\"Julian Arahanga (Apoc) - https://image.tmdb.org/t/p/w300/g2YkF3PWSJU1vTKuURBH0DOMblm.jpg\\\\\\\"\"},\"cast\":{\"cast\":[{\"n\":\"Keanu Reeves\",\"r\":\"Neo\",\"p\":\"/kEoUZKEG7dzbCESDjd0CKAN1r0n.jpg\"},{\"n\":\"Laurence Fishburne\",\"r\":\"Morpheus\",\"p\":\"/2GbXERENPpl5MmlqOLlPVaVtifD.jpg\"},{\"n\":\"Carrie-Anne Moss\",\"r\":\"Trinity\",\"p\":\"/xD4jTA3KmVp5Rq3aHcymL9DUGjD.jpg\"},{\"n\":\"Hugo Weaving\",\"r\":\"Agent Smith\",\"p\":\"/lSC8Et0PYi5zeQb3IpPkFje7hgR.jpg\"},{\"n\":\"Gloria Foster\",\"r\":\"Oracle\",\"p\":\"/AriGXtC9fjBOia9Zr8CZjn4o3rx.jpg\"},{\"n\":\"Joe Pantoliano\",\"r\":\"Cypher\",\"p\":\"/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg\"},{\"n\":\"Marcus Chong\",\"r\":\"Tank\",\"p\":\"/q9HQttibTj2MoXVtLjq2kKqmPrE.jpg\"},{\"n\":\"Julian Arahanga\",\"r\":\"Apoc\",\"p\":\"/g2YkF3PWSJU1vTKuURBH0DOMblm.jpg\"},{\"n\":\"Matt Doran\",\"r\":\"Mouse\",\"p\":\"/4HtMShAbsZ2AyFtq5z3bOVrvw2s.jpg\"},{\"n\":\"Belinda McClory\",\"r\":\"Switch\",\"p\":\"/wfTCwkIDJjH5k5DtuvcjP52PrLc.jpg\"},{\"n\":\"Anthony Ray Parker\",\"r\":\"Dozer\",\"p\":\"/k03O1ClFvGRSedUnK0sAjTkrogX.jpg\"},{\"n\":\"Paul Goddard\",\"r\":\"Agent Brown\",\"p\":\"/z6XP6Xhkh5ZE88gBOz2FnVQaKuf.jpg\"},{\"n\":\"Robert Taylor\",\"r\":\"Agent Jones\",\"p\":\"/wjeEGFarZNyvrqLL4W52eXnAnXe.jpg\"},{\"n\":\"David Aston\",\"r\":\"Rhineheart\",\"p\":\"/98TG57IaWdMGBG41NHsUIWtecPX.jpg\"},{\"n\":\"Marc Aden Gray\",\"r\":\"Choi\",\"p\":\"/veXu6ByX3OKooI9WBX6dg9U75B5.jpg\"},{\"n\":\"Ada Nicodemou\",\"r\":\"Dujour\",\"p\":\"/n3KziDmCiKdaPfk0A88LN8kyf6Y.jpg\"},{\"n\":\"Deni Gordon\",\"r\":\"Priestess\",\"p\":\"\"},{\"n\":\"Rowan Witt\",\"r\":\"Spoon Boy\",\"p\":\"/2DBXtPC8HUL9pvxNhkdPbHA93kj.jpg\"},{\"n\":\"Eleanor Witt\",\"r\":\"Potential\",\"p\":\"\"},{\"n\":\"Tamara Brown\",\"r\":\"Potential\",\"p\":\"/2H6dMpJy2Zw9tC3jt9ztPE9hwVB.jpg\"},{\"n\":\"Janaya Pender\",\"r\":\"Potential\",\"p\":\"\"},{\"n\":\"Adryn White\",\"r\":\"Potential\",\"p\":\"\"},{\"n\":\"Natalie Tjen\",\"r\":\"Potential\",\"p\":\"\"},{\"n\":\"Bill Young\",\"r\":\"Lieutenant\",\"p\":\"/5FQC1XSeuIGE8r4vj0sFhY4zPCq.jpg\"},{\"n\":\"David O'Connor\",\"r\":\"FedEx Man\",\"p\":\"\"},{\"n\":\"Jeremy Ball\",\"r\":\"Businessman\",\"p\":\"/rBtgBZ66Uzf3nEJrNWMttBLIWah.jpg\"},{\"n\":\"Fiona Johnson\",\"r\":\"Woman in Red\",\"p\":\"/oa1EOs4o8Pe0MI3PGbLDPPPwtcw.jpg\"},{\"n\":\"Harry Lawrence\",\"r\":\"Old Man\",\"p\":\"\"},{\"n\":\"Steve Dodd\",\"r\":\"Blind Man\",\"p\":\"/3H4Lqrs2j2OYsDagB8Vd29H5DaX.jpg\"},{\"n\":\"Luke Quinton\",\"r\":\"Security Guard\",\"p\":\"\"},{\"n\":\"Lawrence Woodward\",\"r\":\"Guard\",\"p\":\"\"},{\"n\":\"Michael Butcher\",\"r\":\"Cop Who Captures Neo\",\"p\":\"\"},{\"n\":\"Bernard Ledger\",\"r\":\"Big Cop\",\"p\":\"\"},{\"n\":\"Chris Pattinson\",\"r\":\"Cop\",\"p\":\"\"},{\"n\":\"Robert Simper\",\"r\":\"Cop\",\"p\":\"\"},{\"n\":\"Nigel Harbach\",\"r\":\"Parking Cop\",\"p\":\"\"},{\"n\":\"Nash Edgerton\",\"r\":\"Resistance Member\",\"p\":\"/qaqSjQXRjTyCKChgVtBSHnnWbb9.jpg\"}],\"crew\":[{\"d\":\"Editing\",\"j\":\"Editor\",\"n\":\"Zach Staenberg\",\"p\":\"/fTE4gvedUe9xJRAdKUnCM09TkwZ.jpg\"},{\"d\":\"Production\",\"j\":\"Casting\",\"n\":\"Mali Finn\",\"p\":\"\"},{\"d\":\"Art\",\"j\":\"Art Direction\",\"n\":\"Hugh Bateup\",\"p\":\"\"},{\"d\":\"Production\",\"j\":\"Producer\",\"n\":\"Joel Silver\",\"p\":\"/5YWxIdEql8yyGWIcF1X3QPQ40u6.jpg\"},{\"d\":\"Sound\",\"j\":\"Original Music Composer\",\"n\":\"Don Davis\",\"p\":\"/39dDBsvnw05JCw1Qft9h6wMgVB2.jpg\"},{\"d\":\"Costume & Make-Up\",\"j\":\"Costume Design\",\"n\":\"Kym Barrett\",\"p\":\"/cZ3jE9PNY6kiI45kFUOIjeyxPlU.jpg\"},{\"d\":\"Camera\",\"j\":\"Director of Photography\",\"n\":\"Bill Pope\",\"p\":\"/kpakvuSrk1D9D8WMt5SOi4Rs2EV.jpg\"},{\"d\":\"Production\",\"j\":\"Casting\",\"n\":\"Shauna Wolifson\",\"p\":\"\"},{\"d\":\"Art\",\"j\":\"Art Direction\",\"n\":\"Michelle McGahey\",\"p\":\"\"},{\"d\":\"Art\",\"j\":\"Production Design\",\"n\":\"Owen Paterson\",\"p\":\"\"},{\"d\":\"Art\",\"j\":\"Set Decoration\",\"n\":\"Lisa Brennan\",\"p\":\"\"},{\"d\":\"Lighting\",\"j\":\"Rigging Gaffer\",\"n\":\"Colin Wyatt\",\"p\":\"\"},{\"d\":\"Lighting\",\"j\":\"Rigging Gaffer\",\"n\":\"Stephen Johnstone\",\"p\":\"\"},{\"d\":\"Editing\",\"j\":\"Assistant Editor\",\"n\":\"Tom Costain\",\"p\":\"\"},{\"d\":\"Editing\",\"j\":\"Assistant Editor\",\"n\":\"Jenny Hicks\",\"p\":\"\"},{\"d\":\"Lighting\",\"j\":\"Rigging Gaffer\",\"n\":\"Paul Cumming\",\"p\":\"\"},{\"d\":\"Camera\",\"j\":\"Second Unit Director of Photography\",\"n\":\"Ross Emery\",\"p\":\"\"},{\"d\":\"Lighting\",\"j\":\"Rigging Gaffer\",\"n\":\"Chris Loveday\",\"p\":\"\"},{\"d\":\"Camera\",\"j\":\"Key Grip\",\"n\":\"Jay Munro\",\"p\":\"\"},{\"d\":\"Editing\",\"j\":\"Assistant Editor\",\"n\":\"Basia Ozerski\",\"p\":\"\"},{\"d\":\"Editing\",\"j\":\"First Assistant Editor\",\"n\":\"Peter Skarratt\",\"p\":\"\"},{\"d\":\"Camera\",\"j\":\"Dolly Grip\",\"n\":\"Greg King\",\"p\":\"\"},{\"d\":\"Camera\",\"j\":\"Second Assistant Camera\",\"n\":\"Adrien Seffrin\",\"p\":\"\"},{\"d\":\"Editing\",\"j\":\"Assistant Editor\",\"n\":\"John Lee\",\"p\":\"\"},{\"d\":\"Lighting\",\"j\":\"Rigging Grip\",\"n\":\"David Hird\",\"p\":\"\"},{\"d\":\"Camera\",\"j\":\"Dolly Grip\",\"n\":\"Michael Vivian\",\"p\":\"\"},{\"d\":\"Camera\",\"j\":\"Dolly Grip\",\"n\":\"Mal Booth\",\"p\":\"\"},{\"d\":\"Editing\",\"j\":\"Negative Cutter\",\"n\":\"Mo Henry\",\"p\":\"\"},{\"d\":\"Editing\",\"j\":\"Color Timer\",\"n\":\"David Orr\",\"p\":\"\"},{\"d\":\"Camera\",\"j\":\"Key Grip\",\"n\":\"Ray Brown\",\"p\":\"\"},{\"d\":\"Lighting\",\"j\":\"Rigging Gaffer\",\"n\":\"Ken Talbot\",\"p\":\"\"},{\"d\":\"Camera\",\"j\":\"Dolly Grip\",\"n\":\"Aron Walker\",\"p\":\"\"},{\"d\":\"Camera\",\"j\":\"First Assistant \\\"A\\\" Camera\",\"n\":\"David Elmes\",\"p\":\"\"},{\"d\":\"Lighting\",\"j\":\"Rigging Gaffer\",\"n\":\"Miles Jones\",\"p\":\"\"},{\"d\":\"Lighting\",\"j\":\"Rigging Gaffer\",\"n\":\"Craig Bryant\",\"p\":\"\"},{\"d\":\"Lighting\",\"j\":\"Rigging Gaffer\",\"n\":\"Paul Moyes\",\"p\":\"\"},{\"d\":\"Directing\",\"j\":\"Second Assistant Director\",\"n\":\"Tom Read\",\"p\":\"\"},{\"d\":\"Directing\",\"j\":\"Second Assistant Director\",\"n\":\"Noni Roy\",\"p\":\"\"},{\"d\":\"Directing\",\"j\":\"Third Assistant Director\",\"n\":\"Paul Sullivan\",\"p\":\"\"},{\"d\":\"Art\",\"j\":\"Standby Painter\",\"n\":\"Tony Piliotis\",\"p\":\"\"},{\"d\":\"Costume & Make-Up\",\"j\":\"Key Makeup Artist\",\"n\":\"Nikki Gooley\",\"p\":\"\"},{\"d\":\"Costume & Make-Up\",\"j\":\"Costumer\",\"n\":\"Andrea Hood\",\"p\":\"\"},{\"d\":\"Art\",\"j\":\"Standby Painter\",\"n\":\"Jon Stiles\",\"p\":\"\"},{\"d\":\"Sound\",\"j\":\"First Assistant Sound Editor\",\"n\":\"Nancy Barker\",\"p\":\"\"},{\"d\":\"Sound\",\"j\":\"Foley Mixer\",\"n\":\"Mary Jo Lang\",\"p\":\"\"},{\"d\":\"Sound\",\"j\":\"Foley Artist\",\"n\":\"John Roesch\",\"p\":\"/sdVwSbK33OmcniJhX8ZkTByQmLQ.jpg\"},{\"d\":\"Sound\",\"j\":\"Foley Editor\",\"n\":\"Valerie Davidson\",\"p\":\"\"},{\"d\":\"Sound\",\"j\":\"Assistant Sound Editor\",\"n\":\"Barbara Delpuech\",\"p\":\"\"},{\"d\":\"Sound\",\"j\":\"Foley Artist\",\"n\":\"Hilda Hodges\",\"p\":\"\"},{\"d\":\"Directing\",\"j\":\"Second Unit First Assistant Director\",\"n\":\"Toby Pease\",\"p\":\"\"},{\"d\":\"Production\",\"j\":\"Assistant Unit Manager\",\"n\":\"Grayden Le Breton\",\"p\":\"\"},{\"d\":\"Sound\",\"j\":\"Assistant Sound Editor\",\"n\":\"David McRell\",\"p\":\"\"},{\"d\":\"Sound\",\"j\":\"Foley Mixer\",\"n\":\"Carolyn Tapp\",\"p\":\"\"},{\"d\":\"Production\",\"j\":\"Production Accountant\",\"n\":\"Marge Rowland\",\"p\":\"\"},{\"d\":\"Sound\",\"j\":\"ADR Mixer\",\"n\":\"Thomas J. O'Connell\",\"p\":\"\"},{\"d\":\"Editing\",\"j\":\"First Assistant Editor\",\"n\":\"Catherine Chase\",\"p\":\"\"},{\"d\":\"Editing\",\"j\":\"First Assistant Editor\",\"n\":\"Noelleen Westcombe\",\"p\":\"\"},{\"d\":\"Sound\",\"j\":\"Assistant Sound Editor\",\"n\":\"Frank Long\",\"p\":\"\"},{\"d\":\"Art\",\"j\":\"Props\",\"n\":\"Fletcher Moules\",\"p\":\"/bCXkOXJTDEwuOOdVzxfgvrTst75.jpg\"},{\"d\":\"Production\",\"j\":\"Associate Producer\",\"n\":\"Richard Mirisch\",\"p\":\"\"},{\"d\":\"Art\",\"j\":\"Set Designer\",\"n\":\"Jacinta Leong\",\"p\":\"\"},{\"d\":\"Art\",\"j\":\"Set Designer\",\"n\":\"Sarah Light\",\"p\":\"\"},{\"d\":\"Visual Effects\",\"j\":\"Special Effects Supervisor\",\"n\":\"Brian Cox\",\"p\":\"\"},{\"d\":\"Sound\",\"j\":\"Sound Effects Editor\",\"n\":\"David Grimaldi\",\"p\":\"\"},{\"d\":\"Production\",\"j\":\"Executive Producer\",\"n\":\"Bruce Berman\",\"p\":\"/sRhxhDOXo2MPcUvU32TFbDyQtJu.jpg\"},{\"d\":\"Production\",\"j\":\"Associate Producer\",\"n\":\"Carol Hughes\",\"p\":\"\"},{\"d\":\"Art\",\"j\":\"Assistant Art Director\",\"n\":\"Fiona Scott\",\"p\":\"\"},{\"d\":\"Art\",\"j\":\"Art Department Coordinator\",\"n\":\"Trish Foreman\",\"p\":\"\"},{\"d\":\"Art\",\"j\":\"Set Designer\",\"n\":\"Andrew Powell\",\"p\":\"\"},{\"d\":\"Directing\",\"j\":\"Script Supervisor\",\"n\":\"Victoria Sullivan\",\"p\":\"\"},{\"d\":\"Camera\",\"j\":\"Camera Operator\",\"n\":\"Robert Agganis\",\"p\":\"\"},{\"d\":\"Costume & Make-Up\",\"j\":\"Hairstylist\",\"n\":\"Cheryl Williams\",\"p\":\"\"},{\"d\":\"Production\",\"j\":\"Production Coordinator\",\"n\":\"Megan Worthy\",\"p\":\"\"},{\"d\":\"Production\",\"j\":\"Unit Production Manager\",\"n\":\"Carol Hughes\",\"p\":\"\"},{\"d\":\"Camera\",\"j\":\"Still Photographer\",\"n\":\"Jasin Boland\",\"p\":\"\"},{\"d\":\"Production\",\"j\":\"Executive Producer\",\"n\":\"Barrie M. Osborne\",\"p\":\"/xWtXYk6M5NFroddcQDviLlxOnkU.jpg\"},{\"d\":\"Lighting\",\"j\":\"Gaffer\",\"n\":\"Reg Garside\",\"p\":\"\"},{\"d\":\"Costume & Make-Up\",\"j\":\"Costume Supervisor\",\"n\":\"Lyn Askew\",\"p\":\"\"},{\"d\":\"Production\",\"j\":\"Publicist\",\"n\":\"Fiona Searson\",\"p\":\"\"},{\"d\":\"Visual Effects\",\"j\":\"Special Effects Supervisor\",\"n\":\"Steve Courtley\",\"p\":\"\"},{\"d\":\"Costume & Make-Up\",\"j\":\"Makeup Artist\",\"n\":\"Deborah Taylor\",\"p\":\"\"},{\"d\":\"Visual Effects\",\"j\":\"Visual Effects Supervisor\",\"n\":\"John Gaeta\",\"p\":\"/kUzIrTvPr8g4vbVXxDd36IgfuGR.jpg\"},{\"d\":\"Visual Effects\",\"j\":\"Visual Effects Designer\",\"n\":\"Simon Whiteley\",\"p\":\"/8YyXX0AjnTHOCKVBvsDDrLDfjOF.jpg\"},{\"d\":\"Directing\",\"j\":\"First Assistant Director\",\"n\":\"James McTeigue\",\"p\":\"/8aUklN9PpswTG8DnhVAY92koRMC.jpg\"},{\"d\":\"Directing\",\"j\":\"First Assistant Director\",\"n\":\"Colin Fletcher\",\"p\":\"\"},{\"d\":\"Costume & Make-Up\",\"j\":\"Costume Assistant\",\"n\":\"Michael Wilkinson\",\"p\":\"/tD8iThER9b45YaDqgOqtAFFmEHd.jpg\"},{\"d\":\"Visual Effects\",\"j\":\"Visual Effects Supervisor\",\"n\":\"Janek Sirrs\",\"p\":\"/iCRIX7FxWkKgJJSeOAEwfpLLECe.jpg\"},{\"d\":\"Directing\",\"j\":\"Director\",\"n\":\"Lana Wachowski\",\"p\":\"/5KuRHnoH8UkSCFHMKf4YjKOvzOM.jpg\"},{\"d\":\"Writing\",\"j\":\"Writer\",\"n\":\"Lana Wachowski\",\"p\":\"/5KuRHnoH8UkSCFHMKf4YjKOvzOM.jpg\"},{\"d\":\"Writing\",\"j\":\"Writer\",\"n\":\"Lilly Wachowski\",\"p\":\"/rCScAjSpeKA19BLNR07MqNNeeTT.jpg\"},{\"d\":\"Directing\",\"j\":\"Director\",\"n\":\"Lilly Wachowski\",\"p\":\"/rCScAjSpeKA19BLNR07MqNNeeTT.jpg\"}]}}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://fsvid.lol/embed-cmgdh4w8tx8k.html",
+      "label": "Premium (TrueFrench)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://fsvid.lol/embed-fjrzk6oxqudo.html",
+      "label": "Premium (French)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "audioLangs": [
+        "fr-CA"
+      ]
+    },
+    {
+      "url": "https://vidzy.org/embed-i6kzujc5kvzq.html",
+      "label": "Vidzy (TrueFrench)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://vidzy.org/embed-273f1agjykjj.html",
+      "label": "Vidzy (French)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "audioLangs": [
+        "fr-CA"
+      ]
+    },
+    {
+      "url": "https://vidzy.org/embed-yti6xqjp2ulr.html",
+      "label": "Vidzy",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      }
+    },
+    {
+      "url": "https://uqload.vc/embed-p44nkmonx8pe.html",
+      "label": "Uqload (TrueFrench)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://uqload.vc/embed-wm0lt6don3xj.html",
+      "label": "Uqload (French)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "audioLangs": [
+        "fr-CA"
+      ]
+    },
+    {
+      "url": "https://playmogo.com/e/hx4cb40eo4mv",
+      "label": "Dood (TrueFrench)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://trakx.lol/tokyo/newPlayer.php?id=b3d5ca2d-33a5-478e-87b1-944f8789ce7d",
+      "label": "Dood (French)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "audioLangs": [
+        "fr-CA"
+      ]
+    },
+    {
+      "url": "https://sandratableother.com/e/2ybio0inso1j",
+      "label": "Voe (TrueFrench)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "audioLangs": [
+        "fr"
+      ]
+    }
+  ]
+}

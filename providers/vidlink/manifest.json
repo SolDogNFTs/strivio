@@ -1,0 +1,13 @@
+{
+  "id": "dev.strivio.provider.vidlink",
+  "name": "VidLink",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["en"],
+  "permissions": { "hosts": ["vidlink.pro"], "eval": false, "browser": false },
+  "config": {
+    "base_url": "https://vidlink.pro",
+    "key": "c75136c5668bbfe65a7ecad431a745db68b5f381555b38d8f6c699449cf11fcd"
+  }
+}

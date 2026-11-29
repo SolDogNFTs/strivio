@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795903912804,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 99999999,
+    "title": "Zzqxv Nonexistent",
+    "year": 2000,
+    "season": 1,
+    "episode": 1,
+    "absoluteEpisode": 1
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://aniworld.to/ajax/seriesSearch?keyword=Zzqxv%20Nonexistent",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "setCookies": [
+        "__ddg8_=REDACTED_3; Domain=.aniworld.to; Path=/; Expires=Sat, 28-Nov-2026 22:31:53 GMT",
+        "__ddg10_=REDACTED_5; Domain=.aniworld.to; Path=/; Expires=Sat, 28-Nov-2026 22:31:53 GMT",
+        "__ddg9_=REDACTED_4; Domain=.aniworld.to; Path=/; Expires=Sat, 28-Nov-2026 22:31:53 GMT",
+        "__ddg1_=REDACTED_2; Domain=.aniworld.to; HttpOnly; Path=/; Expires=Sun, 28-Nov-2027 22:11:53 GMT",
+        "aniworld_session=REDACTED_1; path=/"
+      ],
+      "text": "[]"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

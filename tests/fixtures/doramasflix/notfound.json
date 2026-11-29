@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795903413460,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "title": "Zzqx Nonexistent Title Qq",
+    "year": 2030,
+    "season": 1,
+    "episode": 1
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://user-api.seriesapi.co/graphql",
+      "body": "{\"query\":\"query($input:String!){searchFullDoramas(input:$input,perPage:32){items{_id name name_es original_name first_air_date tmdb_id}}}\",\"variables\":{\"input\":\"Zzqx Nonexistent Title Qq\"}}",
+      "status": 200,
+      "headers": {
+        "content-length": "44",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"data\":{\"searchFullDoramas\":{\"items\":[]}}}\n"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795902178129,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 1399,
+    "imdb": "tt0944947",
+    "title": "Game of Thrones",
+    "year": 2011,
+    "season": 1,
+    "episode": 1
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://devideosrc.co/custom/serial/tt0944947/1/1",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "text": "<!doctype html>\n<html lang=\"de-DE\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n    <title>DeVideoSRC</title>\n    <meta name=\"description\" content=\"Kostenlose Embed-API für Streaming-Webseiten: Filme- und Serien-Player zum Einbinden per iframe. IMDb-Integration, automatisierte Quellen, ohne eigenes Hosting.\">\n    <meta name=\"keywords\" content=\"Video Embed API, kostenlose Streaming API, API für Streaming-Webseiten, Video-Player einbetten, iframe Player Filme Serien, Embed API Deutschland, Filme Serien API, kostenloser Video-Player, Streaming ohne Hosting, IMDb Embed API\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"/assets/favicon.ico\">\n    <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/assets/favicon-32.png\">\n    <link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/assets/favicon-16.png\">\n    <link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"/assets/favicon-192.png\">\n    <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/assets/favicon-180.png\">\n    <link rel=\"stylesheet\" href=\"/assets/app.css?v=202609251610\">\n    <style>:root{--accent:#e50914}</style>\n\t<meta name=\"google-site-verification\" content=\"Px0blZsTDfZ3zs4sQYgYtJG3-0y_vZVDUhUb1AsY3ds\" />\n    <!-- Google tag (gtag.js) -->\n    <script async src=\"https://www.googletagmanager.com/gtag/js?id=G-FTRLWBTH0W\"></script>\n    <script>\n      window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-FTRLWBTH0W');\n    </script>\n</head>\n<body class=\"embed-body\">\n    <main class=\"player-shell custom-player\" data-type=\"tv\" data-id=\"tt0944947\" data-season=\"1\" data-episode=\"1\" data-mode=\"custom\" data-resolve-endpoint=\"/api/resolve\" data-resolve-token=\"REDACTED_1\">\n        <div class=\"player-bg\"></div>\n        <section class=\"player-stage\" aria-label=\"DEVIDEOSRC player\">\n            <div class=\"player-topbar\">\n                <div>\n                    <strong>DEVIDEOSRC</strong>\n                    <span>Serial tt0944947 S1 E1</span>\n                </div>\n                <button class=\"icon-button\" type=\"button\" data-action=\"close\" aria-label=\"Close\">×</button>\n            </div>\n            <div class=\"loader\" data-loader>\n                <span class=\"loader-mark\"></span>\n                <p>Fetching Media</p>\n                <small>Connecting to streaming servers...</small>\n            </div>\n            <div class=\"unavailable\" data-error hidden>\n                <h1>Playback unavailable</h1>\n                <p>No active stream source was found for this title.</p>\n                <button type=\"button\" data-action=\"retry\">Retry</button>\n            </div>\n        </section>\n    </main>\n    <script src=\"/assets/player.js?v=202611060307\"></script>\n</body>\n</html>\n"
+    },
+    {
+      "method": "POST",
+      "url": "https://devideosrc.co/api/resolve",
+      "body": "{\"type\":\"tv\",\"id\":\"tt0944947\",\"season\":\"1\",\"episode\":\"1\",\"mode\":\"custom\",\"token\":\"REDACTED_1\"}",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\n    \"ok\": true,\n    \"type\": \"tv\",\n    \"id\": \"tt0944947\",\n    \"imdb_id\": \"tt0944947\",\n    \"season\": 1,\n    \"episode\": 1,\n    \"title\": \"Game of Thrones Der Winter naht\",\n    \"backdrop\": \"https://image.tmdb.org/t/p/w1280/2OMB0ynKlyIenMJWI2Dy9IWT4c.jpg\",\n    \"sources\": [\n        {\n            \"id\": \"dropload-io-15\",\n            \"name\": \"dropload.io\",\n            \"url\": \"https://dr0pstream.com/e/1bl511hju2ks\",\n            \"embed\": true,\n            \"kind\": \"embed\",\n            \"rank\": 1\n        },\n        {\n            \"id\": \"supervideo-tv-5\",\n            \"name\": \"supervideo.tv\",\n            \"url\": \"https://superplayer.ws/e/ajl7ww4n305w\",\n            \"embed\": true,\n            \"kind\": \"embed\",\n            \"rank\": 2\n        }\n    ],\n    \"captions\": []\n}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://dr0pstream.com/e/1bl511hju2ks",
+      "label": "HDFilme dropload.io",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://superplayer.ws/e/ajl7ww4n305w",
+      "label": "HDFilme supervideo.tv",
+      "audioLangs": [
+        "de"
+      ]
+    }
+  ]
+}

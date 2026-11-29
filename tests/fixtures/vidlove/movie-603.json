@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795902948713,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 603,
+    "imdb": "tt0133093",
+    "title": "The Matrix",
+    "year": 1999
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://punkflix.net/movie/603.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json;charset=utf-8"
+      },
+      "text": "{\"id\":\"cfbe2deb988a87eb57d7ce83f23f4c9e\",\"title\":\"The Matrix\",\"year\":1999,\"type\":\"Movie\",\"direct_playable\":true,\"duration_ms\":8298000,\"container\":\"mov\",\"quality\":{\"resolution\":\"1920x800\",\"video_codec\":\"h264\",\"video_bitrate_kbps\":1729,\"total_bitrate_kbps\":1893,\"hdr\":\"SDR\"},\"stream\":{\"original\":\"https://media.punkflix.net/s/c22ceef1f225df2162ff3942e82eb2a913630795/index.m3u8?t=REDACTED_1&s=ea9ab4236d2808a8783de4f83b775c09b7eb7e1cab5d310fb1e44174366238a6\",\"remux\":null,\"hls\":\"https://media.punkflix.net/s/c22ceef1f225df2162ff3942e82eb2a913630795/index.m3u8?t=REDACTED_1&s=ea9ab4236d2808a8783de4f83b775c09b7eb7e1cab5d310fb1e44174366238a6\"},\"remux_playable\":true,\"expires_in_sec\":14400,\"audio\":[{\"codec\":\"aac\",\"language\":\"und\",\"channels\":2,\"default\":true}],\"subtitles\":[]}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://media.punkflix.net/s/c22ceef1f225df2162ff3942e82eb2a913630795/index.m3u8?t=REDACTED_1&s=ea9ab4236d2808a8783de4f83b775c09b7eb7e1cab5d310fb1e44174366238a6",
+      "kind": "hls",
+      "label": "Vidlove Darkmatter",
+      "headers": {
+        "Referer": "https://player.vidmario.net/",
+        "Origin": "https://player.vidmario.net"
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795903990323,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 1429,
+    "title": "Attack on Titan",
+    "year": 2013,
+    "season": 2,
+    "episode": 1,
+    "absoluteEpisode": 26,
+    "titles": [
+      {
+        "lang": "ja-Latn",
+        "title": "Shingeki no Kyojin"
+      },
+      {
+        "lang": "ja",
+        "title": "進撃の巨人"
+      },
+      {
+        "lang": "fr",
+        "title": "L'Attaque des Titans"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://w16.french-manga.net/engine/ajax/search.php",
+      "body": "query=Shingeki+no+Kyojin&page=1",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "text": "<div class='search-item' onclick=\"location.href='/1497937-lattaque-des-titans-saison-7-2023.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w500/cEnxvrGIGwLz7ZfCx3g8oULJxrr.jpg' alt='L'Attaque des Titans - Saison 4 - Final Part' loading='lazy'></div><div class='search-info'><div class='search-title'>L'Attaque des Titans - Saison 4 - Final Part (2023)</div></div></div><div class='search-item' onclick=\"location.href='/170608-lattaque-des-titans-saison-4-2020.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w500/kxk6ZOtPWuUk6VqnDH5tIzIcCcZ.jpg' alt='L'Attaque des Titans - Saison 4' loading='lazy'></div><div class='search-info'><div class='search-title'>L'Attaque des Titans - Saison 4 (2020)</div></div></div><div class='search-item' onclick=\"location.href='/1497382-lattaque-des-titans-chronicles-saison-1-2020.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w500/kXUSsxQ2J3QVGkG1thmhI1FadKd.jpg' alt='L'Attaque des Titans - Chronicles' loading='lazy'></div><div class='search-info'><div class='search-title'>L'Attaque des Titans - Chronicles (2020)</div></div></div><div class='search-item' onclick=\"location.href='/165706-lattaque-des-titans-saison-3-2018.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w500/rkCQ1muFOjeDAnNJqtTIrrhPw8S.jpg' alt='L'Attaque des Titans - Saison 3' loading='lazy'></div><div class='search-info'><div class='search-title'>L'Attaque des Titans - Saison 3 (2018)</div></div></div><div class='search-item' onclick=\"location.href='/17425-lattaque-des-titans-saison-2-2017.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w500/pEOCVsHoUgSLcU01YiJY73zv6gz.jpg' alt='L'Attaque des Titans - Saison 2' loading='lazy'></div><div class='search-info'><div class='search-title'>L'Attaque des Titans - Saison 2 (2017)</div></div></div><div class='search-item' onclick=\"location.href='/1497389-lattaque-des-titans-les-ailes-de-la-libert-saison-1-2015.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w500/oaPvrGG1X1HUYCWBRieBCiv0Qww.jpg' alt='L'Attaque des Titans : Les Ailes de la liberté' loading='lazy'></div><div class='search-info'><div class='search-title'>L'Attaque des Titans : Les Ailes de la liberté (2015)</div></div></div><div class='search-item' onclick=\"location.href='/17424-lattaque-des-titans-saison-1-2013.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w500/lylYNfk1BGgKKO5esGBisQvHWGi.jpg' alt='L'Attaque des Titans - Saison 1' loading='lazy'></div><div class='search-info'><div class='search-title'>L'Attaque des Titans - Saison 1 (2013)</div></div></div><div class='search-item' onclick=\"location.href='/166393-lattaque-des-titans-saison-5-2013.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/original/ldlkankPzZmoLBM5GdbXDAy5l4G.jpg' alt='L'Attaque des Titans - OAVs : Lost Girls' loading='lazy'></div><div class='search-info'><div class='search-title'>L'Attaque des Titans - OAVs : Lost Girls (2013)</div></div></div><div class='search-item' onclick=\"location.href='/1497629-lattaque-des-titans-saison-5-2013.html'\"><div class='search-poster'><img src='https://image.tmdb.org/t/p/w500/cEnxvrGIGwLz7ZfCx3g8oULJxrr.jpg' alt='L'Attaque des Titans - Lost in the Cruel World' loading='lazy'></div><div class='search-info'><div class='search-title'>L'Attaque des Titans - Lost in the Cruel World (2013)</div></div></div>"
+    },
+    {
+      "method": "GET",
+      "url": "https://w16.french-manga.net/engine/ajax/manga_episodes_api.php?id=17425",
+      "status": 200,
+      "headers": {
+        "content-length": "3255",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"vf\":{\"1\":{\"vidzy\":\"https://vidzy.org/embed-brae0g4dsbc2.html\",\"luluvid\":\"https://lplaygo.com/e/vacw54nx9xc2\"},\"2\":{\"vidzy\":\"https://vidzy.org/embed-bqze51lgyzyz.html\",\"luluvid\":\"https://lplaygo.com/e/1ju3uohqmtfp\"},\"3\":{\"vidzy\":\"https://vidzy.org/embed-whxadz1lsvng.html\",\"luluvid\":\"https://lplaygo.com/e/lnmqo5gbohpw\"},\"4\":{\"vidzy\":\"https://vidzy.org/embed-frcvt52uk4e4.html\",\"luluvid\":\"https://lplaygo.com/e/xynptl1uum4b\"},\"5\":{\"vidzy\":\"https://vidzy.org/embed-235rqk28hhrb.html\",\"luluvid\":\"https://lplaygo.com/e/qh5qwq6w7oyn\"},\"6\":{\"vidzy\":\"https://vidzy.org/embed-2jqc6oc5mepb.html\",\"luluvid\":\"https://lplaygo.com/e/ndxo1gefgp4y\"},\"7\":{\"vidzy\":\"https://vidzy.org/embed-dak4fm413cqy.html\",\"luluvid\":\"https://lplaygo.com/e/mzajayf6zslu\"},\"8\":{\"vidzy\":\"https://vidzy.org/embed-27m8j5p153kr.html\",\"luluvid\":\"https://lplaygo.com/e/v2i4vjnm1p4y\"},\"9\":{\"vidzy\":\"https://vidzy.org/embed-p6rwuqlgdmhv.html\",\"luluvid\":\"https://lplaygo.com/e/hsof943a7e3j\"},\"10\":{\"vidzy\":\"https://vidzy.org/embed-rlopdiups9v9.html\",\"luluvid\":\"https://lplaygo.com/e/h3mb23yuprmb\"},\"11\":{\"vidzy\":\"https://vidzy.org/embed-zs7rhkzxgrd6.html\",\"luluvid\":\"https://lplaygo.com/e/lesjpgmhdsa9\"},\"12\":{\"vidzy\":\"https://vidzy.org/embed-6r2k3ep4qxrb.html\",\"luluvid\":\"https://lplaygo.com/e/6uoclz1ivjfo\"}},\"vostfr\":{\"1\":{\"vidzy\":\"https://vidzy.live/embed-qf2vu0d5yso8.html\",\"luluvid\":\"https://lplaygo.com/e/movpca932y7b\"},\"2\":{\"vidzy\":\"https://vidzy.live/embed-p9wttwfogmnu.html\",\"luluvid\":\"https://lplaygo.com/e/rjcx9q7v4f3o\"},\"3\":{\"vidzy\":\"https://vidzy.live/embed-bkn9tegv15gx.html\",\"luluvid\":\"https://lplaygo.com/e/ld8flmkep8nz\"},\"4\":{\"vidzy\":\"https://vidzy.live/embed-4ggadtc0jo5a.html\",\"luluvid\":\"https://lplaygo.com/e/eviqiwn00ast\"},\"5\":{\"vidzy\":\"https://vidzy.live/embed-2dbyhdk77sj0.html\",\"luluvid\":\"https://lplaygo.com/e/zjo3y8nyftxe\"},\"6\":{\"vidzy\":\"https://vidzy.live/embed-oldgemjr36gy.html\",\"luluvid\":\"https://lplaygo.com/e/vu7spsg3p06g\"},\"7\":{\"vidzy\":\"https://vidzy.live/embed-v6jymdioma5g.html\",\"luluvid\":\"https://lplaygo.com/e/tggu1bo43ebo\"},\"8\":{\"vidzy\":\"https://vidzy.live/embed-twjmoe6dg3io.html\",\"luluvid\":\"https://lplaygo.com/e/igfawv3b0852\"},\"9\":{\"vidzy\":\"https://vidzy.live/embed-28ish750y7sd.html\",\"luluvid\":\"https://lplaygo.com/e/bma4m4l4dqyw\"},\"10\":{\"vidzy\":\"https://vidzy.live/embed-1fl944zrl74i.html\",\"luluvid\":\"https://lplaygo.com/e/c46cq6ui2bho\"},\"11\":{\"vidzy\":\"https://vidzy.live/embed-e3tsnwiykfuo.html\",\"luluvid\":\"https://lplaygo.com/e/fm9lrf40gbah\"},\"12\":{\"vidzy\":\"https://vidzy.live/embed-58m5e193h49t.html\",\"luluvid\":\"https://lplaygo.com/e/jtcm6ynti9j7\"}},\"info\":{\"1\":{\"title\":\"Le Titan bestial\",\"synopsis\":\"Couplée avec la couverture militaire de l'incident précédent, la découverte choquante à l'intérieur des murs provoque un émoi. Ailleurs, tandis que les nouvelles recrues du bataillon d’exploration sont retenues pour observation, une menace surprenante apparaît.\",\"poster\":\"https://image.tmdb.org/t/p/w500/sczAgbEyvLwnMhjSRo3KhSR5FEc.jpg\"},\"2\":{\"title\":\"De retour au village\",\"synopsis\":\"Avec l'apparition de Titans dans l’enceinte du mur Rose, Sasha et Connie voyagent comme des messagers pour avertir leurs villages de la menace imminente.\",\"poster\":\"https://image.tmdb.org/t/p/w500/cVtiOuKZbAOmPhJOipNokPae4cc.jpg\"},\"3\":{\"title\":\"Direction le sud-ouest\",\"synopsis\":\"Après avoir fait évacuer les villages voisins, des éclaireurs sont partis en quête de la brèche dans le Mur Rose. Après plusieurs heures de recherches infructueuses, l’équipe de Nanaba trouve refuge dans les ruines d’un château. En parallèle, Eren et les autres arrivent dans le district d’Hermiha et tentent une fois de plus de faire parler le révérend Nick qui reste muet.\",\"poster\":\"https://image.tmdb.org/t/p/w500/kjjKsoZojdCWiydpkQf9dFIclZH.jpg\"},\"4\":{\"title\":\"Soldats\",\"synopsis\":\"Au Château d’Utgarde, les soldats se préparent à combatte les Titans. Mais l'espoir de survie des recrues repose sur un lourd secret.\",\"poster\":\"https://image.tmdb.org/t/p/w500/ykAYnzBvVkFlb4uik0jb50HeHh9.jpg\"},\"5\":{\"title\":\"Historia\",\"synopsis\":\"Alors que la bataille fait rage contre les Titans, Ymir continue de mener désespérément le combat. De son côté, Christa doit tenir une promesse faite il y a très longtemps.\",\"poster\":\"https://image.tmdb.org/t/p/w500/ixW3tXUUK4RrEzFhWhLU0NVI0zn.jpg\"},\"6\":{\"title\":\"Guerriers\",\"synopsis\":\"La bataille a pris fin et les membres du bataillon d’exploration emmènent Ymir pour qu’elle reçoive des soins médicaux. Avant de partir pour le district de Trost, Reiner doit quant à lui s'acquitter d’une tâche importante.\",\"poster\":\"https://image.tmdb.org/t/p/w500/mGsGFFdkjXeLikNShJfBu81NVlD.jpg\"},\"7\":{\"title\":\"Percussion, projection, préhension\",\"synopsis\":\"Quand un nouvel ennemi fait surface, Eren et les membres du bataillon d’exploration ripostent en utilisant tous les moyens à leur disposition. De leur côté, le Titan Cuirassé et le Titan Colossal ont d’autres projets en tête.\",\"poster\":\"https://image.tmdb.org/t/p/w500/tXRinQf6X3DRrJjWGnq9wijIQQ0.jpg\"},\"8\":{\"title\":\"Poursuite\",\"synopsis\":\"Alors qu’ils n’ont aucun moyen de poursuivre les Titans, les soldats du bataillon d’exploration n’ont d'autre choix que de se reposer en attendant des renforts. Mais ont-ils encore confiance en Eren?\",\"poster\":\"https://image.tmdb.org/t/p/w500/ryAWXAwuJVnssPYZU6tLCsdNZEr.jpg\"},\"9\":{\"title\":\"Paroles\",\"synopsis\":\"Eren qui a été vaincu lors de son affrontement contre le Titan Cuirassé, se réveille dans la forêt des arbres géants. Ceux qui recherchent son pouvoir de titan sont là, face à lui. Ayant perdu beaucoup d'énergie en affrontant Eren, Reiner et Bertolt prévoient d'attendre la nuit pour reprendre leur route une fois que Reiner aura de nouveau la force de se transformer en Titan Cuirassé.\",\"poster\":\"https://image.tmdb.org/t/p/w500/1mLrRyRdD0KJLbMqUcHY5VCq72r.jpg\"},\"10\":{\"title\":\"Enfants\",\"synopsis\":\"Une heure avant le coucher du soleil, le Bataillon d'exploration a finalement atteint la forêt des arbres géants. Le but est de combattre pour récupérer Eren, mais ne sachant pas si les Titans primordiaux sont déjà capables de se transformer, ils optent pour une stratégie dangereuse. Dans des circonstances aussi compliquées, Ymir qui veut absolument sauver Historia, laisse son cœur être envahi par l’impatience. Elle se rappelle son enfance et l’étrange histoire du destin de Historia…\",\"poster\":\"https://image.tmdb.org/t/p/w500/mXvMLRj2rlYdoOSoVe5oHZz7faZ.jpg\"},\"11\":{\"title\":\"Assaut\",\"synopsis\":\"Erwin demande à ses hommes de se précipiter hors de la forêt, pour prendre en chasse le Titan Cuirassé. Sur son épaule se trouve Eren, immobilisé par Bertolt. Ymir qui vient d’avaler Historia assure ses arrières. Pour sauver Eren le Bataillon d'exploration incite les autres titans à les poursuivre, alors qu’eux mêmes poursuivent Reiner. Cependant Mikasa lance une attaque contre lui afin de lui couper à plusieurs reprises les parties de son corps sans armure.\",\"poster\":\"https://image.tmdb.org/t/p/w500/2WRCppDd5AXvFOidA5GZFiCG0Ix.jpg\"},\"12\":{\"title\":\"Cri\",\"synopsis\":\"La bataille continue alors qu'Eren et les Scouts font face à de nombreuses décisions difficiles. Qui est le véritable ennemi? En quoi consiste réellement cette guerre ? Et quel avenir pour l'humanité?\",\"poster\":\"https://image.tmdb.org/t/p/w500/3wjYUJLyYK16Qm70IonUAaroCde.jpg\"}},\"alt_titles\":{\"jp\":\"进撃の巨人~Shingeki no Kyojin~SNK~Shingeki no Kyojin The Final Season~進撃の巨人 悔いなき選択~進撃の巨人 LOST GIRLS~Shingeki no Kyojin Lost Girls~Shingeki no Kyojin: Kuinaki Sentaku\",\"us\":\"Attack on Titan: Shingeki no Kyojin~Attack on Titan: No Regrets~Attack on Titan: Lost Girls~Attack on Titan: The Final Season~Attack on Titan: The Final Season THE FINAL CHAPTERS~Attack on Titan: The Final Season - The Final Chapters Special Part 1~Attack on Titan: The Final Season - The Final Chapters Special Part 2~AOT\",\"ar\":\"هجوم العمالقة\",\"es\":\"Ataque a los titanes\",\"de\":\"Angriff auf Titan\",\"ru\":\"Атака на титана\"}}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://vidzy.org/embed-brae0g4dsbc2.html",
+      "label": "vidzy (VF)",
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://lplaygo.com/e/vacw54nx9xc2",
+      "label": "luluvid (VF)",
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://vidzy.live/embed-qf2vu0d5yso8.html",
+      "label": "vidzy (VOSTFR)",
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://lplaygo.com/e/movpca932y7b",
+      "label": "luluvid (VOSTFR)",
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "fr"
+      ]
+    }
+  ]
+}

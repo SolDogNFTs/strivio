@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795902179044,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 1,
+    "imdb": "tt9999999",
+    "title": "Nothing",
+    "year": 2000
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://devideosrc.co/custom/movie/tt9999999",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "text": "<!doctype html>\n<html lang=\"de-DE\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n    <title>DeVideoSRC</title>\n    <meta name=\"description\" content=\"Kostenlose Embed-API für Streaming-Webseiten: Filme- und Serien-Player zum Einbinden per iframe. IMDb-Integration, automatisierte Quellen, ohne eigenes Hosting.\">\n    <meta name=\"keywords\" content=\"Video Embed API, kostenlose Streaming API, API für Streaming-Webseiten, Video-Player einbetten, iframe Player Filme Serien, Embed API Deutschland, Filme Serien API, kostenloser Video-Player, Streaming ohne Hosting, IMDb Embed API\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"/assets/favicon.ico\">\n    <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/assets/favicon-32.png\">\n    <link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/assets/favicon-16.png\">\n    <link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"/assets/favicon-192.png\">\n    <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/assets/favicon-180.png\">\n    <link rel=\"stylesheet\" href=\"/assets/app.css?v=202609251610\">\n    <style>:root{--accent:#e50914}</style>\n\t<meta name=\"google-site-verification\" content=\"Px0blZsTDfZ3zs4sQYgYtJG3-0y_vZVDUhUb1AsY3ds\" />\n    <!-- Google tag (gtag.js) -->\n    <script async src=\"https://www.googletagmanager.com/gtag/js?id=G-FTRLWBTH0W\"></script>\n    <script>\n      window.dataLayer = window.dataLayer || [];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('js', new Date());\n\n      gtag('config', 'G-FTRLWBTH0W');\n    </script>\n</head>\n<body class=\"embed-body\">\n    <main class=\"player-shell custom-player\" data-type=\"movie\" data-id=\"tt9999999\" data-season=\"1\" data-episode=\"1\" data-mode=\"custom\" data-resolve-endpoint=\"/api/resolve\" data-resolve-token=\"REDACTED_1\">\n        <div class=\"player-bg\"></div>\n        <section class=\"player-stage\" aria-label=\"DEVIDEOSRC player\">\n            <div class=\"player-topbar\">\n                <div>\n                    <strong>DEVIDEOSRC</strong>\n                    <span>Film tt9999999</span>\n                </div>\n                <button class=\"icon-button\" type=\"button\" data-action=\"close\" aria-label=\"Close\">×</button>\n            </div>\n            <div class=\"loader\" data-loader>\n                <span class=\"loader-mark\"></span>\n                <p>Fetching Media</p>\n                <small>Connecting to streaming servers...</small>\n            </div>\n            <div class=\"unavailable\" data-error hidden>\n                <h1>Playback unavailable</h1>\n                <p>No active stream source was found for this title.</p>\n                <button type=\"button\" data-action=\"retry\">Retry</button>\n            </div>\n        </section>\n    </main>\n    <script src=\"/assets/player.js?v=202611060307\"></script>\n</body>\n</html>\n"
+    },
+    {
+      "method": "POST",
+      "url": "https://devideosrc.co/api/resolve",
+      "body": "{\"type\":\"movie\",\"id\":\"tt9999999\",\"season\":\"1\",\"episode\":\"1\",\"mode\":\"custom\",\"token\":\"REDACTED_1\"}",
+      "status": 404,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\n    \"ok\": false,\n    \"error\": \"source_not_found\",\n    \"message\": \"No active stream source was found for this title.\",\n    \"type\": \"movie\",\n    \"id\": \"tt9999999\",\n    \"imdb_id\": \"tt9999999\",\n    \"season\": null,\n    \"episode\": null\n}"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

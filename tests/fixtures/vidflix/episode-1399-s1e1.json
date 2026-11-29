@@ -1,0 +1,112 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-29",
+  "now": 1795954682534,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 1399,
+    "imdb": "tt0944947",
+    "title": "Game of Thrones",
+    "year": 2011,
+    "season": 1,
+    "episode": 1
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://vidprime.top/api/vidora/v1/tv/1399/1/1?source=x9pv",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"result\":true,\"type\":\"tv\",\"title\":\"Game of Thrones\",\"tmdb_id\":\"1399\",\"imdb_id\":\"tt0944947\",\"season\":1,\"episode\":1,\"sources\":[{\"file_code\":\"1399\",\"url\":\"https://pr2.flixcdn.cyou/proxy?url=https%3A%2F%2Fvip.1x2.space%2Fplaylist%2FL3kQGYeUrCKR3d8k8BvFCDjuooI5piCE7dnW0SxqU9MCrdglQp7Y216EelmE1FcolQ_onQ%2Fmaster.m3u8&data=T3JpZ2luPWh0dHBzOi8vcGxheS54cGFzcy50b3B8UmVmZXJlcj1odHRwczovL3BsYXkueHBhc3MudG9wLw%3D%3D&type=/index.m3u8\",\"source\":\"x9pv\",\"tracks\":[],\"qualities\":[]}]}"
+    },
+    {
+      "method": "GET",
+      "url": "https://vidprime.top/api/vidora/v1/tv/1399/1/1?source=h5kq",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"result\":true,\"type\":\"tv\",\"title\":\"Game of Thrones\",\"tmdb_id\":\"1399\",\"imdb_id\":\"tt0944947\",\"season\":1,\"episode\":1,\"sources\":[{\"file_code\":\"1399\",\"url\":\"https://pr2.flixcdn.cyou/proxy?url=https%3A%2F%2Ffuckme.dragonballzfans.xyz%2Fc25131fa8ee6a4999927ad44ec5d203f%2F0e4c1d53e5a781162f8d7d0e0000f5b0.m3u8&data=T3JpZ2luPWh0dHBzOi8vaGV4YS5zdXxSZWZlcmVyPWh0dHBzOi8vaGV4YS5zdS8%3D&type=/index.m3u8\",\"source\":\"h5kq\",\"tracks\":[],\"qualities\":[]}]}"
+    },
+    {
+      "method": "GET",
+      "url": "https://vidprime.top/api/vidora/v1/tv/1399/1/1?source=w7dn",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"result\":true,\"type\":\"tv\",\"title\":\"Game of Thrones\",\"tmdb_id\":\"1399\",\"imdb_id\":\"tt0944947\",\"season\":1,\"episode\":1,\"sources\":[{\"file_code\":\"1399\",\"url\":\"https://pr2.flixcdn.cyou/proxy?url=https%3A%2F%2Fvercetti.org%2Ftv%2FO79RYxkvyykO1abfM-O9cVjn7zF16eBUimau-ABGiLY.tAIQQ8J2%2Fbigtits.m3u8&data=T3JpZ2luPWh0dHBzOi8vdmlkcm9jay50b3xSZWZlcmVyPWh0dHBzOi8vdmlkcm9jay50by8%3D&type=/index.m3u8\",\"source\":\"w7dn\",\"tracks\":[],\"qualities\":[]}]}"
+    },
+    {
+      "method": "GET",
+      "url": "https://vidprime.top/api/vidora/v1/tv/1399/1/1?source=vjej",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"result\":true,\"type\":\"tv\",\"title\":\"Game of Thrones\",\"tmdb_id\":\"1399\",\"imdb_id\":\"tt0944947\",\"season\":1,\"episode\":1,\"sources\":[{\"file_code\":\"1399\",\"url\":\"https://img1.fcxmb.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/720/index_266.m3u8?Expires=REDACTED_2&KeyName=Signature&Signature=REDACTED_1\",\"source\":\"vjej\",\"tracks\":[],\"qualities\":[]}]}"
+    },
+    {
+      "method": "GET",
+      "url": "https://vidprime.top/api/vidora/v1/tv/1399/1/1?source=b4tz",
+      "status": 0,
+      "headers": {},
+      "text": "",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "method": "GET",
+      "url": "https://vidprime.top/api/vidora/v1/tv/1399/1/1?source=c7hw",
+      "status": 0,
+      "headers": {},
+      "text": "",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "method": "GET",
+      "url": "https://vidprime.top/api/vidora/v1/tv/1399/1/1?source=d2lx",
+      "status": 0,
+      "headers": {},
+      "text": "",
+      "error": "The operation was aborted due to timeout"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://pr2.flixcdn.cyou/proxy?url=https%3A%2F%2Ffuckme.dragonballzfans.xyz%2Fc25131fa8ee6a4999927ad44ec5d203f%2F0e4c1d53e5a781162f8d7d0e0000f5b0.m3u8&data=T3JpZ2luPWh0dHBzOi8vaGV4YS5zdXxSZWZlcmVyPWh0dHBzOi8vaGV4YS5zdS8%3D&type=/index.m3u8",
+      "kind": "hls",
+      "label": "Vidflix Titan",
+      "headers": {
+        "Referer": "https://vidprime.top/"
+      }
+    },
+    {
+      "url": "https://pr2.flixcdn.cyou/proxy?url=https%3A%2F%2Fvip.1x2.space%2Fplaylist%2FL3kQGYeUrCKR3d8k8BvFCDjuooI5piCE7dnW0SxqU9MCrdglQp7Y216EelmE1FcolQ_onQ%2Fmaster.m3u8&data=T3JpZ2luPWh0dHBzOi8vcGxheS54cGFzcy50b3B8UmVmZXJlcj1odHRwczovL3BsYXkueHBhc3MudG9wLw%3D%3D&type=/index.m3u8",
+      "kind": "hls",
+      "label": "Vidflix Helix",
+      "headers": {
+        "Referer": "https://vidprime.top/"
+      }
+    },
+    {
+      "url": "https://pr2.flixcdn.cyou/proxy?url=https%3A%2F%2Fvercetti.org%2Ftv%2FO79RYxkvyykO1abfM-O9cVjn7zF16eBUimau-ABGiLY.tAIQQ8J2%2Fbigtits.m3u8&data=T3JpZ2luPWh0dHBzOi8vdmlkcm9jay50b3xSZWZlcmVyPWh0dHBzOi8vdmlkcm9jay50by8%3D&type=/index.m3u8",
+      "kind": "hls",
+      "label": "Vidflix Orion",
+      "headers": {
+        "Referer": "https://vidprime.top/"
+      }
+    },
+    {
+      "url": "https://img1.fcxmb.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/720/index_266.m3u8?Expires=REDACTED_2&KeyName=Signature&Signature=REDACTED_1",
+      "kind": "hls",
+      "label": "Vidflix Zenith",
+      "headers": {
+        "Referer": "https://vidprime.top/"
+      }
+    }
+  ]
+}

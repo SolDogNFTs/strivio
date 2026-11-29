@@ -1,0 +1,13 @@
+{
+  "id": "dev.strivio.provider.vidrock",
+  "name": "Vidrock",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["en"],
+  "permissions": { "hosts": ["vidrock.net"], "eval": false, "browser": false },
+  "config": {
+    "base_url": "https://vidrock.net",
+    "key": "7f3e9c2a8b5d1f4e6a9c3b7d2e5f8a1c4b6d9e2f5a8c1b4d7e9f2a5c8b1d4e7f"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795902071955,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 603,
+    "imdb": "tt0133093",
+    "title": "The Matrix",
+    "year": 1999
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://vixsrc.to/api/movie/603?lang=en",
+      "status": 200,
+      "headers": {
+        "content-length": "139",
+        "content-type": "application/json"
+      },
+      "text": "{\"src\":\"\\/embed\\/214325?token=REDACTED_1&t=VGhlIE1hdHJpeA%3D%3D&expires=REDACTED_2&lang=en&skin=vixsrc\"}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://vixsrc.to/embed/214325?token=REDACTED_1&t=VGhlIE1hdHJpeA%3D%3D&expires=REDACTED_2&lang=en&skin=vixsrc",
+      "label": "VixSrc",
+      "headers": {
+        "Referer": "https://vixsrc.to/"
+      }
+    }
+  ]
+}

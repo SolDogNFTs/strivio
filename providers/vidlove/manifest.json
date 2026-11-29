@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.provider.vidlove",
+  "name": "Vidlove",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["en"],
+  "permissions": { "hosts": ["m.vidgold.vip", "player.vidmario.net", "punkflix.net"], "eval": false, "browser": true },
+  "config": {
+    "base_url": "https://m.vidgold.vip",
+    "player_url": "https://player.vidmario.net",
+    "darkmatter_url": "https://punkflix.net"
+  }
+}

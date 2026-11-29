@@ -1,0 +1,10 @@
+{
+  "id": "dev.strivio.provider.kidraz",
+  "name": "Kidraz",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["fr"],
+  "permissions": { "hosts": ["zotrof.com"], "eval": false, "browser": false },
+  "config": { "base_url": "https://zotrof.com", "folder": "770fbb7", "pr": "zotrof" }
+}

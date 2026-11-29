@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795903494292,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 99999999,
+    "title": "Zzqxv Nonexistent",
+    "year": 2000,
+    "season": 1,
+    "episode": 1,
+    "absoluteEpisode": 1
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://animeunity.cx/api/archive?query=Zzqxv%20Nonexistent",
+      "status": 200,
+      "headers": {
+        "content-length": "273",
+        "content-type": "application/json"
+      },
+      "text": "{\"current_page\":1,\"data\":[],\"first_page_url\":\"https:\\/\\/animeunity.cx\\/api\\/archive?query=Zzqxv%20Nonexistent&page=1\",\"from\":null,\"last_page\":1,\"last_page_url\":\"https:\\/\\/animeunity.cx\\/api\\/archive?query=Zzqxv%20Nonexistent&page=1\",\"links\":[{\"url\":null,\"label\":\"&laquo; Precedente\",\"page\":null,\"active\":false},{\"url\":\"https:\\/\\/animeunity.cx\\/api\\/archive?query=Zzqxv%20Nonexistent&page=1\",\"label\":\"1\",\"page\":1,\"active\":true},{\"url\":null,\"label\":\"Successiva &raquo;\",\"page\":null,\"active\":false}],\"next_page_url\":null,\"path\":\"https:\\/\\/animeunity.cx\\/api\\/archive\",\"per_page\":30,\"prev_page_url\":null,\"to\":null,\"total\":0}"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

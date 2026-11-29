@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795903660577,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 999999999,
+    "title": "Zzqx Nonexistent Title Qq",
+    "year": 2030
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://fs012.lol/engine/ajax/search.php",
+      "body": "query=Zzqx+Nonexistent+Title+Qq&page=1",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "text": "<div class='search-item' style='text-align:center;padding:25px;color:#ff6b6b;'>Aucun résultat</div>"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

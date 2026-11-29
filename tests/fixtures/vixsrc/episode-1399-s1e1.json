@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795902072607,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 1399,
+    "imdb": "tt0944947",
+    "title": "Game of Thrones",
+    "year": 2011,
+    "season": 1,
+    "episode": 1
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://vixsrc.to/api/tv/1399/1/1?lang=en",
+      "status": 200,
+      "headers": {
+        "content-length": "173",
+        "content-type": "application/json"
+      },
+      "text": "{\"src\":\"\\/embed\\/629736?token=REDACTED_1&t=REDACTED_2&expires=REDACTED_3&lang=en&skin=vixsrc&d=UzE6RTEgV2ludGVyIElzIENvbWluZw%3D%3D\"}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://vixsrc.to/embed/629736?token=REDACTED_1&t=REDACTED_2&expires=REDACTED_3&lang=en&skin=vixsrc&d=UzE6RTEgV2ludGVyIElzIENvbWluZw%3D%3D",
+      "label": "VixSrc",
+      "headers": {
+        "Referer": "https://vixsrc.to/"
+      }
+    }
+  ]
+}

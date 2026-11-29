@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-29",
+  "now": 1795955733223,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 1399,
+    "title": "Game of Thrones",
+    "year": 2011,
+    "season": 1,
+    "episode": 1
+  },
+  "requests": [],
+  "expect": [
+    {
+      "url": "https://videoapp.zip/e/tv/1399/1/1",
+      "label": "Videoapp",
+      "headers": {
+        "Referer": "https://videoapp.zip/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    }
+  ]
+}

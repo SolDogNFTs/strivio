@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795901987879,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 999999999,
+    "title": "Zzqx Nonexistent Title Qq",
+    "year": 2030
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://cuevanas3.pro/wp-api/v1/search?q=Zzqx+Nonexistent+Title+Qq&page=1&postType=any&postsPerPage=24",
+      "status": 200,
+      "headers": {
+        "content-length": "36",
+        "content-type": "application/json"
+      },
+      "text": "{\"error\":true,\"message\":\"empty\"}"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795903991921,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 99999999,
+    "title": "Zzqxv Nonexistent",
+    "year": 2000,
+    "season": 1,
+    "episode": 1,
+    "absoluteEpisode": 1
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://w16.french-manga.net/engine/ajax/search.php",
+      "body": "query=Zzqxv+Nonexistent&page=1",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "text": "<div class='search-item' style='text-align:center;padding:25px;color:#ff6b6b;'>Aucun résultat</div>"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

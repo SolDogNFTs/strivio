@@ -1,0 +1,109 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795901790169,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 1399,
+    "imdb": "tt0944947",
+    "title": "Game of Thrones",
+    "year": 2011,
+    "season": 1,
+    "episode": 1
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://frembed.rest/api/series?id=1399&sa=1&epi=1&idType=tmdb",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"id\":73345,\"tmdb\":\"1399\",\"title\":\"Game of Thrones\",\"title_fr\":\"Game of Thrones\",\"sa\":1,\"epi\":1,\"link\":\"/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=link\",\"imdb\":\"tt0944947\",\"year\":2026,\"version\":\"VF\",\"link_vostfr\":\"\",\"link1\":\"/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=link1\",\"link2\":\"/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=link2\",\"link3\":\"/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=link3\",\"link4\":\"/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=link4\",\"link5\":null,\"link6\":null,\"link7\":null,\"link1vostfr\":\"/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=link1vostfr\",\"link2vostfr\":null,\"link3vostfr\":\"/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=link3vostfr\",\"link4vostfr\":null,\"link5vostfr\":null,\"link6vostfr\":null,\"link7vostfr\":null,\"link1vo\":null,\"link2vo\":null,\"link3vo\":null,\"link4vo\":null,\"link5vo\":null,\"link6vo\":null,\"link7vo\":null,\"date_creation\":\"2023-08-17T04:06:31.000Z\",\"update_date\":\"2026-07-28T22:16:37.000Z\",\"views\":46256,\"is_visible\":true,\"is_new_release\":true,\"logo_path_en\":\"/6pObznbCoxVpY1lPQwJxETd7Phe.png,/9h2EzzhkWyC5g305xDZnd0dp6Ac.png,/zlegZ8WCkr2xaovtv99QsjCUBrB.svg,/zTGSKzZktsPqzvd75KvByK5G54A.png,/huXYbSsXMKDStsP6EI0crRGG6Oz.svg,/mqOhYnLT7cRkYTY9dDEWfMxoQJS.png,/s5CsWq6vmQDPnLtZB4siuXBNs5h.svg,/gJy9b17eXtrcIGG234AICLmn52L.svg,/bWIugTKmUX5zuBCf4bSqNJ44nrn.png,/tsoyQcn1zA15XTPahEwosTqSZDW.png,/8PS8QaEbgfiyWp6vftQjeJNJJzo.png,/wyuudwQlJGN4DOqEXzsawk7CeWM.png,/mZ42nboleaJz1eNLew1DGPRCbeF.png\",\"logo_path_fr\":\"/6WRrJB9l0tM40BfmOjhiIrBsCVT.png\",\"networks\":\"HBO\",\"has_vf\":true,\"has_vostfr\":true,\"has_vo\":false,\"links\":[{\"id\":184893,\"lang\":\"vf\",\"position\":0,\"label\":\"Voe\",\"host\":{\"slug\":\"voe\",\"name\":\"Voe\",\"icon\":\"/icons/voe-icon.ico\"},\"quality\":null,\"url\":\"/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=id:184893\"},{\"id\":184895,\"lang\":\"vf\",\"position\":1,\"label\":\"Dood\",\"host\":{\"slug\":\"dood\",\"name\":\"Dood\",\"icon\":\"/icons/dood.ico\"},\"quality\":null,\"url\":\"/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=id:184895\"},{\"id\":184894,\"lang\":\"vf\",\"position\":2,\"label\":\"Uqload\",\"host\":{\"slug\":\"uqload\",\"name\":\"Uqload\",\"icon\":\"/icons/uqload.ico\"},\"quality\":null,\"url\":\"/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=id:184894\"},{\"id\":184897,\"lang\":\"vostfr\",\"position\":3,\"label\":\"Voe\",\"host\":{\"slug\":\"voe\",\"name\":\"Voe\",\"icon\":\"/icons/voe-icon.ico\"},\"quality\":null,\"url\":\"/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=id:184897\"},{\"id\":184898,\"lang\":\"vostfr\",\"position\":4,\"label\":\"Dood\",\"host\":{\"slug\":\"dood\",\"name\":\"Dood\",\"icon\":\"/icons/dood.ico\"},\"quality\":null,\"url\":\"/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=id:184898\"}],\"backdropImage\":\"/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg\",\"posterImage\":\"/3YSdxdhhdCDlMs88RhvjhDLX4CA.jpg\",\"prevEpisode\":null,\"nextEpisode\":{\"sa\":1,\"epi\":2,\"url\":\"/series?id=1399&sa=1&epi=2\"}}"
+    },
+    {
+      "method": "GET",
+      "url": "https://frembed.rest/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=id:184893",
+      "status": 302,
+      "headers": {
+        "location": "https://caseyseemavoid.com/e/f3fqk8fxyljb"
+      },
+      "text": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://frembed.rest/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=id:184897",
+      "status": 302,
+      "headers": {
+        "location": "https://caseyseemavoid.com/e/4aqupiglvpks"
+      },
+      "text": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://frembed.rest/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=id:184895",
+      "status": 302,
+      "headers": {
+        "location": "https://playmogo.com/e/zhx23d77gblt"
+      },
+      "text": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://frembed.rest/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=id:184894",
+      "status": 302,
+      "headers": {
+        "location": "https://uqload.vc/embed-7bfams2y3y75.html"
+      },
+      "text": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://frembed.rest/api/stream?type=serie&tmdb=1399&sa=1&epi=1&server=id:184898",
+      "status": 302,
+      "headers": {
+        "location": "https://playmogo.com/e/bu8l5ohav5ci"
+      },
+      "text": ""
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://caseyseemavoid.com/e/f3fqk8fxyljb",
+      "label": "Voe (VF)",
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://playmogo.com/e/zhx23d77gblt",
+      "label": "Dood (VF)",
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://uqload.vc/embed-7bfams2y3y75.html",
+      "label": "Uqload (VF)",
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://caseyseemavoid.com/e/4aqupiglvpks",
+      "label": "Voe (VOSTFR)",
+      "subLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://playmogo.com/e/bu8l5ohav5ci",
+      "label": "Dood (VOSTFR)",
+      "subLangs": [
+        "fr"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "dev.strivio.provider.aniworld",
+  "name": "AniWorld",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["de"],
+  "permissions": { "hosts": ["aniworld.to"], "eval": false, "browser": false },
+  "config": { "base_url": "https://aniworld.to" }
+}

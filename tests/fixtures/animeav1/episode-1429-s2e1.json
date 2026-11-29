@@ -1,0 +1,246 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795904825954,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 1429,
+    "title": "Attack on Titan",
+    "year": 2013,
+    "season": 2,
+    "episode": 1,
+    "absoluteEpisode": 26,
+    "titles": [
+      {
+        "lang": "ja-Latn",
+        "title": "Shingeki no Kyojin"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://animeav1.com/catalogo/__data.json?search=Shingeki%20no%20Kyojin",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"type\":\"data\",\"nodes\":[null,{\"type\":\"data\",\"data\":[{\"user\":1},null],\"uses\":{\"dependencies\":[\"https://animeav1.com/auth\"]}},{\"type\":\"data\",\"data\":[{\"results\":1,\"total\":86,\"categoriesIdsMap\":87,\"genresIdsMap\":92,\"filters\":280,\"years\":287,\"orderKey\":288,\"canonicalUrl\":289,\"pagination\":290},[2,12,22,32,37,42,47,52,61,66,71,76,81],{\"id\":3,\"title\":4,\"synopsis\":5,\"categoryId\":6,\"slug\":7,\"category\":8},\"171\",\"Shingeki no Kyojin\",\"Hace siglos, la humanidad fue masacrada hasta casi la extinción por criaturas humanoides monstruosas llamadas Titanes, lo que obligó a los humanos a esconderse con miedo detrás de enormes muros concéntricos. Lo que hace que estos gigantes sean verdaderamente aterradores es que su gusto por la carne humana no nace del hambre, sino de lo que parece ser placer. Para garantizar su supervivencia, los restos de la humanidad comenzaron a vivir dentro de barreras defensivas, lo que resultó en cien años sin un solo encuentro con un titán. Sin embargo, esa frágil calma se rompe pronto cuando un titán colosal consigue romper la supuestamente inexpugnable muralla exterior, reavivando la lucha por la supervivencia contra las abominaciones devoradoras de hombres.\\n\\nDespués de presenciar una horrenda pérdida personal a manos de las criaturas invasoras, Eren Yeager dedica su vida a su erradicación al enlistarse en el Cuerpo de Exploración, una unidad militar de élite que combate a los implacables humanoides fuera de la protección de los muros. Eren, su hermana adoptiva Mikasa Ackerman y su amigo de la infancia Armin Arlert se unen a la brutal guerra contra los Titanes y se apresuran a descubrir una forma de derrotarlos antes de que los últimos muros sean traspasados. \",1,\"shingeki-no-kyojin\",{\"id\":6,\"name\":9,\"slug\":10,\"malId\":11},\"TV Anime\",\"tv-anime\",\"TV\",{\"id\":13,\"title\":14,\"synopsis\":15,\"categoryId\":16,\"slug\":17,\"category\":18},\"1071\",\"Shingeki no Kyojin Movie: Kanketsu-hen - The Last Attack\",\"Una película de recopilación para Shingeki no Kyojin: La Temporada Final - Kanketsu-hen.\",2,\"shingeki-no-kyojin-movie-kanketsu-hen-the-last-attack\",{\"id\":16,\"name\":19,\"slug\":20,\"malId\":21},\"Película\",\"pelicula\",\"Movie\",{\"id\":23,\"title\":24,\"synopsis\":25,\"categoryId\":26,\"slug\":27,\"category\":28},\"177\",\"Shingeki no Kyojin: The Final Season - Kanketsu-hen\",\"A raíz de las catastróficas acciones de Eren Yeager, sus amigos y antiguos enemigos forman una alianza contra su rampante genocida. Aunque alguna vez fueron amargos rivales, Armin Arlert, Mikasa Ackerman y los miembros restantes del Regimiento de Exploración se unen a Reiner Braun y los sobrevivientes del ejército marleyano. Su escuálido frente unido se embarca en una misión para detener la ira de Eren y, si es posible, salvar a su antiguo camarada en el proceso.\\n\\nA medida que Eren avanza a cualquier costo, lucha contra su propio tumulto interno. Aunque siente un inmenso remordimiento por su horrible invasión, Eren cree que alberga intenciones nobles: está convencido de que el camino a seguir es la única manera de salvar a sus amigos y, en mayor medida, a su pueblo.\\n\\nLas batallones opuestos se dirigen hacia un inevitable enfrentamiento final que podría reclamar la vida de millones. A pesar de enfrentar a un ejército de monstruos más allá de lo que podrían haber imaginado, Mikasa, Armin y sus aliados se muestran valientes ante la inminente perdición.\",4,\"shingeki-no-kyojin-the-final-season-kanketsu-hen\",{\"id\":26,\"name\":29,\"slug\":30,\"malId\":31},\"Especial\",\"especial\",\"TV Special\",{\"id\":33,\"title\":34,\"synopsis\":35,\"categoryId\":6,\"slug\":36,\"category\":8},\"176\",\"Shingeki no Kyojin: The Final Season Part 2\",\"Girándose contra sus antiguos aliados y enemigos por igual, Eren Yeager pone en marcha un plan desastroso. Bajo la guía del Titán Bestia, Zeke, Eren toma medidas extremas para acabar con el antiguo conflicto entre Marley y Eldia, pero sus verdaderas intenciones siguen siendo un misterio. Profundizando en el pasado de su familia, Eren lucha por controlar su propio destino.\\n\\nMientras tanto, las naciones en conflicto de Marley y Eldia utilizan tanto soldados como Titanes en una brutal carrera para eliminar al otro. Reiner Braun usa sus propios poderes en un intento desesperado por contener a la fuerza militarista de Eren, y sus compañeros eldianos—los niños Falco Grice y Gabi Braun—luchan por sobrevivir en el caos que se desata.\\n\\nEn otro lugar, los amigos de la infancia de Eren, Mikasa Ackerman y Armin Arlert, permanecen prisioneros junto a los antiguos compañeros de Eren del Cuerpo de Exploración, todos perturbados por la monstruosa transformación de Eren. Bajo la ciega creencia de que Eren todavía alberga en secreto buenas intenciones, Mikasa y los demás entran en la lucha en un intento por salvar el alma de su amigo.\",\"shingeki-no-kyojin-the-final-season-part-2\",{\"id\":38,\"title\":39,\"synopsis\":40,\"categoryId\":6,\"slug\":41,\"category\":8},\"175\",\"Shingeki no Kyojin: The Final Season\",\"Gabi Braun y Falco Grice han estado entrenando toda su vida para heredar uno de los siete Titanes bajo el control de Marley y ayudar a su nación a erradicar a los Eldianos en Paradis. Sin embargo, justo cuando todo parece ir bien para los dos cadetes, su paz se ve de repente alterada por la llegada de Eren Yeager y los miembros restantes del Cuerpo de Exploración.\\n\\nDespués de finalmente llegar al sótano de la familia Yeager y aprender sobre la oscura historia que rodea a los Titanes, el Cuerpo de Exploración ha encontrado, por fin, la respuesta que tanto ha luchado por descubrir. Con la verdad ahora en sus manos, el grupo se embarca en un viaje hacia el mundo más allá de los muros.\\n\\nEn Shingeki no Kyojin: La Última Temporada, dos mundos completamente diferentes chocan mientras cada parte persigue su propia agenda en la tan esperada conclusión de la lucha de Paradis por la libertad. \",\"shingeki-no-kyojin-the-final-season\",{\"id\":43,\"title\":44,\"synopsis\":45,\"categoryId\":6,\"slug\":46,\"category\":8},\"174\",\"Shingeki no Kyojin Season 3 Part 2\",\"En un intento por restaurar la esperanza menguante de la humanidad, el Cuerpo de Exploración emprende una misión para retomar el Muro María, donde la batalla contra los implacables \\\"Titanes\\\" vuelve a tomar protagonismo.\\n\\nRegresando al destrozado Distrito Shiganshina, que alguna vez fue su hogar, Eren Yeager y el Cuerpo encuentran el pueblo sorprendentemente desocupado por Titanes. Incluso después de que la puerta exterior es bloqueada, extrañamente no encuentran oposición. La misión avanza sin problemas hasta que Armin Arlert, muy sospechoso de la ausencia del enemigo, descubre señales inquietantes de un posible plan en su contra.\\n\\nShingeki no Kyojin Temporada 3 Parte 2 sigue a Eren mientras jura recuperar todo lo que alguna vez fue suyo. Junto a él, el Cuerpo de Exploración se esfuerza—con innumerables sacrificios—por abrirse camino hacia la victoria y descubrir los secretos guardados en el sótano de la familia Yeager. \",\"shingeki-no-kyojin-season-3-part-2\",{\"id\":48,\"title\":49,\"synopsis\":50,\"categoryId\":6,\"slug\":51,\"category\":8},\"173\",\"Shingeki no Kyojin Season 3\",\"Aún amenazados por los \\\"Titans\\\" que les roban su libertad, la humanidad permanece encerrada dentro de las dos murallas restantes. Los esfuerzos por erradicar a estos monstruos continúan; sin embargo, las amenazas surgen no solo de los Titanes más allá de las murallas, sino también de los humanos que se encuentran dentro de ellas.\\n\\nDespués de ser rescatado de los Titanes Colosales y Acorazados, Eren Yaeger se dedica a mejorar su forma de Titán. Krista Lenz lucha por aceptar la pérdida de su amigo, el Capitán Levi elige a Eren y a sus amigos para formar su nuevo escuadrón personal, y el Comandante Erwin Smith se recupera de sus heridas. Todo parece ir bien para los soldados, hasta que de repente el gobierno exige la custodia de Eren y Krista. Los recientes éxitos del Cuerpo de Exploración han llamado la atención, y una cara familiar del pasado de Levi es enviada para capturar a los soldados buscados. Buscados por el gobierno, Levi y su nuevo escuadrón deben evadir a sus adversarios con la esperanza de mantener a Eren y Krista a salvo.\\n\\nEren y sus compañeros soldados no solo luchan por su supervivencia contra los aterradores Titanes, sino también contra el terror de un enemigo mucho más astuto: sus propios compatriotas humanos.\",\"shingeki-no-kyojin-season-3\",{\"id\":53,\"title\":54,\"synopsis\":55,\"categoryId\":56,\"slug\":57,\"category\":58},\"3175\",\"Shingeki no Kyojin: Lost Girls\",\"**Wall Sina, Goodbye**  \\nAnnie Leonhart tiene un trabajo que hacer y una ausencia resultante que debe mantenerse fuera de su expediente a toda costa. Sin nadie a quien recurrir, le pide a su compañera Hitch Dreyse que la cubra. Ella acepta, pero plantea una única condición: Annie debe resolver el caso de personas desaparecidas en el que Hitch estaba asignada. El caso gira en torno a Carly Stratmann, una graduada universitaria y la hija del adinerado empresario Elliot Stratmann. Con solo un día para resolver el caso y el inframundo del distrito Stohess lleno de matones, Annie debe darlo todo para encontrar a esta chica. Sin embargo, cada respuesta que descubre solo conduce a más preguntas—¿cómo ha llegado el coderoin, una droga ilegal, a Stohess?, ¿qué es lo que oculta Elliot?, ¿y a dónde ha desaparecido Carly?\\n\\n**Lost in the Cruel World**  \\nCon la preocupación por Eren Yeager apoderándose de su corazón, Mikasa Ackerman comienza a recordar. Recuerda sus conversaciones con Armin Arlert, su preocupación por sus amigos y, dolorosamente, el momento en que casi lo ha perdido todo. A medida que el miedo toma el control, comienza a experimentar una versión alternativa de su pasado hay algunas cosas que se pueden cambiar, pero ¿existen eventos tan ineludibles que no puede ni siquiera prevenir en sus sueños?\",3,\"shingeki-no-kyojin-lost-girls\",{\"id\":56,\"name\":59,\"slug\":60,\"malId\":59},\"OVA\",\"ova\",{\"id\":62,\"title\":63,\"synopsis\":64,\"categoryId\":6,\"slug\":65,\"category\":8},\"172\",\"Shingeki no Kyojin Season 2\",\"Durante siglos, la humanidad ha sido cazada por gigantescos y misteriosos depredadores conocidos como los Titanes. Tres poderosos muros—el Muro María, el Muro Rosa y el Muro Sheena—brindaron paz y protección a la humanidad durante más de cien años. Sin embargo, esa paz se desmoronó cuando aparecieron el Titán Colosal y el Titán Acorazado, destruyendo el muro más exterior, el Muro María. Obligados a retroceder tras el Muro Rosa, la humanidad esperó con la respiración contenida a que los Titanes reaparecieran y destruyeran su refugio seguro una vez más.\\n\\nEn la Temporada 2 de Shingeki no Kyojin, Eren Yeager y otros miembros del 104.º Cuerpo de Entrenamiento han comenzado a convertirse en miembros plenos del Cuerpo de Expedición. Mientras se preparan para enfrentarse a los Titanes una vez más, sus preparativos son interrumpidos por la invasión del Muro Rosa, pero no todo es lo que parece, ya que se desvelan más misterios. A medida que el Cuerpo de Expedición se apresura a salvar el muro, descubren más sobre los Titanes invasores y los oscuros secretos de sus propios miembros.\",\"shingeki-no-kyojin-season-2\",{\"id\":67,\"title\":68,\"synopsis\":69,\"categoryId\":56,\"slug\":70,\"category\":58},\"3174\",\"Shingeki no Kyojin: Kuinaki Sentaku\",\"Muchos años antes de convertirse en el famoso capitán del Cuerpo de Exploración, un joven Levi lucha por sobrevivir en el vertedero de la capital, el Subsuelo. Como el jefe de su propia operación criminal, Levi intenta salir adelante con ganancias miserables, mientras es ayudado por sus compañeros criminales, Isabel Magnolia y Farlan Church. Con pocas esperanzas para el futuro, Levi acepta un trato del líder de la facción anti-expedición, Nicholas Lobov, quien promete al trío la ciudadanía en la superficie si logran asesinar con éxito a Erwin Smith, un líder de escuadrón del Cuerpo de Exploración.\\n\\nCuando Levi y Erwin se cruzan, Erwin reconoce la agilidad y habilidad de Levi y le da la opción de unirse al equipo de expedición o ser entregado a la Policía Militar para expiar sus crímenes. Ahora más cerca del hombre que se les ha encomendado matar, el grupo planea completar su misión y salvarse de un oscuro destino en los sombríos rincones de su antiguo hogar. Sin embargo, están a punto de descubrir que el mundo de la superficie no es tan liberador como pensaban y que a veces, la libertad puede tener un alto precio.\\n\\nBasado en el popular manga derivado del mismo nombre, Shingeki no Kyojin: Kuinaki Sentaku ilustra el encuentro entre dos de los personajes fundamentales de Shingeki no Kyojin, así como los eventos de la 23ª expedición más allá de los muros.\",\"shingeki-no-kyojin-kuinaki-sentaku\",{\"id\":72,\"title\":73,\"synopsis\":74,\"categoryId\":56,\"slug\":75,\"category\":58},\"3173\",\"Shingeki no Kyojin OVA\",\"Ilse no Techou: Aru Chousa Heidanin no Shuki  \\nDurante la 49ª misión de reconocimiento del Cuerpo de Exploración, Hange Zoë está decidida a capturar un espécimen de titán. A pesar de no haber recibido autorización del comandante Erwin Smith, cuando se avista un titán en un bosque cercano, Hange sale sola a encontrarlo. Al atraerlo imprudentemente, le hace numerosas preguntas y arriesga su vida por el bien de su investigación. Sin embargo, el comportamiento de este titán en particular está lejos de ser normal. Rápidamente se da la vuelta y vuelve a entrar en el bosque, llevando a Hange hacia un lugar específico. Lo que Hange encuentra es el legado de la antigua exploradora Ilse Langnar. A pesar de su muerte, ella proporciona una valiosa información que podría cambiar el rumbo de la investigación sobre titanes: un diario que documenta sus últimos momentos.\\n\\nTotsuzen no Raihousha: Sainamareru Seishun no Noroi  \\nJean Kirstein haría cualquier cosa para escapar de su aburrida vida en casa y de su madre autoritaria. Tras enlistarse en el ejército, su objetivo máximo se convirtió en unirse al regimiento de la Policía Militar y vivir en paz y lujo. Sin embargo, durante su tiempo en el 104º Cuerpo de Entrenamiento, las cosas nunca van realmente como Jean desea. Eventualmente, la gloria robada y los comentarios condescendientes de sus compañeros se vuelven demasiado—y Jean desafía a la cadete Sasha Blouse a una batalla, para determinar cuál de ellos es el más fuerte—pero ¿quién saldrá victorioso?\\n\\nKonnan  \\nLa misión más reciente del 104º Cuerpo de Entrenamiento es una travesía a caballo en el bosque. Aunque es una prueba de su capacidad para mantenerse alerta incluso en situaciones no amenazantes, la tarea es aburrida y puede conducir a peleas internas. Esto es especialmente cierto para uno de los grupos, liderado por Marco Bott. Algunos quieren permanecer fieles a la misión que se les ha encomendado, y el resto prefiere holgazanear, ocupándose con actividades más emocionantes. Pero cuando surgen problemas, están completamente desprevenidos.\",\"shingeki-no-kyojin-ova\",{\"id\":77,\"title\":78,\"synopsis\":79,\"categoryId\":6,\"slug\":80,\"category\":8},\"542\",\"Shingeki no Bahamut: Virgin Soul\",\"Hace una década, los humanos, dioses y demonios unieron fuerzas para hacer frente a la amenaza del colosal dragón Bahamut.\\n\\nAhora, en el presente, los humanos que viven en la ciudad capital de Anatae han estado disfrutando de vidas lujosas y prósperas. Su progreso se debe en gran parte a la administración del recién nombrado rey, Charioce XVII, quien ha robado un poder de los dioses y ha permitido el abuso y la esclavitud de la raza demoníaca en la capital. A medida que los humanos continúan explotando inmoralmente a los demonios, un sentimiento de hostilidad contra los humanos comienza a gestarse dentro de las comunidades demoníacas, amenazando con una revuelta. Mientras tanto, una atmósfera de inquietud se propaga entre los dioses, quienes se esfuerzan por recuperar su poder perdido.\\n\\nEn medio de todo esto, Nina Drango, una alegre joven cazarrecompensas, ha llegado a la Capital Real con la esperanza de asentarse y ganarse la vida. Sin embargo, su vida pacífica en la capital se ve rápidamente sumida en el caos cuando se cruza con el ominoso Demonio de la Rabia, quien está decidido a buscar venganza contra los humanos, y con Kaisar Lidfard, un noble caballero que lucha con un conflicto moral interno.\\n\\nShingeki no Bahamut: Virgin Soul continúa la historia del conflicto social y moral entre humanos, dioses y demonios, y su lucha por la supervivencia y la dominación.\",\"shingeki-no-bahamut-virgin-soul\",{\"id\":82,\"title\":83,\"synopsis\":84,\"categoryId\":6,\"slug\":85,\"category\":8},\"541\",\"Shingeki no Bahamut: Genesis\",\"Miles de años atrás, el antiguodragón Bahamut desató el caos en la tierra de Mistarcia, un mundo donde tanto dioses como demonios conviven entre los humanos. Trabajando juntos para prevenir la destrucción del mundo, las deidades rivales lograron sellar a Bahamut, acordando dividir la llave entre ellos para que el dragón permaneciera eternamente prisionero.\\n\\nCon el mundo a salvo de la destrucción de Bahamut, la vida continúa normalmente para cazadores de recompensas como Favaro Leone. Llevando un estilo de vida relajado y egoísta, el amoral Favaro realiza su trabajo mientras escapa de su colega cazador de recompensas, Kaisar Lidfard, un hombre recto que jura venganza contra Favaro. Sin embargo, la vida despreocupada de Favaro se ve sumida en el caos cuando conoce a Amira, una mujer misteriosa que posee la mitad de la llave para la frágil paz del mundo.\\n\\nShingeki no Bahamut: Genesis cuenta la historia de un grupo de héroes improbables que se ven atrapados en el medio de un épico choque entre dioses y demonios, obligados a forjar su propio camino ante la tormenta inminente.\",\"shingeki-no-bahamut-genesis\",13,{\"1\":8,\"2\":18,\"3\":58,\"4\":28,\"5\":88},{\"id\":89,\"name\":90,\"slug\":91,\"malId\":90},5,\"ONA\",\"ona\",{\"1\":93,\"2\":97,\"3\":100,\"4\":104,\"5\":107,\"6\":111,\"7\":116,\"8\":121,\"9\":124,\"10\":129,\"11\":133,\"12\":138,\"13\":143,\"14\":147,\"15\":152,\"16\":157,\"17\":161,\"18\":166,\"19\":170,\"20\":174,\"21\":179,\"22\":183,\"23\":187,\"24\":191,\"25\":195,\"26\":199,\"27\":204,\"28\":208,\"29\":212,\"30\":216,\"31\":220,\"32\":224,\"33\":229,\"34\":234,\"35\":238,\"36\":242,\"37\":245,\"38\":249,\"39\":252,\"40\":255,\"41\":259,\"42\":262,\"43\":265,\"44\":268,\"45\":272,\"46\":276},{\"id\":6,\"name\":94,\"type\":95,\"slug\":96,\"malId\":6},\"Acción\",0,\"accion\",{\"id\":16,\"name\":98,\"type\":95,\"slug\":99,\"malId\":16},\"Aventura\",\"aventura\",{\"id\":56,\"name\":101,\"type\":95,\"slug\":102,\"malId\":103},\"Ciencia Ficción\",\"ciencia-ficcion\",24,{\"id\":26,\"name\":105,\"type\":95,\"slug\":106,\"malId\":26},\"Comedia\",\"comedia\",{\"id\":89,\"name\":108,\"type\":95,\"slug\":109,\"malId\":110},\"Deportes\",\"deportes\",30,{\"id\":112,\"name\":113,\"type\":95,\"slug\":114,\"malId\":115},6,\"Drama\",\"drama\",8,{\"id\":117,\"name\":118,\"type\":95,\"slug\":119,\"malId\":120},7,\"Fantasía\",\"fantasia\",10,{\"id\":115,\"name\":122,\"type\":95,\"slug\":123,\"malId\":117},\"Misterio\",\"misterio\",{\"id\":125,\"name\":126,\"type\":95,\"slug\":127,\"malId\":128},9,\"Recuentos de la Vida\",\"recuentos-de-la-vida\",36,{\"id\":120,\"name\":130,\"type\":95,\"slug\":131,\"malId\":132},\"Romance\",\"romance\",22,{\"id\":134,\"name\":135,\"type\":95,\"slug\":136,\"malId\":137},11,\"Seinen\",\"seinen\",42,{\"id\":139,\"name\":140,\"type\":95,\"slug\":141,\"malId\":142},12,\"Shoujo\",\"shoujo\",25,{\"id\":86,\"name\":144,\"type\":95,\"slug\":145,\"malId\":146},\"Shounen\",\"shounen\",27,{\"id\":148,\"name\":149,\"type\":95,\"slug\":150,\"malId\":151},14,\"Sobrenatural\",\"sobrenatural\",37,{\"id\":153,\"name\":154,\"type\":95,\"slug\":155,\"malId\":156},15,\"Suspenso\",\"suspenso\",41,{\"id\":158,\"name\":159,\"type\":95,\"slug\":160,\"malId\":148},16,\"Terror\",\"terror\",{\"id\":162,\"name\":163,\"type\":6,\"slug\":164,\"malId\":165},17,\"Antropomórfico\",\"antropomorfico\",51,{\"id\":167,\"name\":168,\"type\":6,\"slug\":169,\"malId\":162},18,\"Artes Marciales\",\"artes-marciales\",{\"id\":171,\"name\":172,\"type\":6,\"slug\":173,\"malId\":56},19,\"Carreras\",\"carreras\",{\"id\":175,\"name\":176,\"type\":6,\"slug\":177,\"malId\":178},20,\"Detectives\",\"detectives\",39,{\"id\":180,\"name\":181,\"type\":6,\"slug\":182,\"malId\":125},21,\"Ecchi\",\"ecchi\",{\"id\":132,\"name\":184,\"type\":6,\"slug\":185,\"malId\":186},\"Elenco Adulto\",\"elenco-adulto\",50,{\"id\":188,\"name\":189,\"type\":6,\"slug\":190,\"malId\":188},23,\"Escolares\",\"escolares\",{\"id\":103,\"name\":192,\"type\":6,\"slug\":193,\"malId\":194},\"Espacial\",\"espacial\",29,{\"id\":142,\"name\":196,\"type\":6,\"slug\":197,\"malId\":198},\"Gore\",\"gore\",58,{\"id\":200,\"name\":201,\"type\":6,\"slug\":202,\"malId\":203},26,\"Gourmet\",\"gourmet\",47,{\"id\":146,\"name\":205,\"type\":6,\"slug\":206,\"malId\":207},\"Harem\",\"harem\",35,{\"id\":209,\"name\":210,\"type\":6,\"slug\":211,\"malId\":86},28,\"Histórico\",\"historico\",{\"id\":194,\"name\":213,\"type\":6,\"slug\":214,\"malId\":215},\"Idols (Hombre)\",\"idols-hombre\",61,{\"id\":110,\"name\":217,\"type\":6,\"slug\":218,\"malId\":219},\"Idols (Mujer)\",\"idols-mujer\",60,{\"id\":221,\"name\":222,\"type\":6,\"slug\":223,\"malId\":153},31,\"Infantil\",\"infantil\",{\"id\":225,\"name\":226,\"type\":6,\"slug\":227,\"malId\":228},32,\"Isekai\",\"isekai\",62,{\"id\":230,\"name\":231,\"type\":6,\"slug\":232,\"malId\":233},33,\"Josei\",\"josei\",43,{\"id\":235,\"name\":236,\"type\":6,\"slug\":237,\"malId\":134},34,\"Juegos Estrategia\",\"juegos-estrategia\",{\"id\":207,\"name\":239,\"type\":6,\"slug\":240,\"malId\":241},\"Mahou Shoujo\",\"mahou-shoujo\",66,{\"id\":128,\"name\":243,\"type\":6,\"slug\":244,\"malId\":167},\"Mecha\",\"mecha\",{\"id\":151,\"name\":246,\"type\":6,\"slug\":247,\"malId\":248},\"Militar\",\"militar\",38,{\"id\":248,\"name\":250,\"type\":6,\"slug\":251,\"malId\":112},\"Mitología\",\"mitologia\",{\"id\":178,\"name\":253,\"type\":6,\"slug\":254,\"malId\":171},\"Música\",\"musica\",{\"id\":256,\"name\":257,\"type\":6,\"slug\":258,\"malId\":175},40,\"Parodia\",\"parodia\",{\"id\":156,\"name\":260,\"type\":6,\"slug\":261,\"malId\":256},\"Psicológico\",\"psicologico\",{\"id\":137,\"name\":263,\"type\":6,\"slug\":264,\"malId\":180},\"Samurai\",\"samurai\",{\"id\":233,\"name\":266,\"type\":6,\"slug\":267,\"malId\":200},\"Shoujo Ai\",\"shoujo-ai\",{\"id\":269,\"name\":270,\"type\":6,\"slug\":271,\"malId\":209},44,\"Shounen Ai\",\"shounen-ai\",{\"id\":273,\"name\":274,\"type\":6,\"slug\":275,\"malId\":221},45,\"Superpoderes\",\"superpoderes\",{\"id\":277,\"name\":278,\"type\":6,\"slug\":279,\"malId\":225},46,\"Vampiros\",\"vampiros\",{\"genres\":281,\"categories\":282,\"status\":283,\"years\":284,\"letter\":283},[],[],null,[285,286],1990,2026,[285,286],\"default\",\"/catalogo\",{\"currentPage\":6,\"recordsPerPage\":175,\"totalPages\":6,\"totalRecords\":86}],\"uses\":{\"search_params\":[\"page\",\"order\",\"letter\",\"status\",\"genre\",\"category\",\"minYear\",\"maxYear\",\"search\"]}}]}\n"
+    },
+    {
+      "method": "GET",
+      "url": "https://animeav1.com/media/shingeki-no-kyojin/__data.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"type\":\"data\",\"nodes\":[null,{\"type\":\"data\",\"data\":[{\"user\":1},null],\"uses\":{\"dependencies\":[\"https://animeav1.com/media/auth\"]}},{\"type\":\"data\",\"data\":[{\"media\":1},{\"id\":2,\"categoryId\":3,\"title\":4,\"aka\":5,\"genres\":9,\"synopsis\":39,\"poster\":40,\"backdrop\":40,\"trailer\":41,\"status\":12,\"runtime\":40,\"startDate\":42,\"nextDate\":40,\"endDate\":43,\"waitDays\":44,\"featured\":45,\"mature\":45,\"episodesCount\":30,\"score\":46,\"votes\":47,\"slug\":48,\"malId\":49,\"seasons\":40,\"createdAt\":50,\"updatedAt\":51,\"category\":52,\"episodes\":56,\"relations\":125},171,1,\"Shingeki no Kyojin\",{\"en-us\":6,\"ja-jp\":7,\"es-419\":8},\"Attack on Titan\",\"進撃の巨人\",\"Ataque a los Titanes\",[10,14,19,24,29,34],{\"id\":3,\"name\":11,\"type\":12,\"slug\":13,\"malId\":3},\"Acción\",0,\"accion\",{\"id\":15,\"name\":16,\"type\":12,\"slug\":17,\"malId\":18},6,\"Drama\",\"drama\",8,{\"id\":20,\"name\":21,\"type\":12,\"slug\":22,\"malId\":23},15,\"Suspenso\",\"suspenso\",41,{\"id\":25,\"name\":26,\"type\":12,\"slug\":27,\"malId\":28},13,\"Shounen\",\"shounen\",27,{\"id\":30,\"name\":31,\"type\":3,\"slug\":32,\"malId\":33},25,\"Gore\",\"gore\",58,{\"id\":35,\"name\":36,\"type\":3,\"slug\":37,\"malId\":38},37,\"Militar\",\"militar\",38,\"Hace siglos, la humanidad fue masacrada hasta casi la extinción por criaturas humanoides monstruosas llamadas Titanes, lo que obligó a los humanos a esconderse con miedo detrás de enormes muros concéntricos. Lo que hace que estos gigantes sean verdaderamente aterradores es que su gusto por la carne humana no nace del hambre, sino de lo que parece ser placer. Para garantizar su supervivencia, los restos de la humanidad comenzaron a vivir dentro de barreras defensivas, lo que resultó en cien años sin un solo encuentro con un titán. Sin embargo, esa frágil calma se rompe pronto cuando un titán colosal consigue romper la supuestamente inexpugnable muralla exterior, reavivando la lucha por la supervivencia contra las abominaciones devoradoras de hombres.\\n\\nDespués de presenciar una horrenda pérdida personal a manos de las criaturas invasoras, Eren Yeager dedica su vida a su erradicación al enlistarse en el Cuerpo de Exploración, una unidad militar de élite que combate a los implacables humanoides fuera de la protección de los muros. Eren, su hermana adoptiva Mikasa Ackerman y su amigo de la infancia Armin Arlert se unen a la brutal guerra contra los Titanes y se apresuran a descubrir una forma de derrotarlos antes de que los últimos muros sean traspasados. \",null,\"LHtdKWJdif4\",\"2013-04-07\",\"2013-09-29\",7,false,8.58,3103720,\"shingeki-no-kyojin\",16498,\"2025-02-06 06:51:51.113587+00\",\"2026-08-25 01:06:27.63472+00\",{\"id\":3,\"name\":53,\"slug\":54,\"malId\":55},\"TV Anime\",\"tv-anime\",\"TV\",[57,59,62,65,68,71,73,75,77,80,83,86,89,91,94,96,99,102,105,108,111,114,117,120,123],{\"id\":58,\"number\":3},2336,{\"id\":60,\"number\":61},2337,2,{\"id\":63,\"number\":64},2338,3,{\"id\":66,\"number\":67},2339,4,{\"id\":69,\"number\":70},2340,5,{\"id\":72,\"number\":15},2341,{\"id\":74,\"number\":44},2342,{\"id\":76,\"number\":18},2343,{\"id\":78,\"number\":79},2344,9,{\"id\":81,\"number\":82},2345,10,{\"id\":84,\"number\":85},2346,11,{\"id\":87,\"number\":88},2347,12,{\"id\":90,\"number\":25},2348,{\"id\":92,\"number\":93},2349,14,{\"id\":95,\"number\":20},2350,{\"id\":97,\"number\":98},2351,16,{\"id\":100,\"number\":101},2352,17,{\"id\":103,\"number\":104},2353,18,{\"id\":106,\"number\":107},2354,19,{\"id\":109,\"number\":110},2355,20,{\"id\":112,\"number\":113},2356,21,{\"id\":115,\"number\":116},2357,22,{\"id\":118,\"number\":119},2358,23,{\"id\":121,\"number\":122},2359,24,{\"id\":124,\"number\":30},2360,[126,132,138,144],{\"type\":82,\"destination\":127},{\"id\":128,\"slug\":129,\"title\":130,\"startDate\":131},3173,\"shingeki-no-kyojin-ova\",\"Shingeki no Kyojin OVA\",\"2013-12-09\",{\"type\":82,\"destination\":133},{\"id\":134,\"slug\":135,\"title\":136,\"startDate\":137},3174,\"shingeki-no-kyojin-kuinaki-sentaku\",\"Shingeki no Kyojin: Kuinaki Sentaku\",\"2014-12-09\",{\"type\":61,\"destination\":139},{\"id\":140,\"slug\":141,\"title\":142,\"startDate\":143},172,\"shingeki-no-kyojin-season-2\",\"Shingeki no Kyojin Season 2\",\"2017-04-01\",{\"type\":82,\"destination\":145},{\"id\":146,\"slug\":147,\"title\":148,\"startDate\":149},3175,\"shingeki-no-kyojin-lost-girls\",\"Shingeki no Kyojin: Lost Girls\",\"2017-12-08\"],\"uses\":{\"params\":[\"slug\"]}}]}\n"
+    },
+    {
+      "method": "GET",
+      "url": "https://animeav1.com/media/shingeki-no-kyojin-season-2/__data.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"type\":\"data\",\"nodes\":[null,{\"type\":\"data\",\"data\":[{\"user\":1},null],\"uses\":{\"dependencies\":[\"https://animeav1.com/media/auth\"]}},{\"type\":\"data\",\"data\":[{\"media\":1},{\"id\":2,\"categoryId\":3,\"title\":4,\"aka\":5,\"genres\":9,\"synopsis\":39,\"poster\":40,\"backdrop\":40,\"trailer\":41,\"status\":12,\"runtime\":40,\"startDate\":42,\"nextDate\":40,\"endDate\":43,\"waitDays\":44,\"featured\":45,\"mature\":45,\"episodesCount\":46,\"score\":47,\"votes\":48,\"slug\":49,\"malId\":50,\"seasons\":40,\"createdAt\":51,\"updatedAt\":52,\"category\":53,\"episodes\":57,\"relations\":89},172,1,\"Shingeki no Kyojin Season 2\",{\"en-us\":6,\"ja-jp\":7,\"es-419\":8},\"Attack on Titan Season 2\",\"進撃の巨人 Season2\",\"Ataque a los Titanes Temporada 2\",[10,14,19,24,29,34],{\"id\":3,\"name\":11,\"type\":12,\"slug\":13,\"malId\":3},\"Acción\",0,\"accion\",{\"id\":15,\"name\":16,\"type\":12,\"slug\":17,\"malId\":18},6,\"Drama\",\"drama\",8,{\"id\":20,\"name\":21,\"type\":12,\"slug\":22,\"malId\":23},15,\"Suspenso\",\"suspenso\",41,{\"id\":25,\"name\":26,\"type\":12,\"slug\":27,\"malId\":28},13,\"Shounen\",\"shounen\",27,{\"id\":30,\"name\":31,\"type\":3,\"slug\":32,\"malId\":33},25,\"Gore\",\"gore\",58,{\"id\":35,\"name\":36,\"type\":3,\"slug\":37,\"malId\":38},37,\"Militar\",\"militar\",38,\"Durante siglos, la humanidad ha sido cazada por gigantescos y misteriosos depredadores conocidos como los Titanes. Tres poderosos muros—el Muro María, el Muro Rosa y el Muro Sheena—brindaron paz y protección a la humanidad durante más de cien años. Sin embargo, esa paz se desmoronó cuando aparecieron el Titán Colosal y el Titán Acorazado, destruyendo el muro más exterior, el Muro María. Obligados a retroceder tras el Muro Rosa, la humanidad esperó con la respiración contenida a que los Titanes reaparecieran y destruyeran su refugio seguro una vez más.\\n\\nEn la Temporada 2 de Shingeki no Kyojin, Eren Yeager y otros miembros del 104.º Cuerpo de Entrenamiento han comenzado a convertirse en miembros plenos del Cuerpo de Expedición. Mientras se preparan para enfrentarse a los Titanes una vez más, sus preparativos son interrumpidos por la invasión del Muro Rosa, pero no todo es lo que parece, ya que se desvelan más misterios. A medida que el Cuerpo de Expedición se apresura a salvar el muro, descubren más sobre los Titanes invasores y los oscuros secretos de sus propios miembros.\",null,\"zLaVP8IhIuc\",\"2017-04-01\",\"2017-06-17\",7,false,12,8.54,2091116,\"shingeki-no-kyojin-season-2\",25777,\"2025-02-06 07:03:17.725643+00\",\"2026-08-25 01:30:06.891628+00\",{\"id\":3,\"name\":54,\"slug\":55,\"malId\":56},\"TV Anime\",\"tv-anime\",\"TV\",[58,60,63,66,69,72,74,76,78,81,84,87],{\"id\":59,\"number\":3},2361,{\"id\":61,\"number\":62},2362,2,{\"id\":64,\"number\":65},2363,3,{\"id\":67,\"number\":68},2364,4,{\"id\":70,\"number\":71},2365,5,{\"id\":73,\"number\":15},2366,{\"id\":75,\"number\":44},2367,{\"id\":77,\"number\":18},2368,{\"id\":79,\"number\":80},2369,9,{\"id\":82,\"number\":83},2370,10,{\"id\":85,\"number\":86},2371,11,{\"id\":88,\"number\":46},2372,[90,96],{\"type\":3,\"destination\":91},{\"id\":92,\"slug\":93,\"title\":94,\"startDate\":95},171,\"shingeki-no-kyojin\",\"Shingeki no Kyojin\",\"2013-04-07\",{\"type\":62,\"destination\":97},{\"id\":98,\"slug\":99,\"title\":100,\"startDate\":101},173,\"shingeki-no-kyojin-season-3\",\"Shingeki no Kyojin Season 3\",\"2018-07-23\"],\"uses\":{\"params\":[\"slug\"]}}]}\n"
+    },
+    {
+      "method": "GET",
+      "url": "https://animeav1.com/media/shingeki-no-kyojin-season-2/1/__data.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"type\":\"data\",\"nodes\":[null,{\"type\":\"data\",\"data\":[{\"user\":1},null],\"uses\":{\"dependencies\":[\"https://animeav1.com/media/shingeki-no-kyojin-season-2/auth\"]}},{\"type\":\"data\",\"data\":[{\"media\":1,\"episode\":101,\"embeds\":104,\"downloads\":147},{\"id\":2,\"categoryId\":3,\"title\":4,\"aka\":5,\"genres\":9,\"synopsis\":39,\"poster\":40,\"backdrop\":40,\"trailer\":41,\"status\":12,\"runtime\":40,\"startDate\":42,\"nextDate\":40,\"endDate\":43,\"waitDays\":44,\"featured\":45,\"mature\":45,\"episodesCount\":46,\"score\":47,\"votes\":48,\"slug\":49,\"malId\":50,\"seasons\":40,\"createdAt\":51,\"updatedAt\":52,\"category\":53,\"episodes\":56,\"relations\":88},172,1,\"Shingeki no Kyojin Season 2\",{\"en-us\":6,\"ja-jp\":7,\"es-419\":8},\"Attack on Titan Season 2\",\"進撃の巨人 Season2\",\"Ataque a los Titanes Temporada 2\",[10,14,19,24,29,34],{\"id\":3,\"name\":11,\"type\":12,\"slug\":13,\"malId\":3},\"Acción\",0,\"accion\",{\"id\":15,\"name\":16,\"type\":12,\"slug\":17,\"malId\":18},6,\"Drama\",\"drama\",8,{\"id\":20,\"name\":21,\"type\":12,\"slug\":22,\"malId\":23},15,\"Suspenso\",\"suspenso\",41,{\"id\":25,\"name\":26,\"type\":12,\"slug\":27,\"malId\":28},13,\"Shounen\",\"shounen\",27,{\"id\":30,\"name\":31,\"type\":3,\"slug\":32,\"malId\":33},25,\"Gore\",\"gore\",58,{\"id\":35,\"name\":36,\"type\":3,\"slug\":37,\"malId\":38},37,\"Militar\",\"militar\",38,\"Durante siglos, la humanidad ha sido cazada por gigantescos y misteriosos depredadores conocidos como los Titanes. Tres poderosos muros—el Muro María, el Muro Rosa y el Muro Sheena—brindaron paz y protección a la humanidad durante más de cien años. Sin embargo, esa paz se desmoronó cuando aparecieron el Titán Colosal y el Titán Acorazado, destruyendo el muro más exterior, el Muro María. Obligados a retroceder tras el Muro Rosa, la humanidad esperó con la respiración contenida a que los Titanes reaparecieran y destruyeran su refugio seguro una vez más.\\n\\nEn la Temporada 2 de Shingeki no Kyojin, Eren Yeager y otros miembros del 104.º Cuerpo de Entrenamiento han comenzado a convertirse en miembros plenos del Cuerpo de Expedición. Mientras se preparan para enfrentarse a los Titanes una vez más, sus preparativos son interrumpidos por la invasión del Muro Rosa, pero no todo es lo que parece, ya que se desvelan más misterios. A medida que el Cuerpo de Expedición se apresura a salvar el muro, descubren más sobre los Titanes invasores y los oscuros secretos de sus propios miembros.\",null,\"zLaVP8IhIuc\",\"2017-04-01\",\"2017-06-17\",7,false,12,8.54,2091116,\"shingeki-no-kyojin-season-2\",25777,\"2025-02-06 07:03:17.725643+00\",\"2026-08-25 01:30:06.891628+00\",{\"id\":3,\"name\":54,\"slug\":55},\"TV Anime\",\"tv-anime\",[57,59,62,65,68,71,73,75,77,80,83,86],{\"id\":58,\"number\":3},2361,{\"id\":60,\"number\":61},2362,2,{\"id\":63,\"number\":64},2363,3,{\"id\":66,\"number\":67},2364,4,{\"id\":69,\"number\":70},2365,5,{\"id\":72,\"number\":15},2366,{\"id\":74,\"number\":44},2367,{\"id\":76,\"number\":18},2368,{\"id\":78,\"number\":79},2369,9,{\"id\":81,\"number\":82},2370,10,{\"id\":84,\"number\":85},2371,11,{\"id\":87,\"number\":46},2372,[89,95],{\"type\":3,\"destination\":90},{\"id\":91,\"slug\":92,\"title\":93,\"startDate\":94},171,\"shingeki-no-kyojin\",\"Shingeki no Kyojin\",\"2013-04-07\",{\"type\":61,\"destination\":96},{\"id\":97,\"slug\":98,\"title\":99,\"startDate\":100},173,\"shingeki-no-kyojin-season-3\",\"Shingeki no Kyojin Season 3\",\"2018-07-23\",{\"id\":58,\"mediaId\":2,\"title\":40,\"number\":3,\"season\":40,\"relativeNumber\":40,\"variants\":102,\"filler\":45,\"publishedAt\":40,\"createdAt\":103,\"updatedAt\":103,\"mirrors\":-1},{\"DUB\":3,\"SUB\":3},\"2025-02-06T07:04:33.935409+00:00\",{\"DUB\":105,\"SUB\":130},[106,109,112,115,118,121,124,127],{\"server\":107,\"url\":108},\"HLS\",\"https://player.zilla-networks.com/play/52f212cb06274dfd1b5c35d825d71ec8\",{\"server\":110,\"url\":111},\"UPNShare\",\"https://animeav1.uns.bio/#bebdoa\",{\"server\":113,\"url\":114},\"Voe\",\"https://voe.sx/e/f037fltwnk6m\",{\"server\":116,\"url\":117},\"Byse\",\"https://byselapuix.com/e/okg6zw6gtg76\",{\"server\":119,\"url\":120},\"YourUpload\",\"https://www.yourupload.com/embed/ht8wmrbdXfEU\",{\"server\":122,\"url\":123},\"MP4Upload\",\"https://www.mp4upload.com/embed-is27m06rhvdw.html\",{\"server\":125,\"url\":126},\"VidHide\",\"https://ryderjet.com/embed/c283xnvguf2r\",{\"server\":128,\"url\":129},\"StreamTape\",\"https://streamtape.com/e/788ePbdoRmSJdl/\",[131,133,135,137,139,141,143,145],{\"server\":107,\"url\":132},\"https://player.zilla-networks.com/play/2cb5406797354afac8d02a682f104391\",{\"server\":110,\"url\":134},\"https://animeav1.uns.bio/#9n9aa8\",{\"server\":113,\"url\":136},\"https://voe.sx/e/sgzhoe1laf6d\",{\"server\":116,\"url\":138},\"https://byselapuix.com/e/zvlcmp3m6ldk\",{\"server\":119,\"url\":140},\"https://www.yourupload.com/embed/agX65XIv5t5S\",{\"server\":122,\"url\":142},\"https://www.mp4upload.com/embed-xcz9afaquoln.html\",{\"server\":125,\"url\":144},\"https://ryderjet.com/embed/ffl3ggk0a3uw\",{\"server\":128,\"url\":146},\"https://streamtape.com/e/glgxglXdW9iqoX1/\",{\"DUB\":148,\"SUB\":159},[149,152,155,157],{\"server\":150,\"url\":151},\"Mega\",\"https://mega.nz/file/ivRy3YzS#ZrOWGL4H2dAReJSbrUL4vIkMUDPThRVNhafEywRudtY\",{\"server\":153,\"url\":154},\"1Fichier\",\"https://1fichier.com/?ntu68zkexml19mnddbn1\",{\"server\":122,\"url\":156},\"https://www.mp4upload.com/is27m06rhvdw\",{\"server\":128,\"url\":158},\"https://streamtape.com/v/788ePbdoRmSJdl/\",[160,162,164,166],{\"server\":150,\"url\":161},\"https://mega.nz/file/6jRSELab#WYtZVEvc8oZ-OaqC3Qwld_5gUohMtb2x8GpA1G_MeQs\",{\"server\":153,\"url\":163},\"https://1fichier.com/?fzp4ct35o82tsngfp9sc\",{\"server\":122,\"url\":165},\"https://www.mp4upload.com/xcz9afaquoln\",{\"server\":128,\"url\":167},\"https://streamtape.com/v/glgxglXdW9iqoX1/\"],\"uses\":{\"params\":[\"number\",\"slug\"]}}]}\n"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://player.zilla-networks.com/play/2cb5406797354afac8d02a682f104391",
+      "label": "HLS (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://animeav1.uns.bio/#9n9aa8",
+      "label": "UPNShare (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://voe.sx/e/sgzhoe1laf6d",
+      "label": "Voe (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://byselapuix.com/e/zvlcmp3m6ldk",
+      "label": "Byse (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://www.yourupload.com/embed/agX65XIv5t5S",
+      "label": "YourUpload (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://www.mp4upload.com/embed-xcz9afaquoln.html",
+      "label": "MP4Upload (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://ryderjet.com/embed/ffl3ggk0a3uw",
+      "label": "VidHide (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://streamtape.com/e/glgxglXdW9iqoX1/",
+      "label": "StreamTape (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://player.zilla-networks.com/play/52f212cb06274dfd1b5c35d825d71ec8",
+      "label": "HLS (DUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://animeav1.uns.bio/#bebdoa",
+      "label": "UPNShare (DUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://voe.sx/e/f037fltwnk6m",
+      "label": "Voe (DUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://byselapuix.com/e/okg6zw6gtg76",
+      "label": "Byse (DUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://www.yourupload.com/embed/ht8wmrbdXfEU",
+      "label": "YourUpload (DUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://www.mp4upload.com/embed-is27m06rhvdw.html",
+      "label": "MP4Upload (DUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://ryderjet.com/embed/c283xnvguf2r",
+      "label": "VidHide (DUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://streamtape.com/e/788ePbdoRmSJdl/",
+      "label": "StreamTape (DUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    }
+  ]
+}

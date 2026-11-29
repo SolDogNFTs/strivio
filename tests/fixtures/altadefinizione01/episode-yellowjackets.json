@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795903936359,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 117488,
+    "imdb": "tt11041332",
+    "title": "Yellowjackets",
+    "year": 2021,
+    "season": 1,
+    "episode": 1
+  },
+  "requests": [],
+  "expect": [
+    {
+      "url": "https://v.vidxgo.co/t/11041332/1/1",
+      "label": "Altadefinizione01",
+      "headers": {
+        "Referer": "https://altadefinizione-01.ws/"
+      },
+      "audioLangs": [
+        "it"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.provider.mstream",
+  "name": "Moflix-Stream",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["de"],
+  "permissions": {
+    "hosts": ["moflix-stream.xyz"],
+    "eval": false,
+    "browser": false
+  },
+  "config": { "base_url": "https://moflix-stream.xyz" }
+}

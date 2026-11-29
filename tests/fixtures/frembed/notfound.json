@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795901776259,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 99999999,
+    "title": "Nothing",
+    "year": 2000
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://frembed.rest/api/films?id=99999999&idType=tmdb",
+      "status": 404,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"error\":\"Player not found\"}"
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

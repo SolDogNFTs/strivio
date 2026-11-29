@@ -1,0 +1,126 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795903659638,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 1399,
+    "imdb": "tt0944947",
+    "title": "Game of Thrones",
+    "year": 2011,
+    "season": 1,
+    "episode": 1,
+    "titles": [
+      {
+        "lang": "fr",
+        "title": "Game of Thrones"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://fs012.lol/engine/ajax/search.php",
+      "body": "query=Game+of+Thrones&page=1",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "text": "<div class='search-item search-series' onclick='showSeasons(this)' data-seasons='[{&quot;n&quot;:1,&quot;l&quot;:&quot;\\/15108580-game-of-thrones-saison-1-streaming-complet-vf-vostfr.html&quot;,&quot;p&quot;:&quot;https:\\/\\/image.tmdb.org\\/t\\/p\\/w400\\/nzuu9H5De0zL687q2gmXxN9tfEQ.jpg&quot;},{&quot;n&quot;:2,&quot;l&quot;:&quot;\\/15108029-game-of-thrones-saison-2-streaming-complet-vf-vostfr.html&quot;,&quot;p&quot;:&quot;https:\\/\\/image.tmdb.org\\/t\\/p\\/w400\\/gnkVjZC7ZVRtJZk9VbhCWZYHNdY.jpg&quot;},{&quot;n&quot;:3,&quot;l&quot;:&quot;\\/170940-game-of-thrones-saison-3-streaming-complet-vf-vostfr.html&quot;,&quot;p&quot;:&quot;https:\\/\\/image.tmdb.org\\/t\\/p\\/w400\\/jVfbNrJKACYD2BuJgj2nUir0Qs8.jpg&quot;},{&quot;n&quot;:4,&quot;l&quot;:&quot;\\/15107650-game-of-thrones-saison-4-streaming-complet-vf-vostfr.html&quot;,&quot;p&quot;:&quot;https:\\/\\/image.tmdb.org\\/t\\/p\\/w400\\/mp3KI8kXO91yRSQRFPICiDIUm6x.jpg&quot;},{&quot;n&quot;:5,&quot;l&quot;:&quot;\\/170941-game-of-thrones-saison-5-streaming-complet-vf-vostfr.html&quot;,&quot;p&quot;:&quot;https:\\/\\/image.tmdb.org\\/t\\/p\\/w400\\/mulWcghHSAl5cO3Y9abijIrM3h.jpg&quot;},{&quot;n&quot;:6,&quot;l&quot;:&quot;\\/170938-game-of-thrones-saison-6-streaming-complet-vf-vostfr.html&quot;,&quot;p&quot;:&quot;https:\\/\\/image.tmdb.org\\/t\\/p\\/w400\\/8XfgreR1BCptSOONXm5lxuLIztR.jpg&quot;},{&quot;n&quot;:7,&quot;l&quot;:&quot;\\/15108030-game-of-thrones-saison-7-streaming-complet-vf-vostfr.html&quot;,&quot;p&quot;:&quot;https:\\/\\/image.tmdb.org\\/t\\/p\\/w400\\/w1S7aMlor6ZqrdEE5TentSNwwIs.jpg&quot;},{&quot;n&quot;:8,&quot;l&quot;:&quot;\\/167746-game-of-thrones-saison-8-streaming-complet-vf-vostfr.html&quot;,&quot;p&quot;:&quot;https:\\/\\/image.tmdb.org\\/t\\/p\\/w400\\/y218kFuDUsTTH3ZA7ptQefAGWel.jpg&quot;}]'><div class='search-poster'><img src='https://image.tmdb.org/t/p/w400/nzuu9H5De0zL687q2gmXxN9tfEQ.jpg' alt='Game of Thrones' loading='lazy'></div><div class='search-info'><div class='search-title'>Game of Thrones - série</div></div></div>"
+    },
+    {
+      "method": "GET",
+      "url": "https://fs012.lol/engine/ajax/sx.php?id=15108580",
+      "status": 200,
+      "headers": {
+        "content-length": "4667",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"vf\":{\"1\":{\"vidzy\":\"https://vidzy.org/embed-tdu65975da7e.html\",\"uqload\":\"https://uqload.vc/embed-eh0y6q965s4x.html\",\"netu\":\"https://1.multiup.us/e/ckt19vyIOlca\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=1897cae3-e7f2-4aa9-afc0-50a2a424245c\"},\"2\":{\"vidzy\":\"https://vidzy.org/embed-42i9qc0s1f8h.html\",\"uqload\":\"https://uqload.vc/embed-ya7my04l7eq9.html\",\"netu\":\"https://1.multiup.us/e/ImqK9WYTTYGP\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=5ddee459-a300-4786-a3fd-8add861d5f4e\"},\"3\":{\"vidzy\":\"https://vidzy.org/embed-6j0u3pqtovj2.html\",\"uqload\":\"https://uqload.vc/embed-rpfiz9v6iz5d.html\",\"netu\":\"https://1.multiup.us/e/K0rugYa205aX\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=77fa5804-39f5-44cc-9e82-beae27d01758\"},\"4\":{\"vidzy\":\"https://vidzy.org/embed-gvbhabtuaesk.html\",\"uqload\":\"https://uqload.vc/embed-8hej70lr0hy5.html\",\"netu\":\"https://1.multiup.us/e/4kOYjOxmZeXV\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=cfc9e33b-7fa1-471d-b5e5-df7d15e0a138\"},\"5\":{\"vidzy\":\"https://vidzy.org/embed-gnhb8zyggfqt.html\",\"uqload\":\"https://uqload.vc/embed-bihgf7g28l7l.html\",\"netu\":\"https://1.multiup.us/e/PYyVHrTWrhze\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=b46d8fca-a60d-4269-8cd5-1d2af2e19fef\"},\"6\":{\"vidzy\":\"https://vidzy.org/embed-pw6dymt2g7iz.html\",\"uqload\":\"https://uqload.vc/embed-ap828m408vv1.html\",\"netu\":\"https://1.multiup.us/e/Hg70fRBXSs6I\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=c25baf98-6875-48a4-87b6-a18737ce61b6\"},\"7\":{\"vidzy\":\"https://vidzy.org/embed-7w7xws4g8af5.html\",\"uqload\":\"https://uqload.vc/embed-60gcd69tqm0n.html\",\"netu\":\"https://1.multiup.us/e/Dh7z4gYdGKLP\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=50144b44-82b5-4710-b9c2-d31ef7a8f989\"},\"8\":{\"vidzy\":\"https://vidzy.org/embed-n59fjnhdc6qy.html\",\"uqload\":\"https://uqload.vc/embed-xx9nvlhezan1.html\",\"netu\":\"https://1.multiup.us/e/ATBFCKBqw0Nb\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=9057c1e3-0341-489a-8da6-e40a10873ee3\"},\"9\":{\"vidzy\":\"https://vidzy.org/embed-vgdyntk0o5mx.html\",\"uqload\":\"https://uqload.vc/embed-q1bl2pvmmgvs.html\",\"netu\":\"https://1.multiup.us/e/byTam0ufire0\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=9f286667-75bb-4c6e-ad95-d6a8798cac43\"},\"10\":{\"vidzy\":\"https://vidzy.org/embed-poi3jmsfhcv6.html\",\"uqload\":\"https://uqload.vc/embed-dapxa7gaaaj0.html\",\"netu\":\"https://1.multiup.us/e/NWtGdEpVDWaB\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=94f643b8-80e7-4a58-a7a5-c2635a405e97\"}},\"vostfr\":{\"1\":{\"uqload\":\"https://uqload.vc/embed-qj4fl9fe62eu.html\",\"vidzy\":\"https://vidzy.org/embed-pz0nkzsbc7df.html\",\"netu\":\"https://1.multiup.us/e/ZPUpHoOKHZgS\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=17f48735-f345-4e61-a4b0-e53bab7312db\"},\"2\":{\"uqload\":\"https://uqload.vc/embed-jpx8ho6mmpem.html\",\"vidzy\":\"https://vidzy.org/embed-4ba27doznwug.html\",\"netu\":\"https://1.multiup.us/e/sEnnajz2kkbK\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=0be32a97-96cd-4321-8c8b-211953ae862f\"},\"3\":{\"uqload\":\"https://uqload.vc/embed-kis8vkusmoao.html\",\"vidzy\":\"https://vidzy.org/embed-ep5fmgrm2p9w.html\",\"netu\":\"https://1.multiup.us/e/11SYaz1XeUeQ\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=9e292f13-7350-446f-a55a-c733125bafad\"},\"4\":{\"uqload\":\"https://uqload.vc/embed-0mdaqw8pl4uh.html\",\"vidzy\":\"https://vidzy.org/embed-79bjw9wnxhcq.html\",\"netu\":\"https://1.multiup.us/e/SRbJYCvaq8Vk\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=7b784e3c-4875-42a2-b2fc-301e566908ad\"},\"5\":{\"uqload\":\"https://uqload.vc/embed-p81056x88dnw.html\",\"vidzy\":\"https://vidzy.org/embed-l7jhbvugezc7.html\",\"netu\":\"https://1.multiup.us/e/fBSOwJYAJiaK\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=3ed12255-de52-4a8c-8719-7716150cae54\"},\"6\":{\"uqload\":\"https://uqload.vc/embed-2wp9swp7rrsf.html\",\"vidzy\":\"https://vidzy.org/embed-mhrwn3bq1cf1.html\",\"netu\":\"https://1.multiup.us/e/DkFMFwyX5d7n\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=64d53991-5695-4ce2-ba24-33fb01f0ee14\"},\"7\":{\"uqload\":\"https://uqload.vc/embed-3kmd45ttuoak.html\",\"vidzy\":\"https://vidzy.org/embed-b4itbw4c5481.html\",\"netu\":\"https://1.multiup.us/e/J5VnBV9Gvr0X\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=2b96f1e2-89e2-4134-bbbb-f86564ae554e\"},\"8\":{\"uqload\":\"https://uqload.vc/embed-k14ez97107a7.html\",\"vidzy\":\"https://vidzy.org/embed-ew7jyimsrjpu.html\",\"netu\":\"https://1.multiup.us/e/6d55N8biWCpB\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=76dd43cd-8fac-4e65-aed4-98f348e48d88\"},\"9\":{\"uqload\":\"https://uqload.vc/embed-q4ig4fn2kn50.html\",\"vidzy\":\"https://vidzy.org/embed-k5r3c1rczjn0.html\",\"netu\":\"https://1.multiup.us/e/CofMc7VTUT2s\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=77ae4e79-c8a5-4c5f-a7aa-bdbee1340d45\"},\"10\":{\"uqload\":\"https://uqload.vc/embed-hei6oatlo1aw.html\",\"vidzy\":\"https://vidzy.org/embed-7mghjxcklfib.html\",\"netu\":\"https://1.multiup.us/e/ls29FTBOi6le\",\"voe\":\"https://trakx.lol/sydney/newPlayer.php?id=63758fd6-75e3-4712-bc25-8a6bba2a7ceb\"}},\"vo\":{},\"info\":{\"1\":{\"title\":\"L'hiver vient\",\"synopsis\":\"Sur le continent de Westeros, un jeune patrouilleur de la Garde de Nuit, chargée de veiller sur le Mur, est condamné à mort pour désertion par Eddard Stark, seigneur de Winterfell et Gardien du Nord. Mais de sombres nouvelles arrivent de Port-Réal, la capitale des Sept Couronnes : Jon Arryn, ami intime d'Eddard et Main du roi Robert Baratheon, vient de mourir. Le roi Robert et sa cour entreprennent alors un voyage vers Winterfell, pour gratifier son ami Eddard de la charge de Main du roi. Pendant ce temps, les descendants des rois Targaryen en exil, renversés par Robert, fomentent leur retour en Westeros par un jeu d'alliance avec les Dothrakis, une tribu de guerriers nomades. Alors qu'à Winterfell les festivités vont bon train durant le séjour du roi, Brandon, l'un des fils d'Eddard Stark, fait une découverte qui lui attire les foudres de la famille royale…\",\"poster\":\"https://image.tmdb.org/t/p/w400/9hGF3WUkBf7cSjMg0cdMDHJkByd.jpg\"},\"2\":{\"title\":\"La route royale\",\"synopsis\":\"Daenerys Targaryen, fraîchement mariée au Khal Drogo, entreprend avec les Dothrakis et son frère le long voyage vers Vaes Dothrak. À Winterfell, alors que Bran est toujours dans le coma suite à sa chute, Ned prépare son départ pour Port-Réal. Catelyn, dévastée par l'état de Bran, ne prend pas part aux adieux à sa famille : Arya et Sansa accompagnent leur père, Jon part vers le nord, sur le Mur, accompagné de son oncle Benjen et de Tyrion Lannister. Seuls restent à Winterfell Robb, Rickon et Bran. Lorsqu'un assassin tente de s'en prendre à Bran, toujours dans le coma, Catelyn décide de mener l'enquête et de partir à Port-Réal prévenir son mari des dangers qui le guettent. Sur la longue route qui sépare Winterfell de la capitale des sept couronnes, les deux filles Stark et leurs loups vont se retrouver mêlées à un incident aux conséquences inattendues.\",\"poster\":\"https://image.tmdb.org/t/p/w400/l0GJx3IR8YasbztTJi5uK0XqkEo.jpg\"},\"3\":{\"title\":\"Lord Snow\",\"synopsis\":\"À peine arrivé à Port-Réal, Eddard Stark est convoqué à une session du Conseil Restreint et découvre alors que le Royaume est fortement endetté et doit beaucoup d'argent aux Lannister. À Winterfell, Bran, conscient depuis peu, essaie d'accepter son amnésie et son handicap ; pendant que sur le Mur, Jon Snow fait face à sa difficile condition de bâtard parmi ses futurs frères de la Garde de Nuit. Sur le continent est, chevauchant la longue route qui les emmène elle et son Khal vers Vaes Dothrak, Daenerys Targaryen commence à assumer son rôle de Khaleesi.\",\"poster\":\"https://image.tmdb.org/t/p/w400/8HjOlb4slc1xusMgOtoNpxuTgSI.jpg\"},\"4\":{\"title\":\"Infirmes, bâtards et choses brisées\",\"synopsis\":\"À Port-Réal, Eddard Stark commence son enquête pour savoir qui est impliqué dans la mort subite de son prédécesseur. Un tournoi est organisé en l'honneur de la nouvelle Main du Roi. Au Nord, Jon Snow se prend de sympathie pour Samwell Tarly, une nouvelle recrue de la Garde de Nuit. De son côté, Tyrion Lannister, ayant quitté le Mur, se retrouve au mauvais endroit, au mauvais moment. Sur l'autre continent, Viserys Targaryen est de plus en plus frustré…\",\"poster\":\"https://image.tmdb.org/t/p/w400/Ai2UPMWv38xGjOgNBuA1o8w8dUI.jpg\"},\"5\":{\"title\":\"Le loup et le lion\",\"synopsis\":\"À Port-Réal, les affaires politiques reprennent de plus belle. Quand le roi apprend que les Targaryen se sont alliés au peuple Dothraki, son sang ne fait qu'un tour. En réaction, il ordonne un assassinat, contre l'avis d'Eddard. De son côté, ayant capturé Tyrion Lannister, Catelyn Stark l'emmène chez sa sœur. Arya Stark, quant à elle, surprend une conversation qui menace la vie de son père…\",\"poster\":\"https://image.tmdb.org/t/p/w400/u7e1qSWE6v8jfY9vGNrckX47DGN.jpg\"},\"6\":{\"title\":\"Une couronne d’or\",\"synopsis\":\"Après avoir rendu public son profond désaccord avec le roi Robert Baratheon au sujet de l'organisation de l'assassinat de Daenerys Targaryen, Eddard Stark est attaqué par Jaime Lannister. L'atmosphère à Port-Réal est plus que tendue et Eddard doit maintenant gérer de nouveaux problèmes. De son côté, à Eyrie, Tyrion Lannister est jugé pour un crime qu'il est censé avoir commis à Winterfell. Enfin, à Vaes Dothrak, Viserys Targaryen entrevoit le fruit de ses efforts et sa récompense pour avoir donné la main de sa soeur à Khal Drogo…\",\"poster\":\"https://image.tmdb.org/t/p/w400/6FcfWGFlDyWZ2JvQi8uvkxbDx1z.jpg\"},\"7\":{\"title\":\"Vaincre ou mourir\",\"synopsis\":\"Eddard décide qu'il est temps d'annoncer l'identité du véritable père du prince Joffrey. Mourant, le souverain exige que Ned assure la régence en attendant la majorité de Joffrey.  De son côté, Cersei lève une armée pour reconquérir le rang auquel son fils peut prétendre…\",\"poster\":\"https://image.tmdb.org/t/p/w400/5ZNrAvoNAG9scYHgxLVyozypOmV.jpg\"},\"8\":{\"title\":\"Frapper d'estoc\",\"synopsis\":\"Alors que Lord Eddard Stark vient d'être envoyé aux cachots, Cersei Lannister ordonne l'assassinat de l'ensemble du clan Stark. Prévenu de l'arrestation de son père, Robb Stark met en branle les armées du nord et décide de marcher sur Port-Réal, laissant la garde de Winterfell à son frère Bran. Tyrion Lannister rejoint les armées de Lord Tywin, aidé de Bronn et des membres des Clans de la Lune rencontrés lors de sa fuite des Eyrié.\",\"poster\":\"https://image.tmdb.org/t/p/w400/9ZvT1IZPcC11eiCByOzqQvC3CCR.jpg\"},\"9\":{\"title\":\"Baelor\",\"synopsis\":\"Robb Stark poursuit son avancée vers Port-Réal et décide de créer une diversion avec un plan pour le moins surprenant. De l'autre côté du Détroit, la blessure de Khal Drogo s'infecte et le pire est à craindre. Seule la magie semble encore capable de le sauver. À Port-Réal, lord Eddard Stark accepte de confesser ses fautes sur la place publique afin de sauver sa famille.\",\"poster\":\"https://image.tmdb.org/t/p/w400/fAmBhmw1pQc6fucrdmnRM5FOpXD.jpg\"},\"10\":{\"title\":\"De feu et de sang\",\"synopsis\":\"La terrible nouvelle se propage à travers les Sept Royaumes. Catelyn interroge Jaime Lannister à propos de la chute de son fils Bran alors que les seigneurs du Nord choisissent Robb comme nouveau roi et Jon Snow, dans la garnison de la Garde de Nuit, veut le rejoindre. Sur l'autre continent, Daenerys doit faire face à un nouveau drame…\",\"poster\":\"https://image.tmdb.org/t/p/w400/7GhSiFhXOg81AevNQWrX6DOEL1U.jpg\"}}}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://vidzy.org/embed-tdu65975da7e.html",
+      "label": "Vidzy (VF)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://uqload.vc/embed-eh0y6q965s4x.html",
+      "label": "Uqload (VF)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://1.multiup.us/e/ckt19vyIOlca",
+      "label": "Netu (VF)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://trakx.lol/sydney/newPlayer.php?id=1897cae3-e7f2-4aa9-afc0-50a2a424245c",
+      "label": "Voe (VF)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://uqload.vc/embed-qj4fl9fe62eu.html",
+      "label": "Uqload (VOSTFR)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "subLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://vidzy.org/embed-pz0nkzsbc7df.html",
+      "label": "Vidzy (VOSTFR)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "subLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://1.multiup.us/e/ZPUpHoOKHZgS",
+      "label": "Netu (VOSTFR)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "subLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://trakx.lol/sydney/newPlayer.php?id=17f48735-f345-4e61-a4b0-e53bab7312db",
+      "label": "Voe (VOSTFR)",
+      "headers": {
+        "Referer": "https://fs012.lol/"
+      },
+      "subLangs": [
+        "fr"
+      ]
+    }
+  ]
+}

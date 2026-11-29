@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795903936193,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 603,
+    "imdb": "tt0133093",
+    "title": "The Matrix",
+    "year": 1999
+  },
+  "requests": [],
+  "expect": [
+    {
+      "url": "https://v.vidxgo.co/0133093",
+      "label": "Altadefinizione01",
+      "headers": {
+        "Referer": "https://altadefinizione-01.ws/"
+      },
+      "audioLangs": [
+        "it"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795905870914,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 603,
+    "imdb": "tt0133093",
+    "title": "The Matrix",
+    "year": 1999,
+    "titles": [
+      {
+        "lang": "es-MX",
+        "title": "Matrix"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://fanpelis.to/api/rest/search?query=Matrix&page=1&post_type=movies%2Ctvshows%2Canimes&posts_per_page=16",
+      "status": 200,
+      "headers": {
+        "content-length": "2280",
+        "content-type": "application/json"
+      },
+      "text": "{\"error\":false,\"message\":\"\",\"data\":{\"posts\":[{\"_id\":18508,\"title\":\"Matrix recargado (2003)\",\"overview\":\"Neo y sus aliados corren contra el tiempo antes de que las m\\u00e1quinas descubran la ciudad de Zion y la destruyan. Mientras busca la verdad sobre la Matrix, Neo debe salvar a Trinity de un oscuro destino.\",\"slug\":\"matrix-recargado-2003\",\"images\":{\"poster\":\"\\/thumbs\\/9cf81d8026a9018052c429cc4e56739b_hd.webp\",\"backdrop\":\"\\/backdrops\\/9cf81d8026a9018052c429cc4e56739b.webp\",\"logo\":\"\\/logos\\/9cf81d8026a9018052c429cc4e56739b.webp\"},\"trailer\":\"zmYE3tg26Qc\",\"rating\":\"7.1\",\"genres\":[51,52,53,318],\"quality\":[55,56],\"years\":[63],\"type\":\"movies\",\"release_date\":\"2003-05-15\",\"last_update\":\"2025-04-28 19:41:09\",\"vote_count\":\"11220\",\"runtime\":\"138.0\",\"original_title\":\"The Matrix Reloaded\",\"gallery\":\"\\/tva2OlLELCagFynFibcefhn2D9i.jpg\\n\\/sDxCd4nt3eR4qOCW1GoD0RabQtq.jpg\\n\\/bfR6cwZ8XExJPW2V8G87Hm0MURE.jpg\\n\\/zh5xPHwtRwchretJenPhIxMOGUA.jpg\\n\\/oYH3heUH4cSG2yzSJc8V5V8Au8N.jpg\\n\\/aL2PrNX48iAjcEQIcswCBC2ubI1.jpg\\n\\/jNb3GGqiYL3cWhyOf7vEBwy7OHy.jpg\\n\\/u2IlqBzlGqMwDnQsoskjCohgaPO.jpg\\n\\/hgg12QdHLZrfkposbefF7Goo6nN.jpg\\n\\/ihOJcrorpDQtHTzIOrobbOhpJsj.jpg\",\"tagline\":\"Libera tu mente.\"},{\"_id\":18507,\"title\":\"Matrix (1999)\",\"overview\":\"Un hacker inform\\u00e1tico aprende de misteriosos rebeldes la verdadera naturaleza de su realidad y su papel en la guerra contra sus controladores.\",\"slug\":\"matrix-1999\",\"images\":{\"poster\":\"\\/thumbs\\/d86ea612dec96096c5e0fcc8dd42ab6d_hd.webp\",\"backdrop\":\"\\/backdrops\\/d86ea612dec96096c5e0fcc8dd42ab6d.webp\",\"logo\":\"\\/logos\\/d86ea612dec96096c5e0fcc8dd42ab6d.webp\"},\"trailer\":\"d0XTFAMmhrE\",\"rating\":\"8.2\",\"genres\":[52,53],\"quality\":[55,56],\"years\":[162],\"type\":\"movies\",\"release_date\":\"1999-03-31\",\"last_update\":\"2025-04-28 19:39:08\",\"vote_count\":\"26312\",\"runtime\":\"131.0\",\"original_title\":\"The Matrix\",\"gallery\":\"\\/icmmSD4vTTDKOq2vvdulafOGw93.jpg\\n\\/8K9qHeM6G6QjQN0C5XKFGvK5lzM.jpg\\n\\/waCRuAW5ocONRehP556vPexVXA9.jpg\\n\\/oCkOhekO65sH5o3UnnWPStYHEnv.jpg\\n\\/oMsxZEvz9a708d49b6UdZK1KAo5.jpg\\n\\/ncEsesgOJDNrTUED89hYbA117wo.jpg\\n\\/fNG7i7RqMErkcqhohV2a6cV1Ehy.jpg\\n\\/m8jVrOxO0ZpGXRgauzfqSGoJGc0.jpg\\n\\/giBJ0ezYNEobFBfB8H4JNTjmll.jpg\\n\\/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg\",\"tagline\":\"Bienvenido al mundo real.\"},{\"_id\":15061,\"title\":\"Matrix resurrecciones (2021)\",\"overview\":\"El retorno a un mundo de dos realidades: una, la vida cotidiana; la otra, lo que hay detr\\u00e1s de ella. Para descubrir si su realidad es un constructo, para verdaderamente conocerse a s\\u00ed mismo, el Sr. Anderson deber\\u00e1 elegir seguir al conejo blanco una vez m\\u00e1s.\",\"slug\":\"matrix-resurrecciones-2021\",\"images\":{\"poster\":\"\\/thumbs\\/3d4d6dff4761772114069ce057245e9d_hd.webp\",\"backdrop\":\"\\/backdrops\\/3d4d6dff4761772114069ce057245e9d.webp\",\"logo\":\"\\/logos\\/3d4d6dff4761772114069ce057245e9d.webp\"},\"trailer\":\"nNpvWBuTfrc\",\"rating\":\"6.4\",\"genres\":[51,52,53],\"quality\":[55,56],\"years\":[1384],\"type\":\"movies\",\"release_date\":\"2021-12-16\",\"last_update\":\"2025-02-05 02:30:21\",\"vote_count\":\"5831\",\"runtime\":\"148.0\",\"original_title\":\"The Matrix Resurrections\",\"gallery\":\"\\/dB0CxRwLXJoOrRPUvsJjb2hnPtq.jpg\\n\\/k0Cuybu9ECuc47ODlHcIP8TJCZi.jpg\\n\\/eNI7PtK6DEYgZmHWP9gQNuff8pv.jpg\\n\\/hv7o3VgfsairBoQFAawgaQ4cR1m.jpg\\n\\/buEYXRXpdZXDqdI7Mf0YUUVEBc2.jpg\\n\\/9fbfmpKA4QQGo6QpQvI20LaVqLA.jpg\\n\\/3NiiRAKt2L5bUuAvSOkv6Yn7u6T.jpg\\n\\/uo2cEWr8Sl1qQ8xBTxEZg1rKTiy.jpg\\n\\/qXG71lgBc7HAKd0JAfAUDwva6LO.jpg\\n\\/4VGFbdUMLzVHiwTRWyn2H8ABhDg.jpg\",\"tagline\":\"Regresa a la fuente\"},{\"_id\":4588,\"title\":\"Matrix: Revoluciones (2003)\",\"overview\":\"La ciudad humana de Zion se defiende de la invasi\\u00f3n masiva de las m\\u00e1quinas mientras Neo lucha por terminar la guerra en otro frente y tambi\\u00e9n se opone al agente Smith.\",\"slug\":\"matrix-revoluciones-2003\",\"images\":{\"poster\":\"\\/thumbs\\/c361bc7b2c033a83d663b8d9fb4be56e_hd.webp\",\"backdrop\":\"\\/backdrops\\/c361bc7b2c033a83d663b8d9fb4be56e.webp\",\"logo\":\"\\/logos\\/c361bc7b2c033a83d663b8d9fb4be56e.webp\"},\"trailer\":\"hMbexEPAOQI\",\"rating\":\"6.7\",\"genres\":[51,52,53,318],\"quality\":[55,56],\"years\":[63],\"type\":\"movies\",\"release_date\":\"2003-11-05\",\"last_update\":\"2025-02-04 21:21:19\",\"vote_count\":\"9991\",\"runtime\":\"130.0\",\"original_title\":\"The Matrix Revolutions\",\"gallery\":\"\\/533xAMhhVyjTy8hwMUFEt5TuDfR.jpg\\n\\/9yJrf74rgOMfF5LrgUmLiJAEBSv.jpg\\n\\/6TWJSMLWlqOkWM3iMlVeHcxbT84.jpg\\n\\/muF8hAgMVALUeV0T02kGqxtwulC.jpg\\n\\/jYELV5VKhY56RhSIl0ATiChQ2w8.jpg\\n\\/hZIVxKvVIq3NuIt0pfOyFnbVYCX.jpg\\n\\/kJYPag1YrA4PsXIftFdq3QEaanV.jpg\\n\\/vay7LlUASz0W25ZEwDMWaOL299N.jpg\\n\\/xr13oRVF3aZOJ2Pph4JLAk2gTnp.jpg\\n\\/96WHK0TiIslmM8rGVIejMtMtaPG.jpg\",\"tagline\":\"Todo lo que tiene un comienzo tiene un final.\"}],\"pagination\":{\"current_page\":1,\"last_page\":1,\"per_page\":16,\"total\":4,\"next_page_url\":null,\"prev_page_url\":null}}}"
+    },
+    {
+      "method": "GET",
+      "url": "https://fanpelis.to/api/rest/player?post_id=18507&_any=1",
+      "status": 200,
+      "headers": {
+        "content-length": "901",
+        "content-type": "application/json"
+      },
+      "text": "{\"error\":false,\"message\":\"\",\"data\":{\"embeds\":[{\"lang\":\"latino\",\"quality\":\"Full HD\",\"url\":\"https:\\/\\/vimeos.net\\/embed-n1heuxm4500w.html\"},{\"lang\":\"latino\",\"quality\":\"Full HD\",\"url\":\"https:\\/\\/videoapp.zip\\/e\\/movie\\/603\"}],\"downloads\":[{\"format\":null,\"language\":\"Latino\\/Ingl\\u00e9s\",\"legacyLanguageLabel\":\"latino\\/ingl\\u00e9s\",\"medium\":\"download\",\"provider\":\"voe\",\"quality\":\"Dual 1080p\",\"qualityLabel\":\"dual 1080p\",\"resolution\":null,\"server\":\"voe\",\"size\":null,\"subtitle\":false,\"url\":\"https:\\/\\/1fichier.com\\/?gwqmevnmd4hnjpz53n8q\",\"sid\":6,\"season\":0,\"episode\":0,\"lang\":\"latino\\/ingl\\u00e9s\"},{\"format\":null,\"language\":\"Latino\\/Ingl\\u00e9s\",\"legacyLanguageLabel\":\"latino\\/ingl\\u00e9s\",\"medium\":\"download\",\"provider\":\"voe\",\"quality\":\"Dual 1080p\",\"qualityLabel\":\"dual 1080p\",\"resolution\":null,\"server\":\"voe\",\"size\":null,\"subtitle\":false,\"url\":\"https:\\/\\/www.mediafire.com\\/file\\/zvoet65iod586bi\\/MTRXADCNSKF1.rar\\/file\",\"sid\":6,\"season\":0,\"episode\":0,\"lang\":\"latino\\/ingl\\u00e9s\"},{\"format\":null,\"language\":\"Latino\\/Ingl\\u00e9s\",\"legacyLanguageLabel\":\"latino\\/ingl\\u00e9s\",\"medium\":\"download\",\"provider\":\"voe\",\"quality\":\"Dual 1080p\",\"qualityLabel\":\"dual 1080p\",\"resolution\":null,\"server\":\"voe\",\"size\":null,\"subtitle\":false,\"url\":\"https:\\/\\/mega.nz\\/file\\/CFQHlDJR#yypcqhnpnaS0tEYWm1AbwajdEWQsUAuRJQJnvYl5m1w\",\"sid\":6,\"season\":0,\"episode\":0,\"lang\":\"latino\\/ingl\\u00e9s\"},{\"format\":null,\"language\":\"Latino\\/Ingl\\u00e9s\",\"legacyLanguageLabel\":\"latino\\/ingl\\u00e9s\",\"medium\":\"download\",\"provider\":\"voe\",\"quality\":\"Dual 1080p\",\"qualityLabel\":\"dual 1080p\",\"resolution\":null,\"server\":\"voe\",\"size\":null,\"subtitle\":false,\"url\":\"https:\\/\\/megaup.net\\/1a7a50bbbe81b1af2f68597fd03dc1c8\\/Matrix.1999.1080P-Dual-Lat.mp4\",\"sid\":6,\"season\":0,\"episode\":0,\"lang\":\"latino\\/ingl\\u00e9s\"},{\"format\":null,\"language\":\"Latino\\/Ingl\\u00e9s\",\"legacyLanguageLabel\":\"latino\\/ingl\\u00e9s\",\"medium\":\"download\",\"provider\":\"utorrent\",\"quality\":\"Dual 1080p\",\"qualityLabel\":\"dual 1080p\",\"resolution\":null,\"server\":\"voe\",\"size\":null,\"subtitle\":false,\"url\":\"magnet:?xt=urn:btih:0a0cb2e6b68d18aef283cc34252a607f3b7ab83d&dn=Matrix.1999.1080P-Dual-Lat&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce\",\"sid\":6,\"season\":0,\"episode\":0,\"lang\":\"latino\\/ingl\\u00e9s\"}]}}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://vimeos.net/embed-n1heuxm4500w.html",
+      "label": "vimeos.net | latino | Full HD",
+      "headers": {
+        "Referer": "https://fanpelis.to/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://videoapp.zip/e/movie/603",
+      "label": "videoapp.zip | latino | Full HD",
+      "headers": {
+        "Referer": "https://fanpelis.to/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "dev.strivio.provider.vidnest",
+  "name": "Vidnest",
+  "version": "1.0.0",
+  "api": "0.2",
+  "kind": "provider",
+  "languages": ["en"],
+  "permissions": { "hosts": ["promox.vidnest.fun"], "eval": false, "browser": false },
+  "config": {
+    "base_url": "https://promox.vidnest.fun",
+    "site_url": "https://vidnest.fun",
+    "secret": "K3p8vQ2mX9rL5wZ0fN7bG1sH4tJ6dC9_y8S3wM1nQ5pL2"
+  }
+}

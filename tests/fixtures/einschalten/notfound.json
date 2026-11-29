@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 1795901677521,
+  "seed": 1,
+  "input": {
+    "kind": "movie",
+    "tmdb": 99999999,
+    "title": "Nothing",
+    "year": 2000
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://einschalten.in/api/movies/99999999/watch",
+      "status": 404,
+      "headers": {
+        "content-length": "0"
+      },
+      "text": ""
+    }
+  ],
+  "expect": {
+    "error": "notFound"
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "health": true,
+  "now": 1795904824479,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 209867,
+    "title": "Frieren: Beyond Journey's End",
+    "year": 2023,
+    "season": 1,
+    "episode": 1,
+    "absoluteEpisode": 1,
+    "titles": [
+      {
+        "lang": "ja-Latn",
+        "title": "Sousou no Frieren"
+      },
+      {
+        "lang": "ja",
+        "title": "葬送のフリーレン"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://animeav1.com/catalogo/__data.json?search=Sousou%20no%20Frieren",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"type\":\"data\",\"nodes\":[null,{\"type\":\"data\",\"data\":[{\"user\":1},null],\"uses\":{\"dependencies\":[\"https://animeav1.com/auth\"]}},{\"type\":\"data\",\"data\":[{\"results\":1,\"total\":66,\"categoriesIdsMap\":67,\"genresIdsMap\":77,\"filters\":265,\"years\":272,\"orderKey\":273,\"canonicalUrl\":274,\"pagination\":275},[2,12,17,26,31,36,41,46,51,56],{\"id\":3,\"title\":4,\"synopsis\":5,\"categoryId\":6,\"slug\":7,\"category\":8},\"159\",\"Sousou no Frieren\",\"Durante su búsqueda de una década para derrotar al Rey Demonio, los miembros del grupo del héroe—el propio Himmel, el sacerdote Heiter, el guerrero enano Eisen y la maga elfa Frieren—forjan lazos a través de aventuras y batallas, creando recuerdos preciosos e inolvidables para la mayoría de ellos.\\n\\nSin embargo, el tiempo que Frieren pasa con sus compañeros es equivalente a solo una fracción de su vida, que ha durado más de mil años. Cuando el grupo se disuelve tras su victoria, Frieren regresa casualmente a su rutina \\\"habitual\\\" de recolectar hechizos por todo el continente. Debido a su diferente percepción del tiempo, aparentemente no tiene sentimientos profundos hacia las experiencias que vivió.\\n\\nA medida que pasan los años, Frieren se da cuenta gradualmente de cómo sus días en el grupo del héroe realmente la impactaron. Al ser testigo de la muerte de dos de sus antiguos compañeros, Frieren comienza a lamentar haber dado por sentada su presencia; se promete a sí misma comprender mejor a los humanos y crear conexiones personales reales. Aunque la historia de esa memorable travesía ha terminado hace tiempo, una nueva historia está a punto de comenzar.\",1,\"sousou-no-frieren\",{\"id\":6,\"name\":9,\"slug\":10,\"malId\":11},\"TV Anime\",\"tv-anime\",\"TV\",{\"id\":13,\"title\":14,\"synopsis\":15,\"categoryId\":6,\"slug\":16,\"category\":8},\"3560\",\"Sousou no Frieren 2nd Season\",\"Tras el Examen de Mago de Primera Clase, el trío la maga elfa Frieren, el guerrero Stark y la maga de primera clase Fern accede a la peligrosa Meseta del Norte. Mientras el grupo avanza hacia Aureole, formidables adversarios obligan a Stark a confrontar sus inseguridades, fortaleciendo su determinación y su rol como líder del grupo. Mientras tanto, Fern sigue valorando los dones con los que ha sido bendecida a lo largo de su vida, cada uno un recordatorio de sus seres queridos.\\n\\nFrieren, aún fiel a su promesa de comprender a la humanidad, rememora su viaje con el grupo del Héroe y su fugaz encuentro con una figura legendaria. Al reflexionar sobre el paso del tiempo, la maga elfa se pregunta en silencio si realmente ha cambiado, pero en las pequeñas, casi sutiles, decisiones que toma, hay indicios de que podría haberse vuelto más humana de lo que cree.\\n\",\"sousou-no-frieren-2nd-season\",{\"id\":18,\"title\":19,\"synopsis\":20,\"categoryId\":21,\"slug\":22,\"category\":23},\"3184\",\"Soukou Kihei Votoms: Red Shoulder Document - Yabou no Roots\",\"Después de que el piloto de tropas acorazadas Chirico Cuvie recibe órdenes de transferirse al Planeta Odon, él y todos los demás nuevos reclutas son enviados a una batalla simulada para poner a prueba sus habilidades. Sin embargo, esta \\\"batalla simulada\\\" resulta ser una lucha seria para eliminar a aquellos que no tienen las habilidades necesarias. Chirico sobrevive junto a solo tres personas más, a pesar de que luchó mientras estaba herido. Pronto se hace evidente que esta no es la primera vez que ha sobrevivido contra probabilidades increíbles, un hecho que el Coronel Peruzen desea explotar. Pero, ¿es realmente Chirico inmortal?\",3,\"soukou-kihei-votoms-red-shoulder-document-yabou-no-roots\",{\"id\":21,\"name\":24,\"slug\":25,\"malId\":24},\"OVA\",\"ova\",{\"id\":27,\"title\":28,\"synopsis\":29,\"categoryId\":21,\"slug\":30,\"category\":23},\"3185\",\"Soukou Kihei Votoms: Kakuyaku taru Itan\",\"Chirico es despertado del sueño frío y separado de Fyana. Sus intentos por encontrarla llaman la atención de un Nextant, el reemplazo del programa del Soldado Perfecto. Al mismo tiempo, se va a nominar al nuevo Papa, y Chirico es considerado religiosamente como \\\"El Intocable\\\". Con uno de los nominados relacionado con el Nextant, las acciones de Chirico tendrán repercusiones políticas de gran alcance.\",\"soukou-kihei-votoms-kakuyaku-taru-itan\",{\"id\":32,\"title\":33,\"synopsis\":34,\"categoryId\":21,\"slug\":35,\"category\":23},\"3188\",\"Soukou Kihei Votoms: Big Battle\",\"Big Battle es un OVA de un solo episodio que se sitúa después del clímax de la historia original de Votoms, pero antes del epílogo al final de la serie en sí. Con las fuerzas de Gilgamesh y Balarant todavía tratando de avanzar en sus programas PS, Chirico y sus viejos amigos se ven obligados a participar en una última batalla gladiatorial contra un PS especial y un formidable barco de combate terrestre.\",\"soukou-kihei-votoms-big-battle\",{\"id\":37,\"title\":38,\"synopsis\":39,\"categoryId\":21,\"slug\":40,\"category\":23},\"3187\",\"Soukou Kihei Votoms: The Last Red Shoulder\",\"Estrenada en 1985, esta OVA cuenta una parte crítica de la historia entre los arcos Uoodo y Kummen de la serie de televisión. Aunque la serie televisiva abordó a los Red Shoulders con cierto detalle, no tuvimos la oportunidad de ver mucho del tiempo de Chirico allí o de las personas involucradas, y aquí obtenemos ambos aspectos.\",\"soukou-kihei-votoms-the-last-red-shoulder\",{\"id\":42,\"title\":43,\"synopsis\":44,\"categoryId\":6,\"slug\":45,\"category\":8},\"3183\",\"Soukou Kihei Votoms\",\"Un siglo de derramamiento de sangre entre sistemas estelares en guerra ha sumido a casi 200 mundos en las llamas del conflicto. Ahora, una tregua inestable se ha asentado en la galaxia Astragius...\\n\\nChirico Cuvie, un piloto de armadura de fuerzas especiales, es transferido de repente a una unidad comprometida en una misión secreta y altamente ilegal para robar secretos militares... ¡de su propio ejército! Ahora está huyendo... de su propia armada.\\n\\nInseguro de sus lealtades y para cubrir sus propias pistas, Chirico es dejado atrás para morir en el espacio. Sobreviviendo por pura suerte, el renegado ahora es cazado tanto por los conspiradores como por la inteligencia militar.\\n\\nEstá impulsado por la imagen inquietante de una mujer misteriosa y hermosa—el objetivo de su misión, y su única pista para desentrañar su traicionero esquema. Pero los conspiradores harán lo que sea necesario para preservar su agenda misteriosa.\",\"soukou-kihei-votoms\",{\"id\":47,\"title\":48,\"synopsis\":49,\"categoryId\":21,\"slug\":50,\"category\":23},\"4320\",\"Kyoushoku Soukou Guyver II\",\"Sho y su amigo Tetsurou se topan con un extraño artefacto alienígena mientras caminan por el bosque. Luego, el artefacto alienígena se libera de sus lazos metálicos y entra en el cuerpo de Sho, convirtiéndolo en el Guyver. Con este nuevo poder, Sho debe luchar contra la malvada corporación Chronos y sus Zoanoides genéticamente mejorados, que buscan recuperar al Guyver para llevarlo de vuelta a sus laboratorios. Nadie cercano a Sho está a salvo de Chronos. Él debe pelear.\",\"kyoushoku-soukou-guyver-ii\",{\"id\":52,\"title\":53,\"synopsis\":54,\"categoryId\":21,\"slug\":55,\"category\":23},\"4319\",\"Kyoushoku Soukou Guyver (1989)\",\"Shou y su amigo, Tetsurou, se topan con un extraño mecanismo en forma de orbe, la Unidad Guyver, en el bosque. Se une físicamente a Shou y lo convierte en el soldado alienígena, Guyver. Su misión es proteger la Unidad Guyver de la corporación japonesa conocida como Chronos. Ellos la persiguen, así como a otras dos unidades similares. Para recuperar el objeto, envían monstruos viciosos conocidos como Zoanoides. Así que nadie está a salvo en la vida de Shou; ni siquiera él mismo.\",\"kyoushoku-soukou-guyver-1989\",{\"id\":57,\"title\":58,\"synopsis\":59,\"categoryId\":60,\"slug\":61,\"category\":62},\"4318\",\"Kyoushoku Soukou Guyver\",\"La trama de este OVA es una adaptación aproximada de los primeros cuatro capítulos del manga de Guyver. Cubre los mismos elementos básicos de estos capítulos: el origen del Guyver, la lucha con Vamore, la lucha con Guyver 2 y la introducción de Guyver 3. Las principales diferencias son la exclusión de Tetsuro y su reemplazo por Mizuki, el reemplazo de Lisker por una agente femenina llamada \\\"Valcuria\\\", y, por lo tanto, un Guyver 2 femenino. También se explora la psicología de Sho y cómo enfrenta su situación, incluyendo un momento muy duro donde sus amigos son asesinados a sangre fría.\\n\\nUna noche, el estudiante de secundaria Sho Fukamachi descubre un misterioso objeto metálico. Luego, en un destello cegador de luz, Sho se da cuenta de que ha fusionado accidentalmente con el Guyver, una meca de diseño alienígena misterioso.\\n\\nAhora, para salvar a su novia, Mizuki Segawa, junto con el mundo entero, Sho debe convertirse en el Guyver para luchar contra la Corporación Chronos y sus biocreaciones, llamadas Zoanoids, que están decididas a dominar el mundo.\",2,\"kyoushoku-soukou-guyver\",{\"id\":60,\"name\":63,\"slug\":64,\"malId\":65},\"Película\",\"pelicula\",\"Movie\",10,{\"1\":8,\"2\":62,\"3\":23,\"4\":68,\"5\":73},{\"id\":69,\"name\":70,\"slug\":71,\"malId\":72},4,\"Especial\",\"especial\",\"TV Special\",{\"id\":74,\"name\":75,\"slug\":76,\"malId\":75},5,\"ONA\",\"ona\",{\"1\":78,\"2\":82,\"3\":85,\"4\":89,\"5\":92,\"6\":96,\"7\":101,\"8\":105,\"9\":108,\"10\":113,\"11\":117,\"12\":122,\"13\":127,\"14\":132,\"15\":137,\"16\":142,\"17\":146,\"18\":151,\"19\":155,\"20\":159,\"21\":164,\"22\":168,\"23\":172,\"24\":176,\"25\":180,\"26\":184,\"27\":189,\"28\":193,\"29\":197,\"30\":201,\"31\":205,\"32\":209,\"33\":214,\"34\":219,\"35\":223,\"36\":227,\"37\":230,\"38\":234,\"39\":237,\"40\":240,\"41\":244,\"42\":247,\"43\":250,\"44\":253,\"45\":257,\"46\":261},{\"id\":6,\"name\":79,\"type\":80,\"slug\":81,\"malId\":6},\"Acción\",0,\"accion\",{\"id\":60,\"name\":83,\"type\":80,\"slug\":84,\"malId\":60},\"Aventura\",\"aventura\",{\"id\":21,\"name\":86,\"type\":80,\"slug\":87,\"malId\":88},\"Ciencia Ficción\",\"ciencia-ficcion\",24,{\"id\":69,\"name\":90,\"type\":80,\"slug\":91,\"malId\":69},\"Comedia\",\"comedia\",{\"id\":74,\"name\":93,\"type\":80,\"slug\":94,\"malId\":95},\"Deportes\",\"deportes\",30,{\"id\":97,\"name\":98,\"type\":80,\"slug\":99,\"malId\":100},6,\"Drama\",\"drama\",8,{\"id\":102,\"name\":103,\"type\":80,\"slug\":104,\"malId\":66},7,\"Fantasía\",\"fantasia\",{\"id\":100,\"name\":106,\"type\":80,\"slug\":107,\"malId\":102},\"Misterio\",\"misterio\",{\"id\":109,\"name\":110,\"type\":80,\"slug\":111,\"malId\":112},9,\"Recuentos de la Vida\",\"recuentos-de-la-vida\",36,{\"id\":66,\"name\":114,\"type\":80,\"slug\":115,\"malId\":116},\"Romance\",\"romance\",22,{\"id\":118,\"name\":119,\"type\":80,\"slug\":120,\"malId\":121},11,\"Seinen\",\"seinen\",42,{\"id\":123,\"name\":124,\"type\":80,\"slug\":125,\"malId\":126},12,\"Shoujo\",\"shoujo\",25,{\"id\":128,\"name\":129,\"type\":80,\"slug\":130,\"malId\":131},13,\"Shounen\",\"shounen\",27,{\"id\":133,\"name\":134,\"type\":80,\"slug\":135,\"malId\":136},14,\"Sobrenatural\",\"sobrenatural\",37,{\"id\":138,\"name\":139,\"type\":80,\"slug\":140,\"malId\":141},15,\"Suspenso\",\"suspenso\",41,{\"id\":143,\"name\":144,\"type\":80,\"slug\":145,\"malId\":133},16,\"Terror\",\"terror\",{\"id\":147,\"name\":148,\"type\":6,\"slug\":149,\"malId\":150},17,\"Antropomórfico\",\"antropomorfico\",51,{\"id\":152,\"name\":153,\"type\":6,\"slug\":154,\"malId\":147},18,\"Artes Marciales\",\"artes-marciales\",{\"id\":156,\"name\":157,\"type\":6,\"slug\":158,\"malId\":21},19,\"Carreras\",\"carreras\",{\"id\":160,\"name\":161,\"type\":6,\"slug\":162,\"malId\":163},20,\"Detectives\",\"detectives\",39,{\"id\":165,\"name\":166,\"type\":6,\"slug\":167,\"malId\":109},21,\"Ecchi\",\"ecchi\",{\"id\":116,\"name\":169,\"type\":6,\"slug\":170,\"malId\":171},\"Elenco Adulto\",\"elenco-adulto\",50,{\"id\":173,\"name\":174,\"type\":6,\"slug\":175,\"malId\":173},23,\"Escolares\",\"escolares\",{\"id\":88,\"name\":177,\"type\":6,\"slug\":178,\"malId\":179},\"Espacial\",\"espacial\",29,{\"id\":126,\"name\":181,\"type\":6,\"slug\":182,\"malId\":183},\"Gore\",\"gore\",58,{\"id\":185,\"name\":186,\"type\":6,\"slug\":187,\"malId\":188},26,\"Gourmet\",\"gourmet\",47,{\"id\":131,\"name\":190,\"type\":6,\"slug\":191,\"malId\":192},\"Harem\",\"harem\",35,{\"id\":194,\"name\":195,\"type\":6,\"slug\":196,\"malId\":128},28,\"Histórico\",\"historico\",{\"id\":179,\"name\":198,\"type\":6,\"slug\":199,\"malId\":200},\"Idols (Hombre)\",\"idols-hombre\",61,{\"id\":95,\"name\":202,\"type\":6,\"slug\":203,\"malId\":204},\"Idols (Mujer)\",\"idols-mujer\",60,{\"id\":206,\"name\":207,\"type\":6,\"slug\":208,\"malId\":138},31,\"Infantil\",\"infantil\",{\"id\":210,\"name\":211,\"type\":6,\"slug\":212,\"malId\":213},32,\"Isekai\",\"isekai\",62,{\"id\":215,\"name\":216,\"type\":6,\"slug\":217,\"malId\":218},33,\"Josei\",\"josei\",43,{\"id\":220,\"name\":221,\"type\":6,\"slug\":222,\"malId\":118},34,\"Juegos Estrategia\",\"juegos-estrategia\",{\"id\":192,\"name\":224,\"type\":6,\"slug\":225,\"malId\":226},\"Mahou Shoujo\",\"mahou-shoujo\",66,{\"id\":112,\"name\":228,\"type\":6,\"slug\":229,\"malId\":152},\"Mecha\",\"mecha\",{\"id\":136,\"name\":231,\"type\":6,\"slug\":232,\"malId\":233},\"Militar\",\"militar\",38,{\"id\":233,\"name\":235,\"type\":6,\"slug\":236,\"malId\":97},\"Mitología\",\"mitologia\",{\"id\":163,\"name\":238,\"type\":6,\"slug\":239,\"malId\":156},\"Música\",\"musica\",{\"id\":241,\"name\":242,\"type\":6,\"slug\":243,\"malId\":160},40,\"Parodia\",\"parodia\",{\"id\":141,\"name\":245,\"type\":6,\"slug\":246,\"malId\":241},\"Psicológico\",\"psicologico\",{\"id\":121,\"name\":248,\"type\":6,\"slug\":249,\"malId\":165},\"Samurai\",\"samurai\",{\"id\":218,\"name\":251,\"type\":6,\"slug\":252,\"malId\":185},\"Shoujo Ai\",\"shoujo-ai\",{\"id\":254,\"name\":255,\"type\":6,\"slug\":256,\"malId\":194},44,\"Shounen Ai\",\"shounen-ai\",{\"id\":258,\"name\":259,\"type\":6,\"slug\":260,\"malId\":206},45,\"Superpoderes\",\"superpoderes\",{\"id\":262,\"name\":263,\"type\":6,\"slug\":264,\"malId\":210},46,\"Vampiros\",\"vampiros\",{\"genres\":266,\"categories\":267,\"status\":268,\"years\":269,\"letter\":268},[],[],null,[270,271],1990,2026,[270,271],\"default\",\"/catalogo\",{\"currentPage\":6,\"recordsPerPage\":160,\"totalPages\":6,\"totalRecords\":66}],\"uses\":{\"search_params\":[\"page\",\"order\",\"letter\",\"status\",\"genre\",\"category\",\"minYear\",\"maxYear\",\"search\"]}}]}\n"
+    },
+    {
+      "method": "GET",
+      "url": "https://animeav1.com/media/sousou-no-frieren/__data.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"type\":\"data\",\"nodes\":[null,{\"type\":\"data\",\"data\":[{\"user\":1},null],\"uses\":{\"dependencies\":[\"https://animeav1.com/media/auth\"]}},{\"type\":\"data\",\"data\":[{\"media\":1},{\"id\":2,\"categoryId\":3,\"title\":4,\"aka\":5,\"genres\":8,\"synopsis\":29,\"poster\":30,\"backdrop\":30,\"trailer\":31,\"status\":12,\"runtime\":30,\"startDate\":32,\"nextDate\":30,\"endDate\":33,\"waitDays\":20,\"featured\":34,\"mature\":34,\"episodesCount\":35,\"score\":36,\"votes\":37,\"slug\":38,\"malId\":39,\"seasons\":30,\"createdAt\":40,\"updatedAt\":41,\"category\":42,\"episodes\":46,\"relations\":122},159,1,\"Sousou no Frieren\",{\"en-us\":6,\"ja-jp\":7},\"Frieren: Beyond Journey's End\",\"葬送のフリーレン\",[9,14,19,24],{\"id\":10,\"name\":11,\"type\":12,\"slug\":13,\"malId\":10},2,\"Aventura\",0,\"aventura\",{\"id\":15,\"name\":16,\"type\":12,\"slug\":17,\"malId\":18},6,\"Drama\",\"drama\",8,{\"id\":20,\"name\":21,\"type\":12,\"slug\":22,\"malId\":23},7,\"Fantasía\",\"fantasia\",10,{\"id\":25,\"name\":26,\"type\":12,\"slug\":27,\"malId\":28},13,\"Shounen\",\"shounen\",27,\"Durante su búsqueda de una década para derrotar al Rey Demonio, los miembros del grupo del héroe—el propio Himmel, el sacerdote Heiter, el guerrero enano Eisen y la maga elfa Frieren—forjan lazos a través de aventuras y batallas, creando recuerdos preciosos e inolvidables para la mayoría de ellos.\\n\\nSin embargo, el tiempo que Frieren pasa con sus compañeros es equivalente a solo una fracción de su vida, que ha durado más de mil años. Cuando el grupo se disuelve tras su victoria, Frieren regresa casualmente a su rutina \\\"habitual\\\" de recolectar hechizos por todo el continente. Debido a su diferente percepción del tiempo, aparentemente no tiene sentimientos profundos hacia las experiencias que vivió.\\n\\nA medida que pasan los años, Frieren se da cuenta gradualmente de cómo sus días en el grupo del héroe realmente la impactaron. Al ser testigo de la muerte de dos de sus antiguos compañeros, Frieren comienza a lamentar haber dado por sentada su presencia; se promete a sí misma comprender mejor a los humanos y crear conexiones personales reales. Aunque la historia de esa memorable travesía ha terminado hace tiempo, una nueva historia está a punto de comenzar.\",null,\"ZEkwCGJ3o7M\",\"2023-09-29\",\"2024-03-22\",false,28,9.25,927468,\"sousou-no-frieren\",52991,\"2025-01-30 18:12:30.909209+00\",\"2026-08-25 01:29:18.449993+00\",{\"id\":3,\"name\":43,\"slug\":44,\"malId\":45},\"TV Anime\",\"tv-anime\",\"TV\",[47,49,51,54,57,60,62,64,66,69,71,74,77,79,82,85,88,91,94,97,100,103,106,109,112,115,118,120],{\"id\":48,\"number\":3},2047,{\"id\":50,\"number\":10},2051,{\"id\":52,\"number\":53},2060,3,{\"id\":55,\"number\":56},2066,4,{\"id\":58,\"number\":59},2070,5,{\"id\":61,\"number\":15},2074,{\"id\":63,\"number\":20},2077,{\"id\":65,\"number\":18},2079,{\"id\":67,\"number\":68},2080,9,{\"id\":70,\"number\":23},2081,{\"id\":72,\"number\":73},2082,11,{\"id\":75,\"number\":76},2084,12,{\"id\":78,\"number\":25},2087,{\"id\":80,\"number\":81},2090,14,{\"id\":83,\"number\":84},2095,15,{\"id\":86,\"number\":87},2098,16,{\"id\":89,\"number\":90},2102,17,{\"id\":92,\"number\":93},2105,18,{\"id\":95,\"number\":96},2110,19,{\"id\":98,\"number\":99},2113,20,{\"id\":101,\"number\":102},2115,21,{\"id\":104,\"number\":105},2117,22,{\"id\":107,\"number\":108},2118,23,{\"id\":110,\"number\":111},2119,24,{\"id\":113,\"number\":114},2120,25,{\"id\":116,\"number\":117},2121,26,{\"id\":119,\"number\":28},2122,{\"id\":121,\"number\":35},2123,[123],{\"type\":10,\"destination\":124},{\"id\":125,\"slug\":126,\"title\":127,\"startDate\":128},3560,\"sousou-no-frieren-2nd-season\",\"Sousou no Frieren 2nd Season\",\"2026-01-16\"],\"uses\":{\"params\":[\"slug\"]}}]}\n"
+    },
+    {
+      "method": "GET",
+      "url": "https://animeav1.com/media/sousou-no-frieren/1/__data.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"type\":\"data\",\"nodes\":[null,{\"type\":\"data\",\"data\":[{\"user\":1},null],\"uses\":{\"dependencies\":[\"https://animeav1.com/media/sousou-no-frieren/auth\"]}},{\"type\":\"data\",\"data\":[{\"media\":1,\"episode\":128,\"embeds\":132,\"downloads\":169},{\"id\":2,\"categoryId\":3,\"title\":4,\"aka\":5,\"genres\":8,\"synopsis\":29,\"poster\":30,\"backdrop\":30,\"trailer\":31,\"status\":12,\"runtime\":30,\"startDate\":32,\"nextDate\":30,\"endDate\":33,\"waitDays\":20,\"featured\":34,\"mature\":34,\"episodesCount\":35,\"score\":36,\"votes\":37,\"slug\":38,\"malId\":39,\"seasons\":30,\"createdAt\":40,\"updatedAt\":41,\"category\":42,\"episodes\":45,\"relations\":121},159,1,\"Sousou no Frieren\",{\"en-us\":6,\"ja-jp\":7},\"Frieren: Beyond Journey's End\",\"葬送のフリーレン\",[9,14,19,24],{\"id\":10,\"name\":11,\"type\":12,\"slug\":13,\"malId\":10},2,\"Aventura\",0,\"aventura\",{\"id\":15,\"name\":16,\"type\":12,\"slug\":17,\"malId\":18},6,\"Drama\",\"drama\",8,{\"id\":20,\"name\":21,\"type\":12,\"slug\":22,\"malId\":23},7,\"Fantasía\",\"fantasia\",10,{\"id\":25,\"name\":26,\"type\":12,\"slug\":27,\"malId\":28},13,\"Shounen\",\"shounen\",27,\"Durante su búsqueda de una década para derrotar al Rey Demonio, los miembros del grupo del héroe—el propio Himmel, el sacerdote Heiter, el guerrero enano Eisen y la maga elfa Frieren—forjan lazos a través de aventuras y batallas, creando recuerdos preciosos e inolvidables para la mayoría de ellos.\\n\\nSin embargo, el tiempo que Frieren pasa con sus compañeros es equivalente a solo una fracción de su vida, que ha durado más de mil años. Cuando el grupo se disuelve tras su victoria, Frieren regresa casualmente a su rutina \\\"habitual\\\" de recolectar hechizos por todo el continente. Debido a su diferente percepción del tiempo, aparentemente no tiene sentimientos profundos hacia las experiencias que vivió.\\n\\nA medida que pasan los años, Frieren se da cuenta gradualmente de cómo sus días en el grupo del héroe realmente la impactaron. Al ser testigo de la muerte de dos de sus antiguos compañeros, Frieren comienza a lamentar haber dado por sentada su presencia; se promete a sí misma comprender mejor a los humanos y crear conexiones personales reales. Aunque la historia de esa memorable travesía ha terminado hace tiempo, una nueva historia está a punto de comenzar.\",null,\"ZEkwCGJ3o7M\",\"2023-09-29\",\"2024-03-22\",false,28,9.25,927468,\"sousou-no-frieren\",52991,\"2025-01-30 18:12:30.909209+00\",\"2026-08-25 01:29:18.449993+00\",{\"id\":3,\"name\":43,\"slug\":44},\"TV Anime\",\"tv-anime\",[46,48,50,53,56,59,61,63,65,68,70,73,76,78,81,84,87,90,93,96,99,102,105,108,111,114,117,119],{\"id\":47,\"number\":3},2047,{\"id\":49,\"number\":10},2051,{\"id\":51,\"number\":52},2060,3,{\"id\":54,\"number\":55},2066,4,{\"id\":57,\"number\":58},2070,5,{\"id\":60,\"number\":15},2074,{\"id\":62,\"number\":20},2077,{\"id\":64,\"number\":18},2079,{\"id\":66,\"number\":67},2080,9,{\"id\":69,\"number\":23},2081,{\"id\":71,\"number\":72},2082,11,{\"id\":74,\"number\":75},2084,12,{\"id\":77,\"number\":25},2087,{\"id\":79,\"number\":80},2090,14,{\"id\":82,\"number\":83},2095,15,{\"id\":85,\"number\":86},2098,16,{\"id\":88,\"number\":89},2102,17,{\"id\":91,\"number\":92},2105,18,{\"id\":94,\"number\":95},2110,19,{\"id\":97,\"number\":98},2113,20,{\"id\":100,\"number\":101},2115,21,{\"id\":103,\"number\":104},2117,22,{\"id\":106,\"number\":107},2118,23,{\"id\":109,\"number\":110},2119,24,{\"id\":112,\"number\":113},2120,25,{\"id\":115,\"number\":116},2121,26,{\"id\":118,\"number\":28},2122,{\"id\":120,\"number\":35},2123,[122],{\"type\":10,\"destination\":123},{\"id\":124,\"slug\":125,\"title\":126,\"startDate\":127},3560,\"sousou-no-frieren-2nd-season\",\"Sousou no Frieren 2nd Season\",\"2026-01-16\",{\"id\":47,\"mediaId\":2,\"title\":30,\"number\":3,\"season\":30,\"relativeNumber\":30,\"variants\":129,\"filler\":34,\"publishedAt\":30,\"createdAt\":130,\"updatedAt\":131,\"mirrors\":-1},{\"DUB\":3,\"SUB\":3},\"2025-01-30T18:23:57.432802+00:00\",\"2026-01-21T12:44:09.525959+00:00\",{\"SUB\":133,\"DUB\":158},[134,137,140,143,146,149,152,155],{\"server\":135,\"url\":136},\"HLS\",\"https://player.zilla-networks.com/play/b510e3389bdef7a567b7dc7ddc650ad2\",{\"server\":138,\"url\":139},\"UPNShare\",\"https://animeav1.uns.bio/#i9i8gq\",{\"server\":141,\"url\":142},\"Voe\",\"https://voe.sx/e/dlepv4fwd6lq\",{\"server\":144,\"url\":145},\"Byse\",\"https://byselapuix.com/e/6y4fkwem8a1a\",{\"server\":147,\"url\":148},\"YourUpload\",\"https://www.yourupload.com/embed/a31XCPFKNP55\",{\"server\":150,\"url\":151},\"MP4Upload\",\"https://www.mp4upload.com/embed-cujiyz2jez93.html\",{\"server\":153,\"url\":154},\"VidHide\",\"https://ryderjet.com/embed/29y4r4a2f6sv\",{\"server\":156,\"url\":157},\"StreamTape\",\"https://streamtape.com/e/P6x2k1yrxMu0P1v/\",[159,161,163,165,167],{\"server\":135,\"url\":160},\"https://player.zilla-networks.com/play/64b1fc62df76c629af544b6c095abf93\",{\"server\":138,\"url\":162},\"https://animeav1.uns.bio/#cwtsqq\",{\"server\":141,\"url\":164},\"https://voe.sx/e/lqq5k8owaxmv\",{\"server\":144,\"url\":166},\"https://byselapuix.com/e/1scbzm9cf48s\",{\"server\":150,\"url\":168},\"https://www.mp4upload.com/embed-u1nmv364y94w.html\",{\"DUB\":170,\"SUB\":179},[171,174,177],{\"server\":172,\"url\":173},\"Mega\",\"https://mega.nz/file/VqgHBCDB#OsvwSqVLXRTfBs-olhPA9E8RrL3dpa7IyWm8o8rPc0Q\",{\"server\":175,\"url\":176},\"1Fichier\",\"https://1fichier.com/?7xq2v8100hhci8ow780z\",{\"server\":150,\"url\":178},\"https://www.mp4upload.com/u1nmv364y94w\",[180,182,184,186],{\"server\":172,\"url\":181},\"https://mega.nz/file/ioRRQZBI#UT7F5EEOZ81hL1x0qC81idtsXE-R_DSMLJeWtjUfXn4\",{\"server\":175,\"url\":183},\"https://1fichier.com/?j1kijgk2e5rqkysjejw2\",{\"server\":150,\"url\":185},\"https://www.mp4upload.com/cujiyz2jez93\",{\"server\":156,\"url\":187},\"https://streamtape.com/v/P6x2k1yrxMu0P1v/\"],\"uses\":{\"params\":[\"number\",\"slug\"]}}]}\n"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://player.zilla-networks.com/play/b510e3389bdef7a567b7dc7ddc650ad2",
+      "label": "HLS (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://animeav1.uns.bio/#i9i8gq",
+      "label": "UPNShare (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://voe.sx/e/dlepv4fwd6lq",
+      "label": "Voe (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://byselapuix.com/e/6y4fkwem8a1a",
+      "label": "Byse (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://www.yourupload.com/embed/a31XCPFKNP55",
+      "label": "YourUpload (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://www.mp4upload.com/embed-cujiyz2jez93.html",
+      "label": "MP4Upload (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://ryderjet.com/embed/29y4r4a2f6sv",
+      "label": "VidHide (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://streamtape.com/e/P6x2k1yrxMu0P1v/",
+      "label": "StreamTape (SUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "ja"
+      ],
+      "subLangs": [
+        "es"
+      ]
+    },
+    {
+      "url": "https://player.zilla-networks.com/play/64b1fc62df76c629af544b6c095abf93",
+      "label": "HLS (DUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://animeav1.uns.bio/#cwtsqq",
+      "label": "UPNShare (DUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://voe.sx/e/lqq5k8owaxmv",
+      "label": "Voe (DUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://byselapuix.com/e/1scbzm9cf48s",
+      "label": "Byse (DUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    },
+    {
+      "url": "https://www.mp4upload.com/embed-u1nmv364y94w.html",
+      "label": "MP4Upload (DUB)",
+      "headers": {
+        "Referer": "https://animeav1.com/"
+      },
+      "audioLangs": [
+        "es-419"
+      ]
+    }
+  ]
+}

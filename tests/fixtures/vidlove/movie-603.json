@@ -1,9 +1,9 @@
 {
   "format": 1,
   "kind": "provider",
-  "recorded": "2026-11-28",
+  "recorded": "2026-11-29",
   "health": true,
-  "now": 1795902948713,
+  "now": 1795977282913,
   "seed": 1,
   "input": {
     "kind": "movie",
@@ -20,12 +20,94 @@
       "headers": {
         "content-type": "application/json;charset=utf-8"
       },
-      "text": "{\"id\":\"cfbe2deb988a87eb57d7ce83f23f4c9e\",\"title\":\"The Matrix\",\"year\":1999,\"type\":\"Movie\",\"direct_playable\":true,\"duration_ms\":8298000,\"container\":\"mov\",\"quality\":{\"resolution\":\"1920x800\",\"video_codec\":\"h264\",\"video_bitrate_kbps\":1729,\"total_bitrate_kbps\":1893,\"hdr\":\"SDR\"},\"stream\":{\"original\":\"https://media.punkflix.net/s/c22ceef1f225df2162ff3942e82eb2a913630795/index.m3u8?t=REDACTED_1&s=ea9ab4236d2808a8783de4f83b775c09b7eb7e1cab5d310fb1e44174366238a6\",\"remux\":null,\"hls\":\"https://media.punkflix.net/s/c22ceef1f225df2162ff3942e82eb2a913630795/index.m3u8?t=REDACTED_1&s=ea9ab4236d2808a8783de4f83b775c09b7eb7e1cab5d310fb1e44174366238a6\"},\"remux_playable\":true,\"expires_in_sec\":14400,\"audio\":[{\"codec\":\"aac\",\"language\":\"und\",\"channels\":2,\"default\":true}],\"subtitles\":[]}"
+      "text": "{\"id\":\"cfbe2deb988a87eb57d7ce83f23f4c9e\",\"title\":\"The Matrix\",\"year\":1999,\"type\":\"Movie\",\"direct_playable\":true,\"duration_ms\":8298000,\"container\":\"mov\",\"quality\":{\"resolution\":\"1920x800\",\"video_codec\":\"h264\",\"video_bitrate_kbps\":1729,\"total_bitrate_kbps\":1893,\"hdr\":\"SDR\"},\"stream\":{\"original\":\"https://media.punkflix.net/s/c22ceef1f225df2162ff3942e82eb2a913630795/index.m3u8?t=REDACTED_1&s=c15b0982cd02039dbd2fe8aa6325751a230150d7f5fe6702cc1b0625cf37fb58\",\"remux\":null,\"hls\":\"https://media.punkflix.net/s/c22ceef1f225df2162ff3942e82eb2a913630795/index.m3u8?t=REDACTED_1&s=c15b0982cd02039dbd2fe8aa6325751a230150d7f5fe6702cc1b0625cf37fb58\"},\"remux_playable\":true,\"expires_in_sec\":14400,\"audio\":[{\"codec\":\"aac\",\"language\":\"und\",\"channels\":2,\"default\":true}],\"subtitles\":[]}"
+    }
+  ],
+  "browser": [
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/movie?id=603&mode=json&sources=s1"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/movie?id=603&mode=json&sources=s8"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/movie?id=603&mode=json&sources=s2&vh=1"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/movie?id=603&mode=json&sources=s3&vh=1"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/movie?id=603&mode=json&sources=s4&sw=1"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/movie?id=603&mode=json&sources=s5"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/movie?id=603&mode=json&sources=s7"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/movie?id=603&mode=json&sources=s6"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
     }
   ],
   "expect": [
     {
-      "url": "https://media.punkflix.net/s/c22ceef1f225df2162ff3942e82eb2a913630795/index.m3u8?t=REDACTED_1&s=ea9ab4236d2808a8783de4f83b775c09b7eb7e1cab5d310fb1e44174366238a6",
+      "url": "https://media.punkflix.net/s/c22ceef1f225df2162ff3942e82eb2a913630795/index.m3u8?t=REDACTED_1&s=c15b0982cd02039dbd2fe8aa6325751a230150d7f5fe6702cc1b0625cf37fb58",
       "kind": "hls",
       "label": "Vidlove Darkmatter",
       "headers": {

@@ -1,0 +1,136 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-28",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 1399,
+    "title": "Game of Thrones",
+    "season": 1,
+    "episode": 1
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://punkflix.net/tv/1399/1/1.json",
+      "status": 200,
+      "headers": {},
+      "text": "{\"stream\":{\"hls\":\"https://media.tld/a/index.m3u8\"}}"
+    }
+  ],
+  "browser": [
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s1"
+      },
+      "finalUrl": "",
+      "html": "",
+      "cookies": [],
+      "error": "no browser"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s8"
+      },
+      "finalUrl": "",
+      "html": "",
+      "cookies": [],
+      "error": "no browser"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s3&vh=1"
+      },
+      "finalUrl": "",
+      "html": "",
+      "cookies": [],
+      "error": "no browser"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s4&sw=1"
+      },
+      "finalUrl": "",
+      "html": "",
+      "cookies": [],
+      "error": "no browser"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s5"
+      },
+      "finalUrl": "",
+      "html": "",
+      "cookies": [],
+      "error": "no browser"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s7"
+      },
+      "finalUrl": "",
+      "html": "",
+      "cookies": [],
+      "error": "no browser"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s6"
+      },
+      "finalUrl": "",
+      "html": "",
+      "cookies": [],
+      "error": "no browser"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s2&vh=1"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "fetched": {
+        "status": 200,
+        "text": "{\"source\":{\"url\":\"https://cdn.tld/p/master.m3u8\"},\"subtitles\":[{\"label\":\"English\",\"file\":\"https://cdn.tld/en.vtt\"}]}"
+      }
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://media.tld/a/index.m3u8",
+      "kind": "hls",
+      "label": "Vidlove Darkmatter",
+      "headers": {
+        "Referer": "https://player.vidmario.net/",
+        "Origin": "https://player.vidmario.net"
+      }
+    },
+    {
+      "url": "https://cdn.tld/p/master.m3u8",
+      "kind": "hls",
+      "label": "Vidlove Fermat",
+      "headers": {
+        "Referer": "https://player.vidmario.net/",
+        "Origin": "https://player.vidmario.net"
+      },
+      "subtitles": [
+        {
+          "url": "https://cdn.tld/en.vtt",
+          "format": "vtt",
+          "label": "English",
+          "lang": "en"
+        }
+      ]
+    }
+  ]
+}

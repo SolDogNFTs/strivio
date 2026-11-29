@@ -1,8 +1,8 @@
 {
   "format": 1,
   "kind": "provider",
-  "recorded": "2026-11-28",
-  "now": 1795902949598,
+  "recorded": "2026-11-29",
+  "now": 1795977283737,
   "seed": 1,
   "input": {
     "kind": "episode",
@@ -21,12 +21,94 @@
       "headers": {
         "content-type": "application/json;charset=utf-8"
       },
-      "text": "{\"id\":\"db796ef3260a0a703fad096f7e992a20\",\"title\":\"Winter Is Coming\",\"year\":2011,\"type\":\"Episode\",\"direct_playable\":true,\"duration_ms\":3697000,\"container\":\"mov\",\"quality\":{\"resolution\":\"1920x1080\",\"video_codec\":\"h264\",\"video_bitrate_kbps\":1957,\"total_bitrate_kbps\":2123,\"hdr\":\"SDR\"},\"stream\":{\"original\":\"https://media.punkflix.net/s/a00e5970e257eeb9898769c6e447db5b2dfdb531/index.m3u8?t=REDACTED_1&s=5e9ffffd1877ecadc0d6893d21a4cc273b76fd96937b7ced040661245bfda0fa\",\"remux\":null,\"hls\":\"https://media.punkflix.net/s/a00e5970e257eeb9898769c6e447db5b2dfdb531/index.m3u8?t=REDACTED_1&s=5e9ffffd1877ecadc0d6893d21a4cc273b76fd96937b7ced040661245bfda0fa\"},\"remux_playable\":true,\"expires_in_sec\":14400,\"audio\":[{\"codec\":\"aac\",\"language\":\"und\",\"channels\":2,\"default\":true}],\"subtitles\":[],\"series\":\"Game of Thrones\",\"season\":1,\"episode\":1}"
+      "text": "{\"id\":\"db796ef3260a0a703fad096f7e992a20\",\"title\":\"Winter Is Coming\",\"year\":2011,\"type\":\"Episode\",\"direct_playable\":true,\"duration_ms\":3697000,\"container\":\"mov\",\"quality\":{\"resolution\":\"1920x1080\",\"video_codec\":\"h264\",\"video_bitrate_kbps\":1957,\"total_bitrate_kbps\":2123,\"hdr\":\"SDR\"},\"stream\":{\"original\":\"https://media.punkflix.net/s/a00e5970e257eeb9898769c6e447db5b2dfdb531/index.m3u8?t=REDACTED_1&s=ebbe4503aa245296a3cf5f0104591ab921e3347fd513ca7eb673aa55cc02737f\",\"remux\":null,\"hls\":\"https://media.punkflix.net/s/a00e5970e257eeb9898769c6e447db5b2dfdb531/index.m3u8?t=REDACTED_1&s=ebbe4503aa245296a3cf5f0104591ab921e3347fd513ca7eb673aa55cc02737f\"},\"remux_playable\":true,\"expires_in_sec\":14400,\"audio\":[{\"codec\":\"aac\",\"language\":\"und\",\"channels\":2,\"default\":true}],\"subtitles\":[],\"series\":\"Game of Thrones\",\"season\":1,\"episode\":1}"
+    }
+  ],
+  "browser": [
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s1"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s8"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s2&vh=1"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s3&vh=1"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s4&sw=1"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s5"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s7"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
+    },
+    {
+      "url": "https://player.vidmario.net/",
+      "fetch": {
+        "url": "https://m.vidgold.vip/tv?id=1399&season=1&episode=1&mode=json&sources=s6"
+      },
+      "finalUrl": "https://player.vidmario.net/",
+      "html": "",
+      "cookies": [],
+      "error": "no browser in the recorder; record with flow-ext"
     }
   ],
   "expect": [
     {
-      "url": "https://media.punkflix.net/s/a00e5970e257eeb9898769c6e447db5b2dfdb531/index.m3u8?t=REDACTED_1&s=5e9ffffd1877ecadc0d6893d21a4cc273b76fd96937b7ced040661245bfda0fa",
+      "url": "https://media.punkflix.net/s/a00e5970e257eeb9898769c6e447db5b2dfdb531/index.m3u8?t=REDACTED_1&s=ebbe4503aa245296a3cf5f0104591ab921e3347fd513ca7eb673aa55cc02737f",
       "kind": "hls",
       "label": "Vidlove Darkmatter",
       "headers": {

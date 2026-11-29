@@ -95,9 +95,13 @@ export async function replay(ext: Extension, m: Manifest, c: Case): Promise<unkn
   const requests = c.requests ?? [];
   const pages = c.browser ?? [];
   const used = new Set<object>();
+  const missed: string[] = [];
   const take = <T extends object>(list: T[], hit: (x: T) => boolean, what: string): T => {
     const found = list.find((x) => !used.has(x) && hit(x));
-    if (!found) throw new Error(`unrecorded ${what}`);
+    if (!found) {
+      missed.push(what);
+      throw new Error(`unrecorded ${what}`);
+    }
     used.add(found);
     return found;
   };
@@ -124,6 +128,8 @@ export async function replay(ext: Extension, m: Manifest, c: Case): Promise<unkn
       throw e;
     },
   );
+  // An extension may catch the miss, so it is checked again here.
+  assert.deepEqual(missed, [], "unrecorded calls");
   const unused = [...requests, ...pages].filter((x) => !used.has(x)).map((x) => x.url);
   assert.deepEqual(unused, [], "recorded but never requested");
   return result;

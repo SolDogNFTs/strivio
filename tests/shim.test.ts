@@ -93,3 +93,13 @@ test("replay maps flow errors, and fails on unmatched or unused requests", async
     /never requested/,
   );
 });
+
+test("replay fails on an unrecorded call even when the extension catches it", async () => {
+  const swallow: Extractor = {
+    async extract(src) {
+      await flow.fetch(src.url).catch(() => null);
+      return [];
+    },
+  };
+  await assert.rejects(replay(swallow, manifest, baseCase([])), /unrecorded calls/);
+});

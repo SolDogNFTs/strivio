@@ -41,6 +41,8 @@ test("streams.toStream picks the kind from the path and omits empty fields", () 
   assert.equal(toStream("https://c.tld/hls/x", { label: "x", subtitles: [] }).subtitles, undefined);
   assert.equal(toStream("https://c.tld/hls/x", { label: "x", audioLangs: [] }).audioLangs, undefined);
   assert.deepEqual(toStream("https://c.tld/hls/x", { label: "x", audioLangs: ["hi"] }).audioLangs, ["hi"]);
+  assert.deepEqual(toStream("https://c.tld/v.mp4", { label: "x", height: 720, sizeBytes: 5 }), { url: "https://c.tld/v.mp4", kind: "mp4", label: "x", height: 720, sizeBytes: 5 });
+  assert.equal("height" in toStream("https://c.tld/v.mp4", { label: "x", height: undefined }), false);
 });
 
 test("lang.langCode maps names, native names and ISO codes to BCP-47", () => {

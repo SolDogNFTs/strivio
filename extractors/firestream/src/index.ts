@@ -8,7 +8,8 @@ import { toSubtitle } from "../../../lib/subs.ts";
 type Signed = { signedVideoUrl?: string | null; signedVideoSdUrl?: string | null };
 type VideoData = { video?: Signed & { subtitles?: Array<{ url?: string; label?: string; language?: string; default?: boolean }> } };
 
-const signed = (s?: Signed) => s?.signedVideoUrl || s?.signedVideoSdUrl || undefined;
+// The player's HD/SD switch: two separate signed playlists.
+const signed = (s?: Signed) => [s?.signedVideoUrl, s?.signedVideoSdUrl].filter((u): u is string => typeof u === "string" && u !== "");
 
 export default {
   async extract(src) {
@@ -22,8 +23,8 @@ export default {
     if (!raw) throw flow.error.notFound();
     const video = parseJson<VideoData>(raw, "firestream video-data").video;
     if (!video) throw flow.error.notFound();
-    let url = signed(video);
-    if (!url) {
+    let urls = signed(video);
+    if (!urls.length) {
       const blob = doc.select("#token-blob", { text: true })[0]?.trim();
       if (!blob) throw flow.error.notFound();
       const res = await get(`${origin}/api/videos/${slug}/resolve`, {
@@ -31,10 +32,10 @@ export default {
         headers: { "Content-Type": "application/json", Accept: "application/json", Origin: origin, Referer: page.url },
         body: JSON.stringify({ blob }),
       });
-      url = signed(parseJson<Signed>(res.text, "firestream resolve"));
+      urls = signed(parseJson<Signed>(res.text, "firestream resolve"));
     }
-    if (!url) throw flow.error.notFound();
+    if (!urls.length) throw flow.error.notFound();
     const subtitles = (video.subtitles ?? []).flatMap((s) => (s.url ? [toSubtitle(new URL(s.url, origin).href, s.label ?? s.language, s.default)] : []));
-    return [toStream(url, { label: src.label, subtitles })];
+    return urls.map((url, i) => toStream(url, { label: i ? `${src.label} SD` : src.label, subtitles }));
   },
 } satisfies Extractor;

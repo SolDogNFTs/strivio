@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "kind": "extractor",
+  "recorded": "2026-11-30",
+  "now": 0,
+  "seed": 1,
+  "input": {
+    "url": "https://firestream.to/e/abc",
+    "label": "Firestream"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://firestream.to/e/abc",
+      "status": 200,
+      "headers": {},
+      "text": "<script id=\"video-data\" type=\"application/json\">{\"video\":{\"signedVideoUrl\":\"https://frstream.life/hls/hd/master.m3u8\",\"signedVideoSdUrl\":\"https://frstream.life/hls/sd/master.m3u8\"}}</script>"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://frstream.life/hls/hd/master.m3u8",
+      "kind": "hls",
+      "label": "Firestream"
+    },
+    {
+      "url": "https://frstream.life/hls/sd/master.m3u8",
+      "kind": "hls",
+      "label": "Firestream SD"
+    }
+  ]
+}

@@ -12,10 +12,7 @@ export default {
     const videos = parseJson<{ videos?: Array<{ key?: string; url?: string }> }>(res.text, "mailru meta").videos ?? [];
     const streams = videos.flatMap((v) => {
       if (!v.url) return [];
-      const s = toStream(new URL(v.url, "https://my.mail.ru").href, { label: src.label, kind: "mp4" });
-      const height = parseInt(v.key ?? "");
-      if (height) s.height = height;
-      return [s];
+      return [toStream(new URL(v.url, "https://my.mail.ru").href, { label: src.label, kind: "mp4", height: parseInt(v.key ?? "") })];
     });
     if (!streams.length) throw flow.error.notFound();
     return streams;

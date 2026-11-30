@@ -1,7 +1,7 @@
-import type { Stream, Subtitle } from "@flow-ext/types";
+import type { Stream } from "@flow-ext/types";
 
 // The master playlist isn't fetched here: CDN hosts are unknown to permissions.hosts, and the host reads variants itself.
-type Opts = { label: string; kind?: Stream["kind"]; headers?: Record<string, string>; subtitles?: Subtitle[]; audioLangs?: string[] };
+type Opts = Pick<Stream, "label"> & Partial<Pick<Stream, "kind" | "headers" | "subtitles" | "audioLangs" | "height" | "sizeBytes">>;
 
 // `kind` overrides the guess for hosts whose file URLs have no extension.
 export function toStream(url: string, o: Opts): Stream {
@@ -11,5 +11,7 @@ export function toStream(url: string, o: Opts): Stream {
   if (o.headers) s.headers = o.headers;
   if (o.subtitles?.length) s.subtitles = o.subtitles;
   if (o.audioLangs?.length) s.audioLangs = o.audioLangs;
+  if (o.height) s.height = o.height;
+  if (o.sizeBytes) s.sizeBytes = o.sizeBytes;
   return s;
 }

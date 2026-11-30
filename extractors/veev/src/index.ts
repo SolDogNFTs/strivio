@@ -1,11 +1,11 @@
 // Ported from Streamflix VeevExtractor.kt (Apache-2.0); see NOTICE.
 import type { Extractor } from "@flow-ext/types";
 import { get } from "../../../lib/http.ts";
-import { parseJson } from "../../../lib/json.ts";
+import { list, num, parseJson } from "../../../lib/json.ts";
 import { isHttpUrl } from "../../../lib/page.ts";
 import { toStream } from "../../../lib/streams.ts";
 
-type Api = { file?: { file_status?: string; file_mime_type?: string; dv?: Array<{ s?: string }> } };
+type Api = { file?: { file_status?: string; file_mime_type?: string; dv?: Array<{ s?: string }>; versions?: Array<{ vid_height?: unknown }> } };
 
 const ITEM = /[.\s'](?:fc|_vvto\[[^\]]*)['\]]*\s*[:=]\s*['"]([^'"]+)/g;
 const digit = (c?: string) => (c && c >= "0" && c <= "9" ? Number(c) : 0);
@@ -48,12 +48,17 @@ export default {
     const query = new URLSearchParams({ op: "player_api", cmd: "gi", file_code: code, r: referer, ch, ie: "1" });
     const res = await get(`${origin}/dl?${query}`, { headers: { Referer: referer, Origin: origin } });
     const api = parseJson<Api>(res.text, "veev player_api");
-    const dv = api.file?.dv?.[0]?.s;
-    if (api.file?.file_status !== "OK" || !dv) throw flow.error.notFound();
+    const dv = list(api.file?.dv).flatMap((d) => (typeof d?.s === "string" && d.s ? [d.s] : []));
+    if (api.file?.file_status !== "OK" || !dv.length) throw flow.error.notFound();
     const mime = api.file.file_mime_type ?? "";
     const kind = mime ? (/mpegurl/i.test(mime) ? "hls" : "mp4") : undefined;
-    const url = decodeUrl(lzw(dv), ch);
-    if (!isHttpUrl(url)) throw flow.error.parse("veev url");
-    return [toStream(url, { label: src.label, kind, headers: { Referer: referer, Origin: new URL(referer).origin } })];
+    // One `dv` entry per encoded version; `versions` lists their heights in the same order.
+    const versions = list(api.file.versions);
+    const headers = { Referer: referer, Origin: new URL(referer).origin };
+    return dv.map((s, i) => {
+      const url = decodeUrl(lzw(s), ch);
+      if (!isHttpUrl(url)) throw flow.error.parse("veev url");
+      return toStream(url, { label: src.label, kind, headers, height: versions.length === dv.length ? num(versions[i]?.vid_height) : undefined });
+    });
   },
 } satisfies Extractor;

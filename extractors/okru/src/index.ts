@@ -19,10 +19,7 @@ export default {
     const meta = typeof raw === "string" ? parseJson<Metadata>(raw, "okru metadata") : raw;
     const streams = (meta?.videos ?? []).flatMap((v) => {
       if (!v.url?.startsWith("https://")) return [];
-      const s = toStream(v.url, { label: src.label, kind: "mp4", headers: { Referer: "https://ok.ru/" } });
-      const height = HEIGHTS[v.name ?? ""];
-      if (height) s.height = height;
-      return [s];
+      return [toStream(v.url, { label: src.label, kind: "mp4", headers: { Referer: "https://ok.ru/" }, height: HEIGHTS[v.name ?? ""] })];
     });
     if (!streams.length) throw flow.error.notFound();
     return streams.reverse();

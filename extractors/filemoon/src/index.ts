@@ -1,7 +1,7 @@
 // Ported from Streamflix FilemoonExtractor.kt (Apache-2.0); see NOTICE.
 import type { Extractor } from "@flow-ext/types";
 import { get } from "../../../lib/http.ts";
-import { parseJson } from "../../../lib/json.ts";
+import { list, num, parseJson } from "../../../lib/json.ts";
 import { HEX, randomString } from "../../../lib/random.ts";
 import { toStream } from "../../../lib/streams.ts";
 
@@ -84,8 +84,12 @@ export default {
 
     const res = await json<{ playback?: Playback }>(`${play}/api/videos/${id}/embed/playback`, headers, { fingerprint });
     if (!res.playback) throw flow.error.notFound();
-    const url = parseJson<{ sources?: Array<{ url?: string }> }>(decrypt(res.playback), "filemoon playback").sources?.[0]?.url;
-    if (!url) throw flow.error.notFound();
-    return [toStream(url, { label: src.label, headers: { Referer: frame, Origin: play } })];
+    type Sources = { sources?: Array<{ url?: unknown; height?: unknown; size_bytes?: unknown }> };
+    const sources = list(parseJson<Sources>(decrypt(res.playback), "filemoon playback").sources);
+    const streams = sources.flatMap((s) =>
+      typeof s.url === "string" && s.url ? [toStream(s.url, { label: src.label, headers: { Referer: frame, Origin: play }, height: num(s.height), sizeBytes: num(s.size_bytes) })] : [],
+    );
+    if (!streams.length) throw flow.error.notFound();
+    return streams;
   },
 } satisfies Extractor;

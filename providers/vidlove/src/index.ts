@@ -1,7 +1,7 @@
 // Ported from Streamflix VidloveExtractor.kt (Apache-2.0); see NOTICE.
 import type { Media, Provider, Stream, Subtitle } from "@flow-ext/types";
 import { get } from "../../../lib/http.ts";
-import { parseJson } from "../../../lib/json.ts";
+import { parseJson, str } from "../../../lib/json.ts";
 import { fulfilled, tmdbPath } from "../../../lib/media.ts";
 import { toStream } from "../../../lib/streams.ts";
 import { toSubtitle } from "../../../lib/subs.ts";
@@ -15,7 +15,6 @@ const SERVERS: Array<[string, string, string]> = [
   ["Gauss", "s4", "&sw=1"], ["Riemann", "s5", ""], ["Hilbert", "s7", ""], ["Fibonacci", "s6", ""],
 ];
 
-const str = (v: unknown) => (typeof v === "string" ? v : "");
 
 async function darkmatter(media: Media, headers: Record<string, string>): Promise<Stream> {
   const path = tmdbPath(media);

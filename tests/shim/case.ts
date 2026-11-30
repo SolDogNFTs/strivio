@@ -29,7 +29,7 @@ export type RecordedBrowser = BrowserOpts & {
 
 export type Case = {
   format: 1;
-  kind: "provider" | "extractor" | "playlist";
+  kind: "provider" | "extractor" | "playlist" | "sections";
   recorded: string;
   health?: boolean;
   now: number;
@@ -87,6 +87,7 @@ export async function invoke(ext: Extension, kind: Case["kind"], input: unknown)
     const { text, url, hook } = input as { text: string; url: string; hook: unknown };
     return (ext as Extractor).playlist!(text, { url, hook });
   }
+  if (kind === "sections") return (ext as Provider).sections!();
   return kind === "provider" ? (ext as Provider).resolve(input as never) : (ext as Extractor).extract(input as never);
 }
 

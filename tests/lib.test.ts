@@ -2,10 +2,11 @@ import type { FetchResponse } from "@flow-ext/types";
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { audioHints } from "../lib/audio.ts";
+import { toItem, toSections } from "../lib/catalog.ts";
 import { get } from "../lib/http.ts";
 import { gcmOpen } from "../lib/gcm.ts";
 import { pageProps } from "../lib/inertia.ts";
-import { parseJson } from "../lib/json.ts";
+import { list, num, parseJson, str } from "../lib/json.ts";
 import { fulfilled, stringHeaders, tmdbPath } from "../lib/media.ts";
 import { base64Link, capitalize, hostLabel, uniqueBy, webUrl } from "../lib/sources.ts";
 import { toStream } from "../lib/streams.ts";
@@ -60,6 +61,23 @@ test("subs.toSubtitle reads format, language and forced flags", () => {
   assert.equal(toSubtitle("https://s.tld/a.vtt", "pt - Brasil").lang, "pt-BR");
   assert.equal(toSubtitle("https://s.tld/a.vtt", "Track 1").lang, undefined);
   assert.equal(toSubtitle("https://s.tld/a.vtt", "English", true).default, true);
+});
+
+test("json coercions keep only well-typed values", () => {
+  assert.deepEqual([str("a"), str(1), str(null)], ["a", "", ""]);
+  assert.deepEqual([num(3), num("12"), num("x"), num(Number.NaN), num(null)], [3, 12, undefined, undefined, undefined]);
+  assert.deepEqual([list([1]), list(undefined), list("x" as unknown as number[])], [[1], [], []]);
+});
+
+test("catalog.toItem drops empty fields and duplicate titles; toSections drops empty rows", () => {
+  assert.deepEqual(toItem(" One Piece ", "show", { altTitles: ["One Piece", "ワンピース", "ワンピース", ""], year: 0, anilist: 21, poster: "", episode: Number.NaN, audioLangs: [] }), {
+    title: "One Piece",
+    kind: "show",
+    altTitles: ["ワンピース"],
+    anilist: 21,
+  });
+  const row = { id: "a", title: "A", items: [toItem("X", "movie")] };
+  assert.deepEqual(toSections([row, { id: "b", title: "B", items: [] }]), [row]);
 });
 
 test("json.parseJson maps bad JSON to flow.error.parse", () => {

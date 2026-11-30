@@ -1,0 +1,213 @@
+{
+  "format": 1,
+  "kind": "sections",
+  "recorded": "2026-11-30",
+  "now": 1796046510759,
+  "seed": 1,
+  "input": null,
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://animeav1.com/__data.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"type\":\"data\",\"nodes\":[null,{\"type\":\"data\",\"data\":[{\"user\":1},null],\"uses\":{\"dependencies\":[\"https://animeav1.com/auth\"]}},{\"type\":\"data\",\"data\":[{\"featured\":1,\"latestComments\":46,\"latestEpisodes\":154,\"latestMedia\":335,\"latestTopComments\":465},[2,30],{\"category\":3,\"genres\":6,\"id\":25,\"slug\":26,\"startDate\":27,\"status\":4,\"synopsis\":28,\"title\":29},{\"id\":4,\"name\":5},1,\"TV Anime\",[7,11,15,20],{\"id\":4,\"malId\":4,\"name\":8,\"slug\":9,\"type\":10},\"Acción\",\"accion\",0,{\"id\":12,\"malId\":12,\"name\":13,\"slug\":14,\"type\":10},2,\"Aventura\",\"aventura\",{\"id\":16,\"malId\":17,\"name\":18,\"slug\":19,\"type\":10},7,10,\"Fantasía\",\"fantasia\",{\"id\":21,\"malId\":22,\"name\":23,\"slug\":24,\"type\":10},13,27,\"Shounen\",\"shounen\",197,\"one-piece\",\"1999-10-20\",\"Apenas sobreviviendo en un barril tras pasar por un terrible remolino en el mar, el despreocupado Monkey D. Luffy termina a bordo de un barco bajo ataque de temibles piratas. A pesar de parecer un adolescente ingenuo, no se le debe subestimar. Inigualable en combate, Luffy es un pirata que persigue resueltamente el codiciado tesoro de One Piece y el título de Rey de los Piratas que lo acompaña.\\n\\nEl difunto Rey de los Piratas, Gol D. Roger, agitou al mundo antes de su muerte al revelar la ubicación de su tesoro y desafiar a todos a conseguirlo. Desde entonces, innumerables poderosos piratas han navegado por mares peligrosos en busca del preciado One Piece, solo para nunca regresar. Aunque Luffy carece de una tripulación y de un barco adecuado, posee una habilidad sobrehumana y un espíritu indomable que lo convierten no solo en un formidable adversario, sino también en una inspiración para muchos.\\n\\nMientras enfrenta numerosos desafíos con una gran sonrisa en su rostro, Luffy reúne compañeros únicos para unirse a él en su ambicioso empeño, abrazando juntos los peligros y maravillas en su aventura única en la vida. \",\"One Piece\",{\"category\":31,\"genres\":32,\"id\":41,\"slug\":42,\"startDate\":43,\"status\":10,\"synopsis\":44,\"title\":45},{\"id\":4,\"name\":5},[33,34,39,40],{\"id\":12,\"malId\":12,\"name\":13,\"slug\":14,\"type\":10},{\"id\":35,\"malId\":36,\"name\":37,\"slug\":38,\"type\":10},6,8,\"Drama\",\"drama\",{\"id\":16,\"malId\":17,\"name\":18,\"slug\":19,\"type\":10},{\"id\":21,\"malId\":22,\"name\":23,\"slug\":24,\"type\":10},3560,\"sousou-no-frieren-2nd-season\",\"2026-01-16\",\"Tras el Examen de Mago de Primera Clase, el trío la maga elfa Frieren, el guerrero Stark y la maga de primera clase Fern accede a la peligrosa Meseta del Norte. Mientras el grupo avanza hacia Aureole, formidables adversarios obligan a Stark a confrontar sus inseguridades, fortaleciendo su determinación y su rol como líder del grupo. Mientras tanto, Fern sigue valorando los dones con los que ha sido bendecida a lo largo de su vida, cada uno un recordatorio de sus seres queridos.\\n\\nFrieren, aún fiel a su promesa de comprender a la humanidad, rememora su viaje con el grupo del Héroe y su fugaz encuentro con una figura legendaria. Al reflexionar sobre el paso del tiempo, la maga elfa se pregunta en silencio si realmente ha cambiado, pero en las pequeñas, casi sutiles, decisiones que toma, hay indicios de que podría haberse vuelto más humana de lo que cree.\\n\",\"Sousou no Frieren 2nd Season\",[47,59,71,82,88,94,105,117,123,129,137,143],{\"author\":48,\"createdAt\":52,\"id\":53,\"message\":54,\"thread\":55},{\"avatar\":49,\"id\":50,\"username\":51},\"79fd476c2db881881f67c44263c1de11\",11891,\"Xnovegano\",\"2026-11-30 13:47:35.24523+00\",803152,\"Al final literalmente ganó con el poder de la amistad XDDD Y hasta un ending especial le dieron, boee\",{\"id\":56,\"title\":57,\"url\":58},28671,\"Soul Eater - 21\",\"/media/soul-eater/21\",{\"author\":60,\"createdAt\":64,\"id\":65,\"message\":66,\"thread\":67},{\"avatar\":61,\"id\":62,\"username\":63},null,49697,\"El_loquero\",\"2026-11-30 13:45:03.081124+00\",803151,\"Dios una sola mirada y vio todo esa man JHAJAJAAJAJA, esta demasiada cheta. Por cierto con gran razon decia el heroe este que no podia usar todo su poder, se no...\",{\"id\":68,\"title\":69,\"url\":70},65381,\"Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku - 8\",\"/media/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku/8\",{\"author\":72,\"createdAt\":75,\"id\":76,\"message\":77,\"thread\":78},{\"avatar\":61,\"id\":73,\"username\":74},4038,\"Hakuryu\",\"2026-11-30 13:38:57.985129+00\",803150,\"Dile eso a los aumentos de goku tambien sabes\",{\"id\":79,\"title\":80,\"url\":81},65386,\"Dragon Ball Super: Beerus - 8\",\"/media/dragon-ball-super-beerus/8\",{\"author\":83,\"createdAt\":84,\"id\":85,\"message\":86,\"thread\":87},{\"avatar\":61,\"id\":73,\"username\":74},\"2026-11-30 13:37:09.40895+00\",803149,\"Se parece a mash com ese peinado y esa naris\",{\"id\":79,\"title\":80,\"url\":81},{\"author\":89,\"createdAt\":90,\"id\":91,\"message\":92,\"thread\":93},{\"avatar\":61,\"id\":73,\"username\":74},\"2026-11-30 13:35:25.822702+00\",803148,\"Ademas es el potagonista la precuela de dragon ball donde debuto la madre goku\",{\"id\":79,\"title\":80,\"url\":81},{\"author\":95,\"createdAt\":98,\"id\":99,\"message\":100,\"thread\":101},{\"avatar\":61,\"id\":96,\"username\":97},188015,\"adminputo\",\"2026-11-30 13:33:53.076864+00\",803147,\"es una puuuuta basura de miierda\",{\"id\":102,\"title\":103,\"url\":104},65367,\"Black Clover 2nd Season - 9\",\"/media/black-clover-2nd-season/9\",{\"author\":106,\"createdAt\":110,\"id\":111,\"message\":112,\"thread\":113},{\"avatar\":107,\"id\":108,\"username\":109},\"c6f5a4471fc19608491da84f35fa64e4\",164745,\"keyver\",\"2026-11-30 13:33:47.240341+00\",803146,\"bello episodio que conmovedor\",{\"id\":114,\"title\":115,\"url\":116},15595,\"Cowboy Bebop - 16\",\"/media/cowboy-bebop/16\",{\"author\":118,\"createdAt\":119,\"id\":120,\"message\":121,\"thread\":122},{\"avatar\":61,\"id\":73,\"username\":74},\"2026-11-30 13:32:37.827506+00\",803145,\"En especial esos alien que vienen a ver a satan\",{\"id\":79,\"title\":80,\"url\":81},{\"author\":124,\"createdAt\":125,\"id\":126,\"message\":127,\"thread\":128},{\"avatar\":61,\"id\":73,\"username\":74},\"2026-11-30 13:31:03.592141+00\",803144,\"Bueno los actores ya son veteranos que esperabas\",{\"id\":79,\"title\":80,\"url\":81},{\"author\":130,\"createdAt\":133,\"id\":134,\"message\":135,\"thread\":136},{\"avatar\":61,\"id\":131,\"username\":132},19146,\"The_Magnusom\",\"2026-11-30 13:30:44.346268+00\",803143,\"como que \\\"no tienen fuerza de ataque\\\"? Estoy 1.000.000% seguro que los podría haber exprimido (obvio se termina el episodio al toque xD )\",{\"id\":68,\"title\":69,\"url\":70},{\"author\":138,\"createdAt\":139,\"id\":140,\"message\":141,\"thread\":142},{\"avatar\":61,\"id\":73,\"username\":74},\"2026-11-30 13:30:05.132359+00\",803142,\"Si hormigas como zarbon y dodoria son capases de contener a gohan\",{\"id\":79,\"title\":80,\"url\":81},{\"author\":144,\"createdAt\":147,\"id\":148,\"message\":149,\"thread\":150},{\"avatar\":61,\"id\":145,\"username\":146},51683,\"jhoncarter\",\"2026-11-30 13:27:56.397639+00\",803141,\"Si, esto es spoiler disfrasado\",{\"id\":151,\"title\":152,\"url\":153},65332,\"Tensei shitara Ken deshita II - 9\",\"/media/tensei-shitara-ken-deshita-ii/9\",[155,165,174,183,192,201,210,219,228,237,246,254,263,272,281,290,299,308,317,326],{\"commentsCount\":156,\"createdAt\":157,\"id\":158,\"media\":159,\"number\":163,\"publishedAt\":164},77,\"2026-11-29 17:18:42.387815+00\",60898,{\"id\":160,\"slug\":161,\"title\":162},4469,\"dark-summoner-to-dekiteiru\",\"Dark Summoner to Dekiteiru\",9,\"2026-11-29 17:19:45.15+00\",{\"commentsCount\":166,\"createdAt\":167,\"id\":168,\"media\":169,\"number\":163,\"publishedAt\":173},14,\"2026-11-29 16:27:05.372789+00\",60897,{\"id\":170,\"slug\":171,\"title\":172},4467,\"hotel-inhumans-2nd-season\",\"Hotel Inhumans 2nd Season\",\"2026-11-29 16:28:09.357+00\",{\"commentsCount\":175,\"createdAt\":176,\"id\":177,\"media\":178,\"number\":163,\"publishedAt\":182},12,\"2026-11-29 16:15:44.534717+00\",60896,{\"id\":179,\"slug\":180,\"title\":181},4468,\"kanata-kara\",\"Kanata kara\",\"2026-11-29 16:16:54.508+00\",{\"commentsCount\":184,\"createdAt\":185,\"id\":186,\"media\":187,\"number\":36,\"publishedAt\":191},186,\"2026-11-29 16:14:16.219993+00\",60895,{\"id\":188,\"slug\":189,\"title\":190},4495,\"dragon-ball-super-beerus\",\"Dragon Ball Super: Beerus\",\"2026-11-29 16:15:24.322+00\",{\"commentsCount\":193,\"createdAt\":194,\"id\":195,\"media\":196,\"number\":17,\"publishedAt\":200},56,\"2026-11-29 15:17:36.917072+00\",60894,{\"id\":197,\"slug\":198,\"title\":199},4440,\"tensei-kizoku-kantei-skill-de-nariagaru-3rd-season\",\"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season\",\"2026-11-29 15:18:40.029+00\",{\"commentsCount\":202,\"createdAt\":203,\"id\":204,\"media\":205,\"number\":163,\"publishedAt\":209},23,\"2026-11-29 15:08:19.198322+00\",60893,{\"id\":206,\"slug\":207,\"title\":208},4463,\"tank-chair\",\"Tank Chair\",\"2026-11-29 15:09:25.924+00\",{\"commentsCount\":211,\"createdAt\":212,\"id\":213,\"media\":214,\"number\":163,\"publishedAt\":218},48,\"2026-11-29 15:07:34.59867+00\",60892,{\"id\":215,\"slug\":216,\"title\":217},4466,\"yowaki-max-reijou-nanoni-ratsuwan-konyakusha-sama-no-kake-ni-notte-shimatta\",\"Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta\",\"2026-11-29 15:08:37.229+00\",{\"commentsCount\":220,\"createdAt\":221,\"id\":222,\"media\":223,\"number\":17,\"publishedAt\":227},143,\"2026-11-29 15:07:16.911027+00\",60891,{\"id\":224,\"slug\":225,\"title\":226},4439,\"tempal-item-no-chikara\",\"Tempal: Item no Chikara\",\"2026-11-29 15:08:22.696+00\",{\"commentsCount\":229,\"createdAt\":230,\"id\":231,\"media\":232,\"number\":36,\"publishedAt\":236},153,\"2026-11-29 15:06:11.020916+00\",60890,{\"id\":233,\"slug\":234,\"title\":235},4494,\"shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku\",\"Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku\",\"2026-11-29 15:07:14.999+00\",{\"commentsCount\":238,\"createdAt\":239,\"id\":240,\"media\":241,\"number\":163,\"publishedAt\":245},107,\"2026-11-29 15:02:37.36338+00\",60889,{\"id\":242,\"slug\":243,\"title\":244},4465,\"mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai\",\"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai\",\"2026-11-29 15:03:40.73+00\",{\"commentsCount\":163,\"createdAt\":247,\"id\":248,\"media\":249,\"number\":163,\"publishedAt\":253},\"2026-11-29 15:02:13.31805+00\",60888,{\"id\":250,\"slug\":251,\"title\":252},4464,\"ojisan-wa-kawaii-mono-ga-osuki\",\"Ojisan wa Kawaii Mono ga Osuki.\",\"2026-11-29 15:03:16.355+00\",{\"commentsCount\":255,\"createdAt\":256,\"id\":257,\"media\":258,\"number\":36,\"publishedAt\":262},20,\"2026-11-29 10:08:56.988749+00\",60887,{\"id\":259,\"slug\":260,\"title\":261},4493,\"diamond-no-ace-act-ii-second-season-part-2\",\"Diamond no Ace: Act II Second Season Part 2\",\"2026-11-29 10:10:01.49+00\",{\"commentsCount\":264,\"createdAt\":265,\"id\":266,\"media\":267,\"number\":163,\"publishedAt\":271},83,\"2026-11-29 10:06:56.907858+00\",60886,{\"id\":268,\"slug\":269,\"title\":270},4462,\"ao-ashi-season-2\",\"Ao Ashi Season 2\",\"2026-11-29 10:08:00.544+00\",{\"commentsCount\":273,\"createdAt\":274,\"id\":275,\"media\":276,\"number\":36,\"publishedAt\":280},37,\"2026-11-29 10:05:01.715302+00\",60885,{\"id\":277,\"slug\":278,\"title\":279},4492,\"yozakura-san-chi-no-daisakusen-2nd-season-part-2\",\"Yozakura-san Chi no Daisakusen 2nd Season Part 2\",\"2026-11-29 10:06:05.438+00\",{\"commentsCount\":282,\"createdAt\":283,\"id\":284,\"media\":285,\"number\":36,\"publishedAt\":289},95,\"2026-11-29 10:03:57.186897+00\",60884,{\"id\":286,\"slug\":287,\"title\":288},4461,\"ao-no-hako-season-2\",\"Ao no Hako Season 2\",\"2026-11-29 10:05:01.051+00\",{\"commentsCount\":291,\"createdAt\":292,\"id\":293,\"media\":294,\"number\":163,\"publishedAt\":298},166,\"2026-11-28 18:08:35.474759+00\",60883,{\"id\":295,\"slug\":296,\"title\":297},4458,\"kashita-maryoku-wa-revo-barai-de-kyousei-choushuu\",\"Kashita Maryoku wa \\\"Revo Barai\\\" de Kyousei Choushuu\",\"2026-11-28 18:09:39.592+00\",{\"commentsCount\":300,\"createdAt\":301,\"id\":302,\"media\":303,\"number\":36,\"publishedAt\":307},15,\"2026-11-28 17:20:07.981491+00\",60882,{\"id\":304,\"slug\":305,\"title\":306},4491,\"kyoufu-collector\",\"Kyoufu Collector\",\"2026-11-28 17:21:11.485+00\",{\"commentsCount\":309,\"createdAt\":310,\"id\":311,\"media\":312,\"number\":163,\"publishedAt\":316},108,\"2026-11-28 17:18:59.702426+00\",60881,{\"id\":313,\"slug\":314,\"title\":315},4456,\"ranma-2024-3rd-season\",\"Ranma ½ (2024) 3rd Season\",\"2026-11-28 17:20:04.424+00\",{\"commentsCount\":318,\"createdAt\":319,\"id\":320,\"media\":321,\"number\":17,\"publishedAt\":325},55,\"2026-11-28 16:41:04.660364+00\",60880,{\"id\":322,\"slug\":323,\"title\":324},4453,\"magicalexplorer\",\"Magical★Explorer\",\"2026-11-28 16:42:14.671+00\",{\"commentsCount\":327,\"createdAt\":328,\"id\":329,\"media\":330,\"number\":163,\"publishedAt\":334},28,\"2026-11-28 16:12:07.118002+00\",60879,{\"id\":331,\"slug\":332,\"title\":333},4452,\"vertex-force\",\"Vertex Force\",\"2026-11-28 16:13:13.206+00\",[336,345,352,361,368,375,382,386,390,394,398,402,409,416,423,430,437,444,451,458],{\"category\":337,\"createdAt\":340,\"id\":341,\"poster\":61,\"slug\":342,\"synopsis\":343,\"title\":344},{\"id\":338,\"name\":339},5,\"ONA\",\"2026-11-26 13:50:41.078077+00\",4501,\"fool-night\",\"Kamiya ha llegado al límite de sus fuerzas. Su madre está enferma y el salario de su trabajo apenas alcanza para pagar sus medicamentos, y mucho menos para cubrir los gastos de alimentación. Sin apenas alternativas, empieza a considerar la \\\"transfloración\\\", un proceso capaz de cambiarle la vida por completo. Dispuesto a sacrificar su propio cuerpo a cambio de una recompensa económica, Kamiya está a punto de adentrarse en una experiencia que pondrá a prueba los límites de la humanidad en una sociedad cada vez más deshumanizada.\",\"Fool Night\",{\"category\":346,\"createdAt\":347,\"id\":348,\"poster\":61,\"slug\":349,\"synopsis\":350,\"title\":351},{\"id\":338,\"name\":339},\"2026-11-06 13:09:41.518157+00\",4500,\"demons-crest\",\"Yuuma Ashihara, un alumno de sexto de primaria, y su hermana gemela, Sawa, comienzan a jugar Actual Magic, un nuevo videojuego de rol multijugador masivo en línea (MMORPG) de realidad virtual. De forma repentina, el juego y el mundo real empiezan a fusionarse en un terrorífico juego de supervivencia a vida o muerte.\",\"Demons' Crest\",{\"category\":353,\"createdAt\":356,\"id\":357,\"poster\":61,\"slug\":358,\"synopsis\":359,\"title\":360},{\"id\":354,\"name\":355},4,\"Especial\",\"2026-10-25 15:27:18.880914+00\",4499,\"watashi-no-shiawase-na-kekkon-special\",\"Nuevo proyecto animado de Watashi no Shiawase na Kekkon.\",\"Watashi no Shiawase na Kekkon Special\",{\"category\":362,\"createdAt\":363,\"id\":364,\"poster\":61,\"slug\":365,\"synopsis\":366,\"title\":367},{\"id\":338,\"name\":339},\"2026-10-20 13:19:48.750259+00\",4498,\"cyberpunk-edgerunners-2\",\"Secuela de  Cyberpunk: Edgerunners.\",\"Cyberpunk: Edgerunners 2\",{\"category\":369,\"createdAt\":370,\"id\":371,\"poster\":61,\"slug\":372,\"synopsis\":373,\"title\":374},{\"id\":4,\"name\":5},\"2026-10-13 16:02:57.898736+00\",4497,\"dark-machine-the-animation\",\"El popular deporte electrónico DARK MACHINE cautiva a personas de todo el mundo y ha transformado la economía de Japón, donde existe una zona económica exclusiva llamada \\\"Golden Valley\\\" (Valle Dorado). Ajima es el séptimo \\\"Senki\\\" —un título otorgado al jugador más fuerte del juego— y controla de hecho la región a través de DARK MACHINE.\\n\\nEl protagonista, Kairi, llega a Golden Valley con las últimas palabras de su difunto abuelo en mente: \\\"Encuentra a Senki\\\". Entonces se topa con una joven llamada Rudora, a quien persigue un subordinado de Ajima. Kairi se convierte en jugador de DARK MACHINE tras conectarse con Rudora, y su talento florece con cada feroz batalla.\\n\\n¿Podrá Kairi enfrentarse a Senki y forjar su propio destino? Su batalla para alcanzar la cima de DARK MACHINE comienza ahora.\",\"Dark Machine: The Animation\",{\"category\":376,\"createdAt\":377,\"id\":378,\"poster\":61,\"slug\":379,\"synopsis\":380,\"title\":381},{\"id\":4,\"name\":5},\"2026-10-13 16:00:55.2468+00\",4496,\"chitose-kun-wa-ramune-bin-no-naka-part-2\",\"Segunda parte de Chitose-kun wa Ramune Bin no Naka.\",\"Chitose-kun wa Ramune Bin no Naka Part 2\",{\"category\":383,\"createdAt\":384,\"id\":188,\"poster\":61,\"slug\":189,\"synopsis\":385,\"title\":190},{\"id\":4,\"name\":5},\"2026-10-11 16:04:46.851638+00\",\"Dragon Ball Super: Beerus es una versión mejorada, remasterizada y con animación renovada de los primeros arcos de la serie original de Dragon Ball Super.\",{\"category\":387,\"createdAt\":388,\"id\":233,\"poster\":61,\"slug\":234,\"synopsis\":389,\"title\":235},{\"id\":4,\"name\":5},\"2026-10-11 15:10:51.68119+00\",\"Makoto Takatsuki, estudiante de preparatoria y aficionado a los videojuegos, muere en un accidente y despierta en otro mundo junto a sus compañeros. Sin embargo, al no obtener habilidades especiales, decide convertirse en aprendiz de magia.\\n\\nEntonces, Noa, una diosa menor, se le aparece. Tras suplicarle, decide convertirse en su primer creyente. ¡El chico más débil de la clase se convierte en el más fuerte junto a la diosa menor en esta fantasía de otro mundo!\",{\"category\":391,\"createdAt\":392,\"id\":259,\"poster\":61,\"slug\":260,\"synopsis\":393,\"title\":261},{\"id\":4,\"name\":5},\"2026-10-11 09:48:31.018585+00\",\"Segunda parte de Diamond no Ace: Act II Second Season.\",{\"category\":395,\"createdAt\":396,\"id\":277,\"poster\":61,\"slug\":278,\"synopsis\":397,\"title\":279},{\"id\":4,\"name\":5},\"2026-10-11 09:43:41.990193+00\",\"Segunda parte de  Yozakura-san Chi no Daisakusen 2nd Season.\",{\"category\":399,\"createdAt\":400,\"id\":304,\"poster\":61,\"slug\":305,\"synopsis\":401,\"title\":306},{\"id\":4,\"name\":5},\"2026-10-10 12:34:11.233263+00\",\"La historia sigue a Fushigi Chino, un joven interesado en las leyendas urbanas. El internet y el mundo real se llenan de creepypastas, avistamientos paranormales y desapariciones que la mayoría toma como simples bromas o rumores. Sin embargo, las personas desafortunadas descubren que estas leyendas son reales.\\nPara cambiar su destino, Fushigi viaja por todo Japón investigando estos fenómenos con un objetivo claro: encontrar a su hermana gemela, Himitsu (quien lleva capucha negra y tiene la capacidad de manifestar lo sobrenatural). En su travesía va acompañado de Jimmy, un fotógrafo que fue transformado en perro tras un misterioso incidente.\",{\"category\":403,\"createdAt\":404,\"id\":405,\"poster\":61,\"slug\":406,\"synopsis\":407,\"title\":408},{\"id\":4,\"name\":5},\"2026-10-10 12:28:54.732779+00\",4490,\"shuiro-no-kamen\",\"La máscara trae consigo la calamidad. La máscara se regocija en la matanza. La máscara tiene voluntad propia... Perú, un mercader de máscaras ambulante, posee la habilidad de crear misteriosas máscaras que otorgan poderes únicos a quienes las usan. En una ciudad envuelta en una atmósfera inquietante, conoce a Sonah, una misteriosa joven. A medida que se revelan secretos y surgen conflictos internos, ¡un joven da sus primeros pasos! ¡Sumérgete en una emocionante fantasía de batalla de máscaras!\",\"Shuiro no Kamen\",{\"category\":410,\"createdAt\":411,\"id\":412,\"poster\":61,\"slug\":413,\"synopsis\":414,\"title\":415},{\"id\":4,\"name\":5},\"2026-10-09 12:55:41.812543+00\",4489,\"hotaru-no-yomeiri\",\"Satoko, la hija mayor de la honorable familia Kirigaya, ha recibido numerosas propuestas de matrimonio de hombres cautivados por su belleza y gracia. Sin embargo, las ha rechazado todas debido a una cardiopatía secreta. A pesar de su condición, Satoko aún desea encontrar un esposo para tranquilizar a su querido padre.\\n\\nDurante un paseo, Satoko es secuestrada por un grupo de mercenarios, entre ellos Shinpei Gotou, un legendario asesino encargado de ejecutarla. Satoko intenta sobornar a Gotou para que la libere, pero fracasa. Sin más opciones, Satoko se arriesga: fingiendo amor a primera vista, le pide matrimonio.\\n\\nInesperadamente, Gotou acepta y jura protegerla. Mientras la pareja escapa hacia la libertad, Satoko lucha por mantener la farsa y comprender al misterioso hombre con el que se ha fugado.\",\"Hotaru no Yomeiri\",{\"category\":417,\"createdAt\":418,\"id\":419,\"poster\":61,\"slug\":420,\"synopsis\":421,\"title\":422},{\"id\":4,\"name\":5},\"2026-10-09 12:45:11.772742+00\",4488,\"toaru-anbu-no-item\",\"En Ciudad Academia, donde las habilidades sobrenaturales forman parte de la ciencia cotidiana, la paz de la ciudad se mantiene gracias a una fuerza invisible: el lado oscuro. Entre los agentes secretos se encuentra ITEM, una unidad de élite de cuatro miembros. Con las habilidades de rastreo de Rikou Takitsubo, la pericia en explosivos de Frenda Seivelun, la defensa impenetrable de Saiai Kinuhata y el poder abrumador de Shizuri Mugino, una de las siete espers de Nivel 5 de Ciudad Academia, se mueven por los bajos fondos de la ciudad, llevando a cabo misiones secretas que nunca llegan a los titulares.\\n\\nA medida que se desarrolla su última misión, el equipo actúa con precisión, sin saber que sus acciones están preparando el terreno para una tragedia que pondrá a prueba sus lazos de confianza, amistad y supervivencia en la implacable oscuridad de Ciudad Academia.\",\"Toaru Anbu no Item\",{\"category\":424,\"createdAt\":425,\"id\":426,\"poster\":61,\"slug\":427,\"synopsis\":428,\"title\":429},{\"id\":4,\"name\":5},\"2026-10-08 13:56:39.230386+00\",4487,\"hyouken-no-majutsushi-ga-sekai-wo-suberu-ii\",\"Segunda temporada de Hyouken no Majutsushi ga Sekai wo Suberu.\",\"Hyouken no Majutsushi ga Sekai wo Suberu II\",{\"category\":431,\"createdAt\":432,\"id\":433,\"poster\":61,\"slug\":434,\"synopsis\":435,\"title\":436},{\"id\":4,\"name\":5},\"2026-10-08 13:51:33.996253+00\",4486,\"tetsuryou-meet-with-tetsudou-musume\",\"Misaki, una estudiante universitaria, agobiada por la rutina diaria e insegura sobre su futuro, anhela aventuras y algo que la apasione de verdad.\\n\\nAl comenzar el nuevo día en el campus, los miembros del Club de Viajes en Tren (conocido comúnmente como el Club Tetsuryo) la invitan a unirse. Al adentrarse en el mundo ferroviario, el corazón de Misaki late con emoción ante el viaje que le espera.\",\"Tetsuryou! Meet with Tetsudou Musume\",{\"category\":438,\"createdAt\":439,\"id\":440,\"poster\":61,\"slug\":441,\"synopsis\":442,\"title\":443},{\"id\":4,\"name\":5},\"2026-10-07 12:45:10.459968+00\",4485,\"kikansha-no-mahou-wa-tokubetsu-desu-2nd-season\",\"Segunda temporada de Kikansha no Mahou wa Tokubetsu desu.\",\"Kikansha no Mahou wa Tokubetsu desu 2nd Season\",{\"category\":445,\"createdAt\":446,\"id\":447,\"poster\":61,\"slug\":448,\"synopsis\":449,\"title\":450},{\"id\":4,\"name\":5},\"2026-10-07 12:38:39.168626+00\",4484,\"juuou-mujin-dandivine\",\"Han pasado veinte años desde que el robot combinable Dandivine derrotó a los misteriosos invasores conocidos como los Aposdoll. Con la amenaza eliminada, el mundo ha disfrutado de una larga era de paz. Pero para el fabricante de juguetes Casga, cuya fortuna se basaba en la popularidad de los productos Dandivine, esa paz ha tenido un precio. Al haber dependido demasiado de la fama del legendario robot, la compañía ha caído en decadencia.\\n\\nDesesperado por revivir tanto a Dandivine como a su negocio en apuros, el presidente de Casga, Genjurou Shijima, sueña con el regreso del robot, incluso si eso significa perturbar la paz. Entonces, como si respondiera a su deseo, los Aposdoll reaparecen repentinamente en Tokio.\\n\\nMientras el pánico se extiende entre una población que no ha conocido más que la paz durante dos décadas, el estudiante de secundaria Gekiha Shijima es reclutado por su tío, Yuusaku Kuroiwa, el antiguo piloto principal de Dandivine. Atraído a la cabina de la legendaria máquina, Gekiha se encuentra en el centro de una nueva batalla.\\n\\n¿Por qué han regresado los Aposdolls después de tantos años? ¿Podrá Dandivine resurgir para enfrentar la amenaza? Un nuevo capítulo en la lucha por la humanidad está a punto de comenzar.\",\"Juuou Mujin Dandivine\",{\"category\":452,\"createdAt\":453,\"id\":454,\"poster\":61,\"slug\":455,\"synopsis\":456,\"title\":457},{\"id\":4,\"name\":5},\"2026-10-07 12:34:28.884655+00\",4483,\"magic-knight-rayearth-2026\",\"Tres chicas de instituto llamadas Hikaru, Umi y Fuu, durante una excursión escolar a la Tokyo Tower, son transportadas mágicamente al mundo fantástico de Cephiro. Allí son recibidas inmediatamente por el mago Clef, quien les explica que el mundo está muriendo después de que el sacerdote Zagato secuestrara a la princesa Princess Emeraude, cuyas plegarias mantienen el estado del mundo. Sin su canto, Cephiro está al borde del colapso. Dotadas de poderes mágicos como las Caballeras Mágicas, Hikaru, Umi y Fuu deberán aprender a trabajar juntas para sobrevivir y salvar Cephiro. Reboot de la serie anime \\\"Luchadoras de Leyenda\\\".\",\"Magic Knight Rayearth (2026)\",{\"category\":459,\"createdAt\":460,\"id\":461,\"poster\":61,\"slug\":462,\"synopsis\":463,\"title\":464},{\"id\":4,\"name\":5},\"2026-10-07 12:30:16.150741+00\",4482,\"sekai-saikyou-no-majo-hajimemashita\",\"Cuando Lorna manifiesta una habilidad completamente inútil, su familia la considera una vergüenza y la echan de casa. Sin dinero ni comida, está a punto de tocar fondo. Pero entonces, descubre cómo usar su supuesta habilidad inútil de rango SSS, \\\"Internet\\\". Este talento excepcional le permite obtener una cantidad ilimitada de objetos valiosos y adquirir fácilmente equipo raro. Armada con un conocimiento casi divino, ¡Lorna puede hacer lo que quiera! Si tan solo pudiera averiguar qué significa \\\"lmfao\\\"...\",\"Sekai Saikyou no Majo, Hajimemashita\",[466,478,487,496,502,508,514,520,526,532,541,550],{\"author\":467,\"createdAt\":471,\"id\":472,\"message\":473,\"thread\":474},{\"avatar\":468,\"id\":469,\"username\":470},\"3b731a7353fcb40ec5afbbf4c2145258\",2522,\"Nico865\",\"2026-11-27 15:51:27.530788+00\",797937,\"Si tuvieran redes sociales serian así jajajajaja 🖼️\",{\"id\":475,\"title\":476,\"url\":477},65356,\"Kusuriya no Hitorigoto 3rd Season - 9\",\"/media/kusuriya-no-hitorigoto-3rd-season/9\",{\"author\":479,\"createdAt\":483,\"id\":484,\"message\":485,\"thread\":486},{\"avatar\":480,\"id\":481,\"username\":482},\"e47b836c2c219c999dae89b56fcbc185\",133265,\"Rodolfo-5078\",\"2026-11-28 15:12:35.640235+00\",799399,\"Visual/Ilustracion compartida en X... 💙💙 🖼️\",{\"id\":102,\"title\":103,\"url\":104},{\"author\":488,\"createdAt\":492,\"id\":493,\"message\":494,\"thread\":495},{\"avatar\":489,\"id\":490,\"username\":491},\"337261d87415bd9586cb521a66117b39\",9471,\"Rodolfo5078\",\"2026-11-28 15:12:05.24316+00\",799397,\"Los top se reunen... ❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥 🖼️\",{\"id\":102,\"title\":103,\"url\":104},{\"author\":497,\"createdAt\":498,\"id\":499,\"message\":500,\"thread\":501},{\"avatar\":489,\"id\":490,\"username\":491},\"2026-11-28 15:14:00.177868+00\",799407,\"Visual/Ilustracion compartida en X... ❤️‍🔥❤️‍🔥 🖼️\",{\"id\":102,\"title\":103,\"url\":104},{\"author\":503,\"createdAt\":504,\"id\":505,\"message\":506,\"thread\":507},{\"avatar\":489,\"id\":490,\"username\":491},\"2026-11-28 15:10:06.695623+00\",799390,\"Visual especial compartida en X por nuevos productos del anime... 🖼️\",{\"id\":102,\"title\":103,\"url\":104},{\"author\":509,\"createdAt\":510,\"id\":511,\"message\":512,\"thread\":513},{\"avatar\":489,\"id\":490,\"username\":491},\"2026-11-28 15:11:29.594983+00\",799395,\"Seguimos con el desmadre entre Zenon y Yuno... ❤️‍🔥❤️‍🔥❤️‍🔥 🖼️\",{\"id\":102,\"title\":103,\"url\":104},{\"author\":515,\"createdAt\":516,\"id\":517,\"message\":518,\"thread\":519},{\"avatar\":480,\"id\":481,\"username\":482},\"2026-11-28 15:13:13.745462+00\",799404,\"Visual/Ilustracion compartida en X... 🖤🖤 🖼️\",{\"id\":102,\"title\":103,\"url\":104},{\"author\":521,\"createdAt\":522,\"id\":523,\"message\":524,\"thread\":525},{\"avatar\":489,\"id\":490,\"username\":491},\"2026-11-28 15:14:30.388821+00\",799410,\"Visual/Ilustracion compartida en X... 💚💚 🖼️\",{\"id\":102,\"title\":103,\"url\":104},{\"author\":527,\"createdAt\":528,\"id\":529,\"message\":530,\"thread\":531},{\"avatar\":489,\"id\":490,\"username\":491},\"2026-11-28 15:10:40.785225+00\",799392,\"Nuevo visual de Yuno compartido en el X... 🖼️\",{\"id\":102,\"title\":103,\"url\":104},{\"author\":533,\"createdAt\":537,\"id\":538,\"message\":539,\"thread\":540},{\"avatar\":534,\"id\":535,\"username\":536},\"cd01f744e8ff67bd96aa5599b37136de\",131692,\"NICO866\",\"2026-11-28 15:19:01.05109+00\",799420,\"Asta no pierde la oportunidad 😂😂❤️‍🔥❤️‍🔥 🖼️\",{\"id\":102,\"title\":103,\"url\":104},{\"author\":542,\"createdAt\":543,\"id\":544,\"message\":545,\"thread\":546},{\"avatar\":468,\"id\":469,\"username\":470},\"2026-11-24 15:53:03.059906+00\",794107,\"Casos de la vida real y termina siendo un Puzzle jajajajajaja🖼️\",{\"id\":547,\"title\":548,\"url\":549},65323,\"Chii Fuyo - 8\",\"/media/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaijo-dekiru-kedo-nokotta-hitotachi-daijoubu/8\",{\"author\":551,\"createdAt\":552,\"id\":553,\"message\":554,\"thread\":555},{\"avatar\":468,\"id\":469,\"username\":470},\"2026-11-27 15:53:23.928223+00\",797942,\"En ese momento Basen sintió el verdadero terror 🫪🫪😱😱🖼️vaya momento más incomodo, Jinshi el menos tóxico ya se inventó tremenda telenovela en su cabeza y es...\",{\"id\":475,\"title\":476,\"url\":477}],\"uses\":{}}]}\n"
+    }
+  ],
+  "expect": [
+    {
+      "id": "latest",
+      "title": "Episodios recientes",
+      "items": [
+        {
+          "title": "Dark Summoner to Dekiteiru",
+          "kind": "show",
+          "episode": 9
+        },
+        {
+          "title": "Hotel Inhumans 2nd Season",
+          "kind": "show",
+          "episode": 9
+        },
+        {
+          "title": "Kanata kara",
+          "kind": "show",
+          "episode": 9
+        },
+        {
+          "title": "Dragon Ball Super: Beerus",
+          "kind": "show",
+          "episode": 8
+        },
+        {
+          "title": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+          "kind": "show",
+          "episode": 10
+        },
+        {
+          "title": "Tank Chair",
+          "kind": "show",
+          "episode": 9
+        },
+        {
+          "title": "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+          "kind": "show",
+          "episode": 9
+        },
+        {
+          "title": "Tempal: Item no Chikara",
+          "kind": "show",
+          "episode": 10
+        },
+        {
+          "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+          "kind": "show",
+          "episode": 8
+        },
+        {
+          "title": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
+          "kind": "show",
+          "episode": 9
+        },
+        {
+          "title": "Ojisan wa Kawaii Mono ga Osuki.",
+          "kind": "show",
+          "episode": 9
+        },
+        {
+          "title": "Diamond no Ace: Act II Second Season Part 2",
+          "kind": "show",
+          "episode": 8
+        },
+        {
+          "title": "Ao Ashi Season 2",
+          "kind": "show",
+          "episode": 9
+        },
+        {
+          "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+          "kind": "show",
+          "episode": 8
+        },
+        {
+          "title": "Ao no Hako Season 2",
+          "kind": "show",
+          "episode": 8
+        },
+        {
+          "title": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
+          "kind": "show",
+          "episode": 9
+        },
+        {
+          "title": "Kyoufu Collector",
+          "kind": "show",
+          "episode": 8
+        },
+        {
+          "title": "Ranma ½ (2024) 3rd Season",
+          "kind": "show",
+          "episode": 9
+        },
+        {
+          "title": "Magical★Explorer",
+          "kind": "show",
+          "episode": 10
+        },
+        {
+          "title": "Vertex Force",
+          "kind": "show",
+          "episode": 9
+        }
+      ]
+    },
+    {
+      "id": "new",
+      "title": "Animes recientes",
+      "items": [
+        {
+          "title": "Fool Night",
+          "kind": "show"
+        },
+        {
+          "title": "Demons' Crest",
+          "kind": "show"
+        },
+        {
+          "title": "Watashi no Shiawase na Kekkon Special",
+          "kind": "show"
+        },
+        {
+          "title": "Cyberpunk: Edgerunners 2",
+          "kind": "show"
+        },
+        {
+          "title": "Dark Machine: The Animation",
+          "kind": "show"
+        },
+        {
+          "title": "Chitose-kun wa Ramune Bin no Naka Part 2",
+          "kind": "show"
+        },
+        {
+          "title": "Dragon Ball Super: Beerus",
+          "kind": "show"
+        },
+        {
+          "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+          "kind": "show"
+        },
+        {
+          "title": "Diamond no Ace: Act II Second Season Part 2",
+          "kind": "show"
+        },
+        {
+          "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+          "kind": "show"
+        },
+        {
+          "title": "Kyoufu Collector",
+          "kind": "show"
+        },
+        {
+          "title": "Shuiro no Kamen",
+          "kind": "show"
+        },
+        {
+          "title": "Hotaru no Yomeiri",
+          "kind": "show"
+        },
+        {
+          "title": "Toaru Anbu no Item",
+          "kind": "show"
+        },
+        {
+          "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+          "kind": "show"
+        },
+        {
+          "title": "Tetsuryou! Meet with Tetsudou Musume",
+          "kind": "show"
+        },
+        {
+          "title": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+          "kind": "show"
+        },
+        {
+          "title": "Juuou Mujin Dandivine",
+          "kind": "show"
+        },
+        {
+          "title": "Magic Knight Rayearth (2026)",
+          "kind": "show"
+        },
+        {
+          "title": "Sekai Saikyou no Majo, Hajimemashita",
+          "kind": "show"
+        }
+      ]
+    }
+  ]
+}

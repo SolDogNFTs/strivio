@@ -1,0 +1,450 @@
+{
+  "format": 1,
+  "kind": "sections",
+  "recorded": "2026-11-30",
+  "now": 1796046251651,
+  "seed": 1,
+  "input": null,
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://anikototv.bz/ajax/home/widget/trending?page=1",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"status\":200,\"result\":\"<div class=\\\"ani items\\\">\\n            <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"7457\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/solo-leveling-season-2-arise-from-the-shadow-3eukp\\/ep-13\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/4b5ed938de41e4ff532c02c27dfd143a.jpg\\\"\\r\\n                    alt=\\\"Solo Leveling Season 2: Arise from the Shadow\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 13<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 13<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>13<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/solo-leveling-season-2-arise-from-the-shadow-3eukp\\/ep-13\\\"\\r\\n                data-jp=\\\"Ore dake Level Up na Ken Season 2: Arise from the Shadow\\\">\\r\\n                Solo Leveling Season 2: Arise from the Shadow<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"1642\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/one-piece-odmau\\/ep-1180\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/f899139df5e1059396431415e770c6dd.jpg\\\"\\r\\n                    alt=\\\"One Piece\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 1180<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 1161<\\/span><\\/span>                                                    <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/one-piece-odmau\\/ep-1180\\\"\\r\\n                data-jp=\\\"One Piece\\\">\\r\\n                One Piece<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"8691\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/that-time-i-got-reincarnated-as-a-slime-season-4-0u851\\/ep-24\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/3889837143074f2ccb5989d34dc6e82b.jpg\\\"\\r\\n                    alt=\\\"That Time I Got Reincarnated as a Slime Season 4\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 24<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 24<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>24<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/that-time-i-got-reincarnated-as-a-slime-season-4-0u851\\/ep-24\\\"\\r\\n                data-jp=\\\"Tensei shitara Slime Datta Ken 4th Season\\\">\\r\\n                That Time I Got Reincarnated as a Slime Season 4<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"8800\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/mushoku-tensei-jobless-reincarnation-season-3\\/ep-14\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/611a1a4eb05e5e111d7e0ff2f7d7b3cd.png\\\"\\r\\n                    alt=\\\"Mushoku Tensei: Jobless Reincarnation Season 3\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 14<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 14<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>14<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/mushoku-tensei-jobless-reincarnation-season-3\\/ep-14\\\"\\r\\n                data-jp=\\\"Mushoku Tensei III: Isekai Ittara Honki Dasu\\\">\\r\\n                Mushoku Tensei: Jobless Reincarnation Season 3<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"8839\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/black-clover-season-2\\/ep-9\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/e7093313bd18aab07f36fbb18a54fdf7.jpg\\\"\\r\\n                    alt=\\\"Black Clover Season 2\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 9<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 7<\\/span><\\/span>                                                    <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/black-clover-season-2\\/ep-9\\\"\\r\\n                data-jp=\\\"Black Clover 2nd Season\\\">\\r\\n                Black Clover Season 2<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"1057\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/bleach-yaa9n\\/ep-366\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/d58072be2820e8682c0a27c0518e805e.jpg\\\"\\r\\n                    alt=\\\"Bleach\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 366<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 366<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>366<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/bleach-yaa9n\\/ep-366\\\"\\r\\n                data-jp=\\\"Bleach\\\">\\r\\n                Bleach<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"7498\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/sakamoto-days-sfdxz\\/ep-11\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/908e9281295d180348ec77afe6be6b01.jpg\\\"\\r\\n                    alt=\\\"Sakamoto Days\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 11<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 11<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>11<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/sakamoto-days-sfdxz\\/ep-11\\\"\\r\\n                data-jp=\\\"Sakamoto Days\\\">\\r\\n                Sakamoto Days<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"8972\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/bleach-thousand-year-blood-war-the-calamity-752db\\/ep-10\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/ba3d8556d0fe1001c8e9bc0c667d3ee0.jpg\\\"\\r\\n                    alt=\\\"Bleach: Thousand-Year Blood War - The Calamity\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 10<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 9<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>10<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/bleach-thousand-year-blood-war-the-calamity-752db\\/ep-10\\\"\\r\\n                data-jp=\\\"Bleach: Sennen Kessen-hen - Kashin-tan\\\">\\r\\n                Bleach: Thousand-Year Blood War - The Calamity<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"1498\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/naruto-shippuden-c8gov\\/ep-500\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/82cec96096d4281b7c95cd7e74623496.jpg\\\"\\r\\n                    alt=\\\"Naruto: Shippuden\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 500<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 500<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>500<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/naruto-shippuden-c8gov\\/ep-500\\\"\\r\\n                data-jp=\\\"Naruto: Shippuuden\\\">\\r\\n                Naruto: Shippuden<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"8738\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/re-zero-starting-life-in-another-world-season-4-4hk9h\\/ep-19\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/72a7dd9f91089b8fabd3edc4c9db7ed1.jpg\\\"\\r\\n                    alt=\\\"Re:ZERO -Starting Life in Another World- Season 4\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 19<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 19<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>19<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/re-zero-starting-life-in-another-world-season-4-4hk9h\\/ep-19\\\"\\r\\n                data-jp=\\\"Re:Zero kara Hajimeru Isekai Seikatsu 4th Season\\\">\\r\\n                Re:ZERO -Starting Life in Another World- Season 4<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"2121\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/black-clover-g7tjy\\/ep-170\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/8208974663db80265e9bfe7b222dcb18.jpg\\\"\\r\\n                    alt=\\\"Black Clover\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 170<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 170<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>170<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/black-clover-g7tjy\\/ep-170\\\"\\r\\n                data-jp=\\\"Black Clover\\\">\\r\\n                Black Clover<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"8903\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/the-exiled-heavy-knight-knows-how-to-game-the-system\\/ep-22\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/81d8f6bc61e91eeecbb1e08f767c475a.jpg\\\"\\r\\n                    alt=\\\"The Exiled Heavy Knight Knows How to Game the System\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 22<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 20<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>26<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/the-exiled-heavy-knight-knows-how-to-game-the-system\\/ep-22\\\"\\r\\n                data-jp=\\\"Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru\\\">\\r\\n                The Exiled Heavy Knight Knows How to Game the System<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n<\\/div>\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://anikototv.bz/ajax/home/widget/updated-dub?page=1",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"status\":200,\"result\":\"<div class=\\\"ani items\\\">\\n            <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9055\\\">\\r\\n                            <div class=\\\"adult\\\"><\\/div>\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/i-m-dating-a-dark-summoner-3cccf\\/ep-9\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/e9c040c40404d9dc8afaf3905f689528.jpg\\\"\\r\\n                    alt=\\\"I&#039;m Dating a Dark Summoner\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 9<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 4<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>12<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">ONA<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/i-m-dating-a-dark-summoner-3cccf\\/ep-9\\\"\\r\\n                data-jp=\\\"Dark Summoner to Dekiteiru\\\">\\r\\n                I&#039;m Dating a Dark Summoner<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"6989\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/battle-through-the-heavens-5th-season-1fbus\\/ep-219\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/f41ba39ddd5e6fba9016468c5964b05a.jpg\\\"\\r\\n                    alt=\\\"Battle Through The Heavens 5th Season\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 219<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 52<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>292<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">ONA<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/battle-through-the-heavens-5th-season-1fbus\\/ep-219\\\"\\r\\n                data-jp=\\\"Doupo Cangqiong: Nian Fan\\\">\\r\\n                Battle Through The Heavens 5th Season<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9080\\\">\\r\\n                            <div class=\\\"adult\\\"><\\/div>\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/now-that-i-can-control-reality-with-a-mouse-cursor-i-m-gonna-click-away-on-the-girls-07a0a\\/ep-7\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/6781c76850733fab7781b19ac9ddc7a5.jpg\\\"\\r\\n                    alt=\\\"Now That I Can Control Reality with a Mouse Cursor, I&#039;m Gonna Click Away on the Girls!\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 7<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 7<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>8<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">ONA<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/now-that-i-can-control-reality-with-a-mouse-cursor-i-m-gonna-click-away-on-the-girls-07a0a\\/ep-7\\\"\\r\\n                data-jp=\\\"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu\\\">\\r\\n                Now That I Can Control Reality with a Mouse Cursor, I&#039;m Gonna Click Away on the Girls!<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9040\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/dragon-ball-super-beerus-353c1\\/ep-8\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/980a4b7efc13f21e486a24b330c4e227.jpg\\\"\\r\\n                    alt=\\\"Dragon Ball Super: Beerus\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 8<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 3<\\/span><\\/span>                                                    <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/dragon-ball-super-beerus-353c1\\/ep-8\\\"\\r\\n                data-jp=\\\"Dragon Ball Super: Beerus\\\">\\r\\n                Dragon Ball Super: Beerus<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9032\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-world-season-3-2b19b\\/ep-10\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/af057140b8b9b27a9085b0f431955950.jpg\\\"\\r\\n                    alt=\\\"As a Reincarnated Aristocrat, I&#039;ll Use My Appraisal Skill to Rise in the World Season 3\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 10<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 8<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>12<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-world-season-3-2b19b\\/ep-10\\\"\\r\\n                data-jp=\\\"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season\\\">\\r\\n                As a Reincarnated Aristocrat, I&#039;ll Use My Appraisal Skill to Rise in the World Season 3<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9076\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/tank-chair-22bcb\\/ep-9\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/e39cd177e0583c3bfac85ea8d01db762.jpg\\\"\\r\\n                    alt=\\\"Tank Chair\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 9<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 9<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>12<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/tank-chair-22bcb\\/ep-9\\\"\\r\\n                data-jp=\\\"Tank Chair\\\">\\r\\n                Tank Chair<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9030\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/overgeared-a487c\\/ep-10\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/d6fc82da38d7cfe2684e9db6265b295d.jpg\\\"\\r\\n                    alt=\\\"Overgeared\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 10<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 10<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>12<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/overgeared-a487c\\/ep-10\\\"\\r\\n                data-jp=\\\"Tempal: Item no Chikara\\\">\\r\\n                Overgeared<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9074\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/full-clearing-another-world-under-a-goddess-with-zero-believers-e35bd\\/ep-8\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/83fedd9f4ba7ba74e4774b0ab142b915.jpg\\\"\\r\\n                    alt=\\\"Full Clearing Another World under a Goddess with Zero Believers\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 8<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 5<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>12<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/full-clearing-another-world-under-a-goddess-with-zero-believers-e35bd\\/ep-8\\\"\\r\\n                data-jp=\\\"Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku\\\">\\r\\n                Full Clearing Another World under a Goddess with Zero Believers<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9051\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-8e842\\/ep-9\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/310131b9f017befa2f65a09ef54bfb8a.jpg\\\"\\r\\n                    alt=\\\"Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 9<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 9<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>13<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-8e842\\/ep-9\\\"\\r\\n                data-jp=\\\"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai\\\">\\r\\n                Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"8872\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/aoashi-2nd-season\\/ep-9\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/757568f468515505024c9d2f9c47cb17.jpg\\\"\\r\\n                    alt=\\\"Aoashi 2nd Season\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 9<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 6<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>24<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/aoashi-2nd-season\\/ep-9\\\"\\r\\n                data-jp=\\\"Aoashi 2nd Season\\\">\\r\\n                Aoashi 2nd Season<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"8853\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/blue-box-season-2\\/ep-8\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/6defda14c531dd74b2bab5102478163a.jpg\\\"\\r\\n                    alt=\\\"Blue Box Season 2\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 8<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 8<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>12<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/blue-box-season-2\\/ep-8\\\"\\r\\n                data-jp=\\\"Ao no Hako Season 2\\\">\\r\\n                Blue Box Season 2<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9125\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/white-cat-legend-season-3-0142a\\/ep-16\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/50e0abf297a14f0ff5e4f930b0186d13.jpg\\\"\\r\\n                    alt=\\\"White Cat Legend Season 3\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 16<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 1<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>16<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">ONA<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/white-cat-legend-season-3-0142a\\/ep-16\\\"\\r\\n                data-jp=\\\"Da Li Si Rizhi 3rd Season\\\">\\r\\n                White Cat Legend Season 3<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n<\\/div>\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://anikototv.bz/ajax/home/widget/updated-sub?page=1",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"status\":200,\"result\":\"<div class=\\\"ani items\\\">\\n            <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9726\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/bonjoursweet-love-patisserie-f45d2\\/ep-12\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/e53911ca61c8ea764e2d09e5ad52a8f6.jpg\\\"\\r\\n                    alt=\\\"Bonjour\\u266aSweet Love Patisserie\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 12<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>24<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">ONA<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/bonjoursweet-love-patisserie-f45d2\\/ep-12\\\"\\r\\n                data-jp=\\\"Bonjour\\u266aKoiaji P\\u00e2tisserie\\\">\\r\\n                Bonjour\\u266aSweet Love Patisserie<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9631\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/tomb-of-fallen-gods-3rd-season-a281e\\/ep-37\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/6f5d66a2f09f4f835c35e047386e542b.jpg\\\"\\r\\n                    alt=\\\"Tomb of Fallen Gods 3rd Season\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 37<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>52<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">ONA<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/tomb-of-fallen-gods-3rd-season-a281e\\/ep-37\\\"\\r\\n                data-jp=\\\"Shen Mu: Nian Fan\\\">\\r\\n                Tomb of Fallen Gods 3rd Season<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9703\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/magical-suite-prism-nana-537be\\/ep-4\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/61d0502d73dda0318fcca84654972de5.jpg\\\"\\r\\n                    alt=\\\"Magical Suite Prism Nana\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 4<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>7<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">OVA<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/magical-suite-prism-nana-537be\\/ep-4\\\"\\r\\n                data-jp=\\\"Magical Suite Prism Nana\\\">\\r\\n                Magical Suite Prism Nana<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"8891\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/above-myriads\\/ep-14\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/156444ebc2d8ac646a1d887b0d2a7f31.jpg\\\"\\r\\n                    alt=\\\"Above Myriads\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 14<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>14<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">ONA<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/above-myriads\\/ep-14\\\"\\r\\n                data-jp=\\\"Wan Ren Zhi Shang\\\">\\r\\n                Above Myriads<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9055\\\">\\r\\n                            <div class=\\\"adult\\\"><\\/div>\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/i-m-dating-a-dark-summoner-3cccf\\/ep-9\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/e9c040c40404d9dc8afaf3905f689528.jpg\\\"\\r\\n                    alt=\\\"I&#039;m Dating a Dark Summoner\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 9<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 4<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>12<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">ONA<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/i-m-dating-a-dark-summoner-3cccf\\/ep-9\\\"\\r\\n                data-jp=\\\"Dark Summoner to Dekiteiru\\\">\\r\\n                I&#039;m Dating a Dark Summoner<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9086\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/hotel-inhumans-season-2-4d9fe\\/ep-9\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/f8d93755875bbc5423355a5afa8b5774.jpg\\\"\\r\\n                    alt=\\\"Hotel Inhumans Season 2\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 9<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>13<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/hotel-inhumans-season-2-4d9fe\\/ep-9\\\"\\r\\n                data-jp=\\\"Hotel Inhumans 2nd Season\\\">\\r\\n                Hotel Inhumans Season 2<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"6989\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/battle-through-the-heavens-5th-season-1fbus\\/ep-219\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/f41ba39ddd5e6fba9016468c5964b05a.jpg\\\"\\r\\n                    alt=\\\"Battle Through The Heavens 5th Season\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 219<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 52<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>292<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">ONA<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/battle-through-the-heavens-5th-season-1fbus\\/ep-219\\\"\\r\\n                data-jp=\\\"Doupo Cangqiong: Nian Fan\\\">\\r\\n                Battle Through The Heavens 5th Season<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9080\\\">\\r\\n                            <div class=\\\"adult\\\"><\\/div>\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/now-that-i-can-control-reality-with-a-mouse-cursor-i-m-gonna-click-away-on-the-girls-07a0a\\/ep-7\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/6781c76850733fab7781b19ac9ddc7a5.jpg\\\"\\r\\n                    alt=\\\"Now That I Can Control Reality with a Mouse Cursor, I&#039;m Gonna Click Away on the Girls!\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 7<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 7<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>8<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">ONA<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/now-that-i-can-control-reality-with-a-mouse-cursor-i-m-gonna-click-away-on-the-girls-07a0a\\/ep-7\\\"\\r\\n                data-jp=\\\"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu\\\">\\r\\n                Now That I Can Control Reality with a Mouse Cursor, I&#039;m Gonna Click Away on the Girls!<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9063\\\">\\r\\n                            <div class=\\\"adult\\\"><\\/div>\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/my-girlfriend-s-friend-5cc36\\/ep-9\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/31d8e106f5c1fbda8f2ac49403b36f5f.jpg\\\"\\r\\n                    alt=\\\"My Girlfriend&#039;s Friend\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 9<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>12<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">ONA<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/my-girlfriend-s-friend-5cc36\\/ep-9\\\"\\r\\n                data-jp=\\\"Kanojo no Tomodachi\\\">\\r\\n                My Girlfriend&#039;s Friend<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"8742\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/in-search-of-gods-wk5dc\\/ep-24\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/ad349260e620cd077c06cc4d9144f55f.jpg\\\"\\r\\n                    alt=\\\"In Search of Gods\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 24<\\/span><\\/span>                            <span class=\\\"ep-status total\\\"><span>24<\\/span><\\/span>                        <\\/div>\\r\\n                        <div class=\\\"right\\\">ONA<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/in-search-of-gods-wk5dc\\/ep-24\\\"\\r\\n                data-jp=\\\"Sou Shen Ji (ONA)\\\">\\r\\n                In Search of Gods<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9081\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/kanata-kara-c16d8\\/ep-9\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/925a724e4eeabea9a8a73962dfa06dc1.jpg\\\"\\r\\n                    alt=\\\"From Far Away, From the Other Side\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 9<\\/span><\\/span>                                                    <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/kanata-kara-c16d8\\/ep-9\\\"\\r\\n                data-jp=\\\"Kanata kara\\\">\\r\\n                From Far Away, From the Other Side<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n    <div class=\\\"item\\\">\\r\\n        <div class=\\\"ani poster\\\" data-tip=\\\"9040\\\">\\r\\n                        <a href=\\\"https:\\/\\/anikototv.bz\\/watch\\/dragon-ball-super-beerus-353c1\\/ep-8\\\">\\r\\n                <img src=\\\"https:\\/\\/cdn.anipixcdn.co\\/thumbnail\\/980a4b7efc13f21e486a24b330c4e227.jpg\\\"\\r\\n                    alt=\\\"Dragon Ball Super: Beerus\\\" \\/>\\r\\n                <div class=\\\"meta\\\">\\r\\n                    <div class=\\\"inner\\\">\\r\\n                        <div class=\\\"left\\\">\\r\\n                            <span class=\\\"ep-status sub\\\"><span> 8<\\/span><\\/span><span class=\\\"ep-status dub\\\"><span> 3<\\/span><\\/span>                                                    <\\/div>\\r\\n                        <div class=\\\"right\\\">TV<\\/div>\\r\\n                    <\\/div>\\r\\n                <\\/div>\\r\\n            <\\/a>\\r\\n        <\\/div>\\r\\n        <div class=\\\"info\\\">\\r\\n            <a class=\\\"name d-title\\\" href=\\\"https:\\/\\/anikototv.bz\\/watch\\/dragon-ball-super-beerus-353c1\\/ep-8\\\"\\r\\n                data-jp=\\\"Dragon Ball Super: Beerus\\\">\\r\\n                Dragon Ball Super: Beerus<\\/a>\\r\\n        <\\/div>\\r\\n    <\\/div>\\r\\n<\\/div>\"}"
+    }
+  ],
+  "expect": [
+    {
+      "id": "latest-sub",
+      "title": "Latest Episode (Sub)",
+      "items": [
+        {
+          "title": "Bonjour♪Sweet Love Patisserie",
+          "kind": "show",
+          "altTitles": [
+            "Bonjour♪Koiaji Pâtisserie"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/e53911ca61c8ea764e2d09e5ad52a8f6.jpg",
+          "episode": 12,
+          "audioLangs": [
+            "ja"
+          ],
+          "subLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Tomb of Fallen Gods 3rd Season",
+          "kind": "show",
+          "altTitles": [
+            "Shen Mu: Nian Fan"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/6f5d66a2f09f4f835c35e047386e542b.jpg",
+          "episode": 37,
+          "audioLangs": [
+            "ja"
+          ],
+          "subLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Magical Suite Prism Nana",
+          "kind": "show",
+          "poster": "https://cdn.anipixcdn.co/thumbnail/61d0502d73dda0318fcca84654972de5.jpg",
+          "episode": 4,
+          "audioLangs": [
+            "ja"
+          ],
+          "subLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Above Myriads",
+          "kind": "show",
+          "altTitles": [
+            "Wan Ren Zhi Shang"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/156444ebc2d8ac646a1d887b0d2a7f31.jpg",
+          "episode": 14,
+          "audioLangs": [
+            "ja"
+          ],
+          "subLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "I'm Dating a Dark Summoner",
+          "kind": "show",
+          "altTitles": [
+            "Dark Summoner to Dekiteiru"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/e9c040c40404d9dc8afaf3905f689528.jpg",
+          "episode": 9,
+          "audioLangs": [
+            "ja"
+          ],
+          "subLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Hotel Inhumans Season 2",
+          "kind": "show",
+          "altTitles": [
+            "Hotel Inhumans 2nd Season"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/f8d93755875bbc5423355a5afa8b5774.jpg",
+          "episode": 9,
+          "audioLangs": [
+            "ja"
+          ],
+          "subLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Battle Through The Heavens 5th Season",
+          "kind": "show",
+          "altTitles": [
+            "Doupo Cangqiong: Nian Fan"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/f41ba39ddd5e6fba9016468c5964b05a.jpg",
+          "episode": 219,
+          "audioLangs": [
+            "ja"
+          ],
+          "subLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Now That I Can Control Reality with a Mouse Cursor, I'm Gonna Click Away on the Girls!",
+          "kind": "show",
+          "altTitles": [
+            "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/6781c76850733fab7781b19ac9ddc7a5.jpg",
+          "episode": 7,
+          "audioLangs": [
+            "ja"
+          ],
+          "subLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "My Girlfriend's Friend",
+          "kind": "show",
+          "altTitles": [
+            "Kanojo no Tomodachi"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/31d8e106f5c1fbda8f2ac49403b36f5f.jpg",
+          "episode": 9,
+          "audioLangs": [
+            "ja"
+          ],
+          "subLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "In Search of Gods",
+          "kind": "show",
+          "altTitles": [
+            "Sou Shen Ji (ONA)"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/ad349260e620cd077c06cc4d9144f55f.jpg",
+          "episode": 24,
+          "audioLangs": [
+            "ja"
+          ],
+          "subLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "From Far Away, From the Other Side",
+          "kind": "show",
+          "altTitles": [
+            "Kanata kara"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/925a724e4eeabea9a8a73962dfa06dc1.jpg",
+          "episode": 9,
+          "audioLangs": [
+            "ja"
+          ],
+          "subLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Dragon Ball Super: Beerus",
+          "kind": "show",
+          "poster": "https://cdn.anipixcdn.co/thumbnail/980a4b7efc13f21e486a24b330c4e227.jpg",
+          "episode": 8,
+          "audioLangs": [
+            "ja"
+          ],
+          "subLangs": [
+            "en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "latest-dub",
+      "title": "Latest Episode (Dub)",
+      "items": [
+        {
+          "title": "I'm Dating a Dark Summoner",
+          "kind": "show",
+          "altTitles": [
+            "Dark Summoner to Dekiteiru"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/e9c040c40404d9dc8afaf3905f689528.jpg",
+          "episode": 4,
+          "audioLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Battle Through The Heavens 5th Season",
+          "kind": "show",
+          "altTitles": [
+            "Doupo Cangqiong: Nian Fan"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/f41ba39ddd5e6fba9016468c5964b05a.jpg",
+          "episode": 52,
+          "audioLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Now That I Can Control Reality with a Mouse Cursor, I'm Gonna Click Away on the Girls!",
+          "kind": "show",
+          "altTitles": [
+            "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/6781c76850733fab7781b19ac9ddc7a5.jpg",
+          "episode": 7,
+          "audioLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Dragon Ball Super: Beerus",
+          "kind": "show",
+          "poster": "https://cdn.anipixcdn.co/thumbnail/980a4b7efc13f21e486a24b330c4e227.jpg",
+          "episode": 3,
+          "audioLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+          "kind": "show",
+          "altTitles": [
+            "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/af057140b8b9b27a9085b0f431955950.jpg",
+          "episode": 8,
+          "audioLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Tank Chair",
+          "kind": "show",
+          "poster": "https://cdn.anipixcdn.co/thumbnail/e39cd177e0583c3bfac85ea8d01db762.jpg",
+          "episode": 9,
+          "audioLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Overgeared",
+          "kind": "show",
+          "altTitles": [
+            "Tempal: Item no Chikara"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/d6fc82da38d7cfe2684e9db6265b295d.jpg",
+          "episode": 10,
+          "audioLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Full Clearing Another World under a Goddess with Zero Believers",
+          "kind": "show",
+          "altTitles": [
+            "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/83fedd9f4ba7ba74e4774b0ab142b915.jpg",
+          "episode": 5,
+          "audioLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+          "kind": "show",
+          "altTitles": [
+            "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/310131b9f017befa2f65a09ef54bfb8a.jpg",
+          "episode": 9,
+          "audioLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Aoashi 2nd Season",
+          "kind": "show",
+          "poster": "https://cdn.anipixcdn.co/thumbnail/757568f468515505024c9d2f9c47cb17.jpg",
+          "episode": 6,
+          "audioLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "Blue Box Season 2",
+          "kind": "show",
+          "altTitles": [
+            "Ao no Hako Season 2"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/6defda14c531dd74b2bab5102478163a.jpg",
+          "episode": 8,
+          "audioLangs": [
+            "en"
+          ]
+        },
+        {
+          "title": "White Cat Legend Season 3",
+          "kind": "show",
+          "altTitles": [
+            "Da Li Si Rizhi 3rd Season"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/50e0abf297a14f0ff5e4f930b0186d13.jpg",
+          "episode": 1,
+          "audioLangs": [
+            "en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trending",
+      "title": "Trending",
+      "items": [
+        {
+          "title": "Solo Leveling Season 2: Arise from the Shadow",
+          "kind": "show",
+          "altTitles": [
+            "Ore dake Level Up na Ken Season 2: Arise from the Shadow"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/4b5ed938de41e4ff532c02c27dfd143a.jpg"
+        },
+        {
+          "title": "One Piece",
+          "kind": "show",
+          "poster": "https://cdn.anipixcdn.co/thumbnail/f899139df5e1059396431415e770c6dd.jpg"
+        },
+        {
+          "title": "That Time I Got Reincarnated as a Slime Season 4",
+          "kind": "show",
+          "altTitles": [
+            "Tensei shitara Slime Datta Ken 4th Season"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/3889837143074f2ccb5989d34dc6e82b.jpg"
+        },
+        {
+          "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
+          "kind": "show",
+          "altTitles": [
+            "Mushoku Tensei III: Isekai Ittara Honki Dasu"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/611a1a4eb05e5e111d7e0ff2f7d7b3cd.png"
+        },
+        {
+          "title": "Black Clover Season 2",
+          "kind": "show",
+          "altTitles": [
+            "Black Clover 2nd Season"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/e7093313bd18aab07f36fbb18a54fdf7.jpg"
+        },
+        {
+          "title": "Bleach",
+          "kind": "show",
+          "poster": "https://cdn.anipixcdn.co/thumbnail/d58072be2820e8682c0a27c0518e805e.jpg"
+        },
+        {
+          "title": "Sakamoto Days",
+          "kind": "show",
+          "poster": "https://cdn.anipixcdn.co/thumbnail/908e9281295d180348ec77afe6be6b01.jpg"
+        },
+        {
+          "title": "Bleach: Thousand-Year Blood War - The Calamity",
+          "kind": "show",
+          "altTitles": [
+            "Bleach: Sennen Kessen-hen - Kashin-tan"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/ba3d8556d0fe1001c8e9bc0c667d3ee0.jpg"
+        },
+        {
+          "title": "Naruto: Shippuden",
+          "kind": "show",
+          "altTitles": [
+            "Naruto: Shippuuden"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/82cec96096d4281b7c95cd7e74623496.jpg"
+        },
+        {
+          "title": "Re:ZERO -Starting Life in Another World- Season 4",
+          "kind": "show",
+          "altTitles": [
+            "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/72a7dd9f91089b8fabd3edc4c9db7ed1.jpg"
+        },
+        {
+          "title": "Black Clover",
+          "kind": "show",
+          "poster": "https://cdn.anipixcdn.co/thumbnail/8208974663db80265e9bfe7b222dcb18.jpg"
+        },
+        {
+          "title": "The Exiled Heavy Knight Knows How to Game the System",
+          "kind": "show",
+          "altTitles": [
+            "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru"
+          ],
+          "poster": "https://cdn.anipixcdn.co/thumbnail/81d8f6bc61e91eeecbb1e08f767c475a.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -116,8 +116,27 @@ export type Stream = {
   playback?: Playback;
 };
 
+// A browse row from the site ("Latest dubbed episodes"). The host matches items to its own catalog by id, else by title + year.
+export type CatalogItem = {
+  title: string;
+  kind: "movie" | "show";
+  altTitles?: string[];
+  year?: number;
+  tmdb?: number;
+  imdb?: string;
+  anilist?: number;
+  mal?: number;
+  poster?: string;
+  episode?: number;
+  audioLangs?: string[];
+  subLangs?: string[];
+};
+
+export type Section = { id: string; title: string; items: CatalogItem[] };
+
 export interface Provider {
   resolve(media: Media): Promise<Array<Source | Stream>>;
+  sections?(): Promise<Section[]>;
 }
 
 export interface Extractor {

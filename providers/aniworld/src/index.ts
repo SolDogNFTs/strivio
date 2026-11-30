@@ -1,6 +1,7 @@
 // Ported from Streamflix AniWorldProvider.kt (Apache-2.0); see NOTICE.
 import type { Media, Provider, Source } from "@flow-ext/types";
 import { animeQueries } from "../../../lib/anime.ts";
+import { toItem, toSections } from "../../../lib/catalog.ts";
 import { get } from "../../../lib/http.ts";
 import { parseJson } from "../../../lib/json.ts";
 import { fulfilled } from "../../../lib/media.ts";
@@ -27,7 +28,25 @@ async function find(base: string, media: Media): Promise<string | undefined> {
   return undefined;
 }
 
+// Home rows by their heading: [id, heading].
+const ROWS: Array<[string, string]> = [["popular", "Beliebt bei AniWorld"], ["new", "Neue Animes"], ["trending", "Derzeit beliebt"]];
+
 export default {
+  async sections() {
+    const base = flow.config("base_url")!;
+    const home = (await get(`${base}/`)).text;
+    return toSections(
+      ROWS.map(([id, heading]) => {
+        const row = home.split(`<h2>${heading}</h2>`)[1]?.split("<h2")[0] ?? "";
+        const items = flow.html.selectAll(row, ".coverListItem").map((card) => {
+          const poster = flow.html.select(card.html, "img[data-src]", { attr: "data-src" })[0];
+          return toItem(flow.html.select(card.html, "h3")[0] ?? "", "show", { poster: poster && new URL(poster, base).href });
+        });
+        return { id, title: heading, items: items.filter((i) => i.title) };
+      }),
+    );
+  },
+
   async resolve(media) {
     if (media.kind !== "episode") throw flow.error.notFound();
     const base = flow.config("base_url")!;

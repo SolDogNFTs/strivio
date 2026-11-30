@@ -1,4 +1,5 @@
 // node tools/record.ts <extractors/x|providers/x> <case> '<input json>' [--health] [--keep a,b] [--config k=v,...]
+// node tools/record.ts <providers/x> <case> --sections   records the provider's browse sections instead of a resolve.
 // node tools/record.ts <dir> <case> --refresh   re-derives `expect` from the case's recorded responses, offline.
 // RECORD_SCRUB=comma,list adds values to redact (e.g. your public IP).
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -11,10 +12,10 @@ import { scrub } from "../tests/shim/scrub.ts";
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: { health: { type: "boolean" }, keep: { type: "string" }, config: { type: "string" }, refresh: { type: "boolean" } },
+  options: { health: { type: "boolean" }, keep: { type: "string" }, config: { type: "string" }, refresh: { type: "boolean" }, sections: { type: "boolean" } },
 });
 const [dir, name, inputJson] = positionals;
-if (!dir || !name || (!inputJson && !values.refresh)) throw new Error("usage: record.ts <dir> <case> '<input json>' | --refresh");
+if (!dir || !name || (!inputJson && !values.refresh && !values.sections)) throw new Error("usage: record.ts <dir> <case> '<input json>' | --sections | --refresh");
 
 const m = readManifest(dir);
 const ext = await loadExtension(dir);
@@ -53,8 +54,9 @@ const recording = createFlow(m, config, async (r, init) => {
 (globalThis as { flow?: unknown }).flow = recording;
 
 const now = Date.now();
-const kind = m.kind;
-const expect = await deterministic(now, 1, () => invoke(ext, kind, JSON.parse(inputJson))).then(
+const kind = values.sections ? "sections" : m.kind;
+const input = values.sections ? null : JSON.parse(inputJson);
+const expect = await deterministic(now, 1, () => invoke(ext, kind, input)).then(
   (r) => JSON.parse(JSON.stringify(r)),
   (e: unknown) => {
     if (e instanceof FlowError) return { error: e.kind };
@@ -72,7 +74,7 @@ const raw: Case = {
   now,
   seed: 1,
   ...(Object.keys(config).length && { config }),
-  input: JSON.parse(inputJson),
+  input,
   requests,
   ...(pages.length && { browser: pages }),
   expect,

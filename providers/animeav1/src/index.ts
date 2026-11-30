@@ -1,8 +1,9 @@
 // Ported from Streamflix AnimeAv1Provider.kt (Apache-2.0); see NOTICE.
 import type { Media, Provider, Source } from "@flow-ext/types";
 import { animeQueries, type Cour, pickCour } from "../../../lib/anime.ts";
+import { toItem, toSections } from "../../../lib/catalog.ts";
 import { get } from "../../../lib/http.ts";
-import { parseJson } from "../../../lib/json.ts";
+import { list, num, parseJson, str } from "../../../lib/json.ts";
 
 type Entry = Cour & { slug: string };
 type Embed = { server?: unknown; url?: unknown };
@@ -46,7 +47,23 @@ async function find(base: string, media: Media) {
   return undefined;
 }
 
+type Home = {
+  latestEpisodes?: Array<{ number?: unknown; media?: { title?: unknown } }>;
+  latestMedia?: Array<{ title?: unknown; category?: { name?: unknown } }>;
+};
+
 export default {
+  async sections() {
+    const base = flow.config("base_url")!;
+    const home = await pageData<Home>(`${base}/__data.json`, "latestEpisodes");
+    const episodes = list(home.latestEpisodes).map((e) => toItem(str(e.media?.title), "show", { episode: num(e.number) }));
+    const added = list(home.latestMedia).map((m) => toItem(str(m.title), str(m.category?.name) === "Película" ? "movie" : "show"));
+    return toSections([
+      { id: "latest", title: "Episodios recientes", items: episodes.filter((i) => i.title) },
+      { id: "new", title: "Animes recientes", items: added.filter((i) => i.title) },
+    ]);
+  },
+
   async resolve(media) {
     const base = flow.config("base_url")!;
     const found = await find(base, media);

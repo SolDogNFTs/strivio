@@ -1,7 +1,7 @@
 {
   "id": "dev.strivio.provider.vixsrc",
   "name": "VixSrc",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "api": "0.2",
   "kind": "provider",
   "languages": ["it", "en"],

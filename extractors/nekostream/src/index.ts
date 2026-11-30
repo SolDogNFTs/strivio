@@ -1,8 +1,8 @@
 // Ported from Streamflix NekostreamExtractor.kt (Apache-2.0); see NOTICE.
-import type { Extractor, Stream } from "@flow-ext/types";
+import type { Extractor, Skip, Stream } from "@flow-ext/types";
 import { decryptJson } from "../../../lib/decrypt.ts";
 import { get, XHR } from "../../../lib/http.ts";
-import { parseJson } from "../../../lib/json.ts";
+import { num, parseJson } from "../../../lib/json.ts";
 import { originHeaders } from "../../../lib/page.ts";
 import { toStream } from "../../../lib/streams.ts";
 import { toSubtitle } from "../../../lib/subs.ts";
@@ -12,6 +12,8 @@ type Sources = {
   sources?: { file?: string };
   enc?: string;
   tracks?: Array<{ file?: string; label?: string; kind?: string; default?: boolean }>;
+  intro?: { start?: unknown; end?: unknown };
+  outro?: { start?: unknown; end?: unknown };
 };
 
 const seed = (name: string, text: string) => new RegExp(`"${name}"\\s*,\\s*"[A-Z_]+"\\s*\\]\\s*,\\s*"([^"]+)"`).exec(text)?.[1];
@@ -82,6 +84,13 @@ export default {
     if (!file) throw flow.error.notFound();
     const subtitles = (data.tracks ?? []).flatMap((t) => (!t.file || (t.kind && t.kind !== "captions") ? [] : [toSubtitle(t.file, t.label || "Subtitle", t.default)]));
     const stream: Stream = toStream(repair(file.trim()), { label: src.label, headers: originHeaders(pageUrl), subtitles });
+    // Seconds; titles without marks answer {start: 0, end: 0}.
+    const skips = (["intro", "outro"] as const).flatMap((kind): Skip[] => {
+      const start = num(data[kind]?.start) ?? 0;
+      const end = num(data[kind]?.end) ?? 0;
+      return end > start ? [{ kind, startMs: start * 1000, endMs: end * 1000 }] : [];
+    });
+    if (skips.length) stream.skips = skips;
     if (tcdn) {
       // The tcdn servers wrap each TS segment in a 252-byte image header and fail over to mirror CDNs.
       const mirror = flow.config("mirrorHost")!;

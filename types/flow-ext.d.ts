@@ -103,6 +103,9 @@ export type Playback = {
   fallbacks?: Array<{ match: string; replace: string }>;
 };
 
+// A skippable part of the video, as the player site marks it.
+export type Skip = { kind: "intro" | "outro" | "recap"; startMs: number; endMs: number };
+
 export type Stream = {
   url: string;
   kind: "hls" | "dash" | "mp4";
@@ -114,6 +117,7 @@ export type Stream = {
   subtitles?: Subtitle[];
   expiresAtMs?: number;
   playback?: Playback;
+  skips?: Skip[];
 };
 
 // A browse row from the site ("Latest dubbed episodes"). The host matches items to its own catalog by id, else by title + year.

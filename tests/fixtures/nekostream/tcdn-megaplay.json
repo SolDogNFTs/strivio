@@ -83,6 +83,18 @@
           "lang": "vi"
         }
       ],
+      "skips": [
+        {
+          "kind": "intro",
+          "startMs": 91000,
+          "endMs": 180000
+        },
+        {
+          "kind": "outro",
+          "startMs": 1325000,
+          "endMs": 1414000
+        }
+      ],
       "playback": {
         "hook": {
           "key": "i?LMTAx0Q6,:}50U",

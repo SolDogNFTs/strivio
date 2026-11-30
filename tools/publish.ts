@@ -1,8 +1,8 @@
-import { createPrivateKey, createPublicKey, sign } from "node:crypto";
+import { createHash, createPrivateKey, createPublicKey, sign } from "node:crypto";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { listExtensions, readRepo } from "./extensions.ts";
 
-type Entry = { id: string; version: string; kind: string; manifest: string; main: string; sha256: string };
+type Entry = { id: string; version: string; kind: string; manifest: string; manifest_sha256: string; main: string; sha256: string };
 
 // Sorted keys, no whitespace: the signed bytes must be reproducible.
 const canonical = (v: unknown): string =>
@@ -20,16 +20,20 @@ if (!keyPath) throw new Error("STRIVIO_SIGNING_KEY must point to the Ed25519 pri
 const key = createPrivateKey(readFileSync(keyPath));
 const pubkey = Buffer.from(createPublicKey(key).export({ format: "jwk" }).x!, "base64url").toString("base64");
 
+// The manifest grants hosts, eval and browser, so its exact uploaded bytes are pinned in the signed index too.
 const extensions: Entry[] = listExtensions().map(({ name }) => {
-  const m = JSON.parse(readFileSync(`dist/${name}/manifest.json`, "utf8"));
-  return { id: m.id, version: m.version, kind: m.kind, manifest: `${name}/manifest.json`, main: `${name}/${m.main}`, sha256: m.sha256 };
+  const bytes = readFileSync(`dist/${name}/manifest.json`);
+  const m = JSON.parse(bytes.toString("utf8"));
+  const manifest_sha256 = createHash("sha256").update(bytes).digest("hex");
+  return { id: m.id, version: m.version, kind: m.kind, manifest: `${name}/manifest.json`, manifest_sha256, main: `${name}/${m.main}`, sha256: m.sha256 };
 });
 
-// The live index, downloaded by the workflow, catches a changed bundle that kept its version.
+// The live index, downloaded by the workflow, catches a changed bundle or manifest that kept its version.
 const previousPath = process.argv[2];
 if (previousPath && existsSync(previousPath)) {
   const prev = JSON.parse(Buffer.from(JSON.parse(readFileSync(previousPath, "utf8")).payload, "base64").toString("utf8"));
-  const stale = extensions.filter((e) => prev.extensions.some((p: Entry) => p.id === e.id && p.version === e.version && p.sha256 !== e.sha256));
+  const changed = (e: Entry, p: Entry) => p.sha256 !== e.sha256 || (p.manifest_sha256 !== undefined && p.manifest_sha256 !== e.manifest_sha256);
+  const stale = extensions.filter((e) => prev.extensions.some((p: Entry) => p.id === e.id && p.version === e.version && changed(e, p)));
   if (stale.length) throw new Error(`bump the version of: ${stale.map((e) => e.id).join(", ")}`);
 }
 

@@ -1,6 +1,7 @@
 // node tools/record.ts <extractors/x|providers/x> <case> '<input json>' [--health] [--keep a,b] [--config k=v,...]
+// node tools/record.ts <dir> <case> --refresh   re-derives `expect` from the case's recorded responses, offline.
 // RECORD_SCRUB=comma,list adds values to redact (e.g. your public IP).
-import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { parseArgs } from "node:util";
 import { type Case, deterministic, invoke, loadExtension, readManifest, type RecordedBrowser, type RecordedRequest, replay } from "../tests/shim/case.ts";
 import { randomOutputs } from "../tests/shim/crypto.ts";
@@ -10,13 +11,22 @@ import { scrub } from "../tests/shim/scrub.ts";
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: { health: { type: "boolean" }, keep: { type: "string" }, config: { type: "string" } },
+  options: { health: { type: "boolean" }, keep: { type: "string" }, config: { type: "string" }, refresh: { type: "boolean" } },
 });
 const [dir, name, inputJson] = positionals;
-if (!dir || !name || !inputJson) throw new Error("usage: record.ts <dir> <case> '<input json>'");
+if (!dir || !name || (!inputJson && !values.refresh)) throw new Error("usage: record.ts <dir> <case> '<input json>' | --refresh");
 
 const m = readManifest(dir);
 const ext = await loadExtension(dir);
+const outFile = `tests/fixtures/${dir.split("/")[1]}/${name}.json`;
+
+// For output-only code changes when the site can't be re-recorded (e.g. its live URLs now embed the client IP).
+if (values.refresh) {
+  const old: Case = JSON.parse(readFileSync(outFile, "utf8"));
+  writeFileSync(outFile, `${JSON.stringify({ ...old, expect: await replay(ext, m, old) }, null, 2)}\n`);
+  console.log(`${outFile}: expect refreshed from ${old.requests?.length ?? 0} recorded requests`);
+  process.exit(0);
+}
 const config = Object.fromEntries((values.config ?? "").split(",").filter(Boolean).map((kv) => kv.split("=", 2)));
 const requests: RecordedRequest[] = [];
 // Node has no browser: a browser.load is recorded as refused, so replay reproduces the same `blocked`.
@@ -90,7 +100,7 @@ const probes = extra.map((v) => {
 const leaked = probes.filter((r) => r.test(json));
 if (leaked.length) throw new Error(`${leaked.length} RECORD_SCRUB value(s) survive inside decrypted output; not writing the case`);
 if (json.length > 2_000_000) throw new Error(`case is ${json.length} bytes (cap 2 MB); record a smaller title`);
-const outDir = `tests/fixtures/${dir.split("/")[1]}`;
+const outDir = outFile.slice(0, outFile.lastIndexOf("/"));
 if (!existsSync(outDir)) mkdirSync(outDir, { recursive: true });
-writeFileSync(`${outDir}/${name}.json`, `${json}\n`);
-console.log(`${outDir}/${name}.json: ${requests.length} requests, expect ${JSON.stringify(c.expect).slice(0, 200)}`);
+writeFileSync(outFile, `${json}\n`);
+console.log(`${outFile}: ${requests.length} requests, expect ${JSON.stringify(c.expect).slice(0, 200)}`);

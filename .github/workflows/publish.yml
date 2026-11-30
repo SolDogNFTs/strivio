@@ -2,7 +2,7 @@ name: publish
 on:
   push:
     branches: [main]
-    paths: [repo.json, "providers/**", "extractors/**", "lib/**"]
+    paths: [repo.json, "providers/**", "extractors/**", "lib/**", tools/build.ts, tools/publish.ts]
   workflow_dispatch:
 permissions:
   contents: read

@@ -10,5 +10,5 @@
     "eval": false,
     "browser": false
   },
-  "config": { "base_url": "https://geil.to", "lang": "de" }
+  "config": { "base_url": "https://geil.to" }
 }

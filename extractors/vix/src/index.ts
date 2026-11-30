@@ -2,6 +2,7 @@
 import type { Extractor } from "@flow-ext/types";
 import { get, XHR } from "../../../lib/http.ts";
 import { parseJson } from "../../../lib/json.ts";
+import { langCode } from "../../../lib/lang.ts";
 import { toStream } from "../../../lib/streams.ts";
 
 // vixsrc.to/movie/<tmdb> and /tv/<tmdb>/<s>/<e> resolve to a signed /embed/ URL through /api/; vixcloud links are already embeds.
@@ -30,6 +31,10 @@ export default {
     if (/window\.canPlayFHD\s*=\s*true/.test(page.text) || embed.searchParams.has("canPlayFHD")) playlist.searchParams.set("h", "1");
     const lang = embed.searchParams.get("lang");
     if (lang) playlist.searchParams.set("lang", lang);
-    return [toStream(playlist.href, { label: src.label, headers: { Referer: `${embed.origin}/` } })];
+    const headers = { Referer: `${embed.origin}/` };
+    // The master lists every dub as an audio rendition, labelled with ISO 639-2 codes ("ita", "eng").
+    const res = await get(playlist.href, { headers });
+    const audio = flow.m3u8.variants(res.text, playlist.href).flatMap((v) => v.audioLangs.flatMap((l) => langCode(l) ?? []));
+    return [toStream(playlist.href, { label: src.label, headers, audioLangs: [...new Set(audio)] })];
   },
 } satisfies Extractor;

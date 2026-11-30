@@ -6,5 +6,5 @@
   "kind": "provider",
   "languages": ["en", "es", "fr"],
   "permissions": { "hosts": ["videm.buzz"], "eval": false, "browser": false },
-  "config": { "base_url": "https://videm.buzz", "lang": "en" }
+  "config": { "base_url": "https://videm.buzz" }
 }

@@ -1,9 +1,9 @@
 {
   "format": 1,
   "kind": "provider",
-  "recorded": "2026-11-28",
+  "recorded": "2026-11-30",
   "health": true,
-  "now": 1795903127050,
+  "now": 1796038537966,
   "seed": 1,
   "input": {
     "kind": "movie",
@@ -15,12 +15,12 @@
   "requests": [
     {
       "method": "GET",
-      "url": "https://vidlink.pro/api/b/movie/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdFmTlfmhVRe34vwo8kurf8aDC_5NQFZy0otF?multiLang=1",
+      "url": "https://vidlink.pro/api/b/movie/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFf2PPqJW4GUK5vzDE_mZP8aDC_5NQFZy1KRL?multiLang=1",
       "status": 200,
       "headers": {
         "content-type": "application/json; charset=utf-8"
       },
-      "text": "{\"sourceId\":\"mwVault\",\"stream\":{\"id\":\"primary\",\"captions\":[{\"id\":\"1700716073756116032\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/7aa1098a5fdbb81fbd4841e470b55f34.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4\",\"language\":\"اَلْعَرَبِيَّةُ\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"6600632468335128360\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/87acd46b60d7a3a98b80687016a9383d.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4\",\"language\":\"বাংলা\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"4438904647197379216\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/de029a81b34e5b4b0e1ce55fc9fcf1b0.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4\",\"language\":\"English\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"6068072686666800928\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/e8be2b1cefc50e1a46d346a7689f6ec0.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4\",\"language\":\"Español\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"547794569149177136\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/571d972c945b2d9afc51a7deb1c53cf6.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4\",\"language\":\"Filipino\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"2565407202211252872\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/2bf4a0bc7aaf1b8a66e1172bb23bfc0b.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4\",\"language\":\"Français\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"5807057525405117816\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/697d926f0b7b87a87aa059a0bbfb813e.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4\",\"language\":\"हिन्दी\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"836024945300887000\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/d8c522157adbbd1365ed08e83c5a4ea8.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4\",\"language\":\"Indonesian\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"3141867954514675976\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/ede23ac23f4d2040b18a140ab992bd2b.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4\",\"language\":\"Português\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"3267020642935358224\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/3114f153f3d8cb4bd03504e93aa107de.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4\",\"language\":\"Русский\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"6024171716031792192\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/e69cd7be730b8f13c68cc31d20c768d4.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4\",\"language\":\"اُردُو\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"2853637578362868832\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/6a90dba900ceb6fd0ad48f5d2f0e73d7.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4\",\"language\":\"中文\",\"type\":\"srt\",\"hasCorsRestrictions\":false}],\"flags\":[\"cors-allowed\"],\"TTL\":3600,\"type\":\"hls\",\"deliveryType\":\"hls\",\"playlist\":\"https://sbcdn7.hakunaymatata.com/hls/7976741359531216672-0-0-1080-998/local.m3u8\",\"playlistHeaders\":{\"Cookie\":\"REDACTED_3\",\"Referer\":\"https://sbcdn7.hakunaymatata.com/\",\"Origin\":\"https://sbcdn7.hakunaymatata.com\"},\"requiresProxy\":true,\"playbackMetadata\":{\"format\":\"HLS\",\"codecName\":\"h264\",\"resolutions\":[\"1080\"],\"size\":\"2103115698\",\"duration\":8180},\"expiresAt\":1795782986}}"
+      "text": "{\"sourceId\":\"mwVault\",\"stream\":{\"id\":\"primary\",\"captions\":[{\"id\":\"1700716073756116032\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/7aa1098a5fdbb81fbd4841e470b55f34.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_1&Key-Pair-Id=KMHN1LQ1HEUPL\",\"language\":\"اَلْعَرَبِيَّةُ\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"6600632468335128360\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/87acd46b60d7a3a98b80687016a9383d.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_2&Key-Pair-Id=KMHN1LQ1HEUPL\",\"language\":\"বাংলা\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"4438904647197379216\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/de029a81b34e5b4b0e1ce55fc9fcf1b0.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_1&Key-Pair-Id=KMHN1LQ1HEUPL\",\"language\":\"English\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"6068072686666800928\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/e8be2b1cefc50e1a46d346a7689f6ec0.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_2&Key-Pair-Id=KMHN1LQ1HEUPL\",\"language\":\"Español\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"547794569149177136\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/571d972c945b2d9afc51a7deb1c53cf6.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_2&Key-Pair-Id=KMHN1LQ1HEUPL\",\"language\":\"Filipino\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"2565407202211252872\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/2bf4a0bc7aaf1b8a66e1172bb23bfc0b.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_1&Key-Pair-Id=KMHN1LQ1HEUPL\",\"language\":\"Français\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"5807057525405117816\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/697d926f0b7b87a87aa059a0bbfb813e.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_2&Key-Pair-Id=KMHN1LQ1HEUPL\",\"language\":\"हिन्दी\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"836024945300887000\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/d8c522157adbbd1365ed08e83c5a4ea8.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_1&Key-Pair-Id=KMHN1LQ1HEUPL\",\"language\":\"Indonesian\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"3141867954514675976\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/ede23ac23f4d2040b18a140ab992bd2b.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_1&Key-Pair-Id=KMHN1LQ1HEUPL\",\"language\":\"Português\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"3267020642935358224\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/3114f153f3d8cb4bd03504e93aa107de.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_2&Key-Pair-Id=KMHN1LQ1HEUPL\",\"language\":\"Русский\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"6024171716031792192\",\"url\":\"https://cacdn.hakunaymatata.com/msubt/e69cd7be730b8f13c68cc31d20c768d4.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_2&Key-Pair-Id=KMHN1LQ1HEUPL\",\"language\":\"اُردُو\",\"type\":\"srt\",\"hasCorsRestrictions\":false},{\"id\":\"2853637578362868832\",\"url\":\"https://cacdn.hakunaymatata.com/subtitle/6a90dba900ceb6fd0ad48f5d2f0e73d7.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_1&Key-Pair-Id=KMHN1LQ1HEUPL\",\"language\":\"中文\",\"type\":\"srt\",\"hasCorsRestrictions\":false}],\"flags\":[\"cors-allowed\"],\"TTL\":3600,\"type\":\"hls\",\"deliveryType\":\"hls\",\"playlist\":\"https://sbcdn7.hakunaymatata.com/hls/7976741359531216672-0-0-1080-998/local.m3u8\",\"playlistHeaders\":{\"Cookie\":\"REDACTED_3\",\"Referer\":\"https://sbcdn7.hakunaymatata.com/\",\"Origin\":\"https://sbcdn7.hakunaymatata.com\"},\"requiresProxy\":true,\"playbackMetadata\":{\"format\":\"HLS\",\"codecName\":\"h264\",\"resolutions\":[\"1080\"],\"size\":\"2103115698\",\"duration\":8180},\"expiresAt\":1795955939}}"
     }
   ],
   "expect": [
@@ -35,71 +35,79 @@
       },
       "subtitles": [
         {
-          "url": "https://cacdn.hakunaymatata.com/subtitle/7aa1098a5fdbb81fbd4841e470b55f34.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4",
+          "url": "https://cacdn.hakunaymatata.com/subtitle/7aa1098a5fdbb81fbd4841e470b55f34.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_1&Key-Pair-Id=KMHN1LQ1HEUPL",
           "format": "srt",
-          "label": "اَلْعَرَبِيَّةُ"
+          "label": "اَلْعَرَبِيَّةُ",
+          "lang": "ar"
         },
         {
-          "url": "https://cacdn.hakunaymatata.com/msubt/87acd46b60d7a3a98b80687016a9383d.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4",
+          "url": "https://cacdn.hakunaymatata.com/msubt/87acd46b60d7a3a98b80687016a9383d.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_2&Key-Pair-Id=KMHN1LQ1HEUPL",
           "format": "srt",
-          "label": "বাংলা"
+          "label": "বাংলা",
+          "lang": "bn"
         },
         {
-          "url": "https://cacdn.hakunaymatata.com/subtitle/de029a81b34e5b4b0e1ce55fc9fcf1b0.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4",
+          "url": "https://cacdn.hakunaymatata.com/subtitle/de029a81b34e5b4b0e1ce55fc9fcf1b0.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_1&Key-Pair-Id=KMHN1LQ1HEUPL",
           "format": "srt",
           "label": "English",
           "lang": "en"
         },
         {
-          "url": "https://cacdn.hakunaymatata.com/msubt/e8be2b1cefc50e1a46d346a7689f6ec0.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4",
+          "url": "https://cacdn.hakunaymatata.com/msubt/e8be2b1cefc50e1a46d346a7689f6ec0.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_2&Key-Pair-Id=KMHN1LQ1HEUPL",
           "format": "srt",
           "label": "Español",
           "lang": "es"
         },
         {
-          "url": "https://cacdn.hakunaymatata.com/msubt/571d972c945b2d9afc51a7deb1c53cf6.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4",
+          "url": "https://cacdn.hakunaymatata.com/msubt/571d972c945b2d9afc51a7deb1c53cf6.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_2&Key-Pair-Id=KMHN1LQ1HEUPL",
           "format": "srt",
-          "label": "Filipino"
+          "label": "Filipino",
+          "lang": "fil"
         },
         {
-          "url": "https://cacdn.hakunaymatata.com/subtitle/2bf4a0bc7aaf1b8a66e1172bb23bfc0b.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4",
+          "url": "https://cacdn.hakunaymatata.com/subtitle/2bf4a0bc7aaf1b8a66e1172bb23bfc0b.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_1&Key-Pair-Id=KMHN1LQ1HEUPL",
           "format": "srt",
           "label": "Français",
           "lang": "fr"
         },
         {
-          "url": "https://cacdn.hakunaymatata.com/msubt/697d926f0b7b87a87aa059a0bbfb813e.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4",
+          "url": "https://cacdn.hakunaymatata.com/msubt/697d926f0b7b87a87aa059a0bbfb813e.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_2&Key-Pair-Id=KMHN1LQ1HEUPL",
           "format": "srt",
-          "label": "हिन्दी"
+          "label": "हिन्दी",
+          "lang": "hi"
         },
         {
-          "url": "https://cacdn.hakunaymatata.com/subtitle/d8c522157adbbd1365ed08e83c5a4ea8.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4",
+          "url": "https://cacdn.hakunaymatata.com/subtitle/d8c522157adbbd1365ed08e83c5a4ea8.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_1&Key-Pair-Id=KMHN1LQ1HEUPL",
           "format": "srt",
-          "label": "Indonesian"
+          "label": "Indonesian",
+          "lang": "id"
         },
         {
-          "url": "https://cacdn.hakunaymatata.com/subtitle/ede23ac23f4d2040b18a140ab992bd2b.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4",
+          "url": "https://cacdn.hakunaymatata.com/subtitle/ede23ac23f4d2040b18a140ab992bd2b.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_1&Key-Pair-Id=KMHN1LQ1HEUPL",
           "format": "srt",
           "label": "Português",
           "lang": "pt"
         },
         {
-          "url": "https://cacdn.hakunaymatata.com/msubt/3114f153f3d8cb4bd03504e93aa107de.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4",
+          "url": "https://cacdn.hakunaymatata.com/msubt/3114f153f3d8cb4bd03504e93aa107de.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_2&Key-Pair-Id=KMHN1LQ1HEUPL",
           "format": "srt",
-          "label": "Русский"
+          "label": "Русский",
+          "lang": "ru"
         },
         {
-          "url": "https://cacdn.hakunaymatata.com/msubt/e69cd7be730b8f13c68cc31d20c768d4.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_2&Key-Pair-Id=REDACTED_4",
+          "url": "https://cacdn.hakunaymatata.com/msubt/e69cd7be730b8f13c68cc31d20c768d4.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_2&Key-Pair-Id=KMHN1LQ1HEUPL",
           "format": "srt",
-          "label": "اُردُو"
+          "label": "اُردُو",
+          "lang": "ur"
         },
         {
-          "url": "https://cacdn.hakunaymatata.com/subtitle/6a90dba900ceb6fd0ad48f5d2f0e73d7.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2MzgyODcxfX19XX0_&Signature=REDACTED_1&Key-Pair-Id=REDACTED_4",
+          "url": "https://cacdn.hakunaymatata.com/subtitle/6a90dba900ceb6fd0ad48f5d2f0e73d7.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTU0ODM3fX19XX0_&Signature=REDACTED_1&Key-Pair-Id=KMHN1LQ1HEUPL",
           "format": "srt",
-          "label": "中文"
+          "label": "中文",
+          "lang": "zh"
         }
       ],
-      "expiresAtMs": 1795782986000
+      "expiresAtMs": 1795955939000
     }
   ]
 }

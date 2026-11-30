@@ -1,0 +1,177 @@
+{
+  "format": 1,
+  "kind": "provider",
+  "recorded": "2026-11-30",
+  "now": 1796038515263,
+  "seed": 1,
+  "input": {
+    "kind": "episode",
+    "tmdb": 1399,
+    "imdb": "tt0944947",
+    "title": "Game of Thrones",
+    "year": 2011,
+    "season": 1,
+    "episode": 1
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://geil.to/vod/source/series/tmdb:1399:1:1.json",
+      "status": 200,
+      "headers": {
+        "content-length": "462",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"sources\":[{\"url\":\"https://dood.to/d/354oblvbeox2\",\"name\":\"Server A1\",\"quality\":\"HD\",\"languages\":[\"de\"]},{\"url\":\"https://filemoon.to/d/920tslu253fi\",\"name\":\"Server Z1\",\"quality\":\"HD\",\"languages\":[\"de\"]},{\"url\":\"https://voe.sx/c3rsdieoidmj\",\"name\":\"Server C1\",\"languages\":[\"de\"]},{\"url\":\"https://dood.yt/w/R7JLwNkypC\",\"name\":\"Server B1\",\"languages\":[\"de\"]},{\"url\":\"https://dood.to/e/7xy9uv43g4nc\",\"name\":\"Server A1\",\"quality\":\"HD\",\"languages\":[\"de\"]},{\"url\":\"https://filemoon.to/d/0defi1beb5cm\",\"name\":\"Server Z1\",\"languages\":[\"de\"]},{\"url\":\"https://voe.sx/e/o4jpuuiq7mnr\",\"name\":\"Server C1\",\"languages\":[\"de\"]},{\"url\":\"https://dood.yt/w/XGqD3krcEL\",\"name\":\"Server B1\",\"quality\":\"2160p\",\"languages\":[\"de\"]},{\"url\":\"https://dood.to/e/csgait03qjn5\",\"name\":\"Server A1\",\"quality\":\"HD\",\"languages\":[\"en\"]},{\"url\":\"https://dood.yt/w/Y0pifzIsEp\",\"name\":\"Server B1\",\"quality\":\"2160p\",\"languages\":[\"en\"]},{\"url\":\"https://dood.yt/w/dDxizYoQ2A\",\"name\":\"Server B1\",\"quality\":\"2160p\",\"languages\":[\"en\"]},{\"url\":\"https://dood.yt/w/6MqW7MZQsk\",\"name\":\"Server B1\",\"quality\":\"1080p\",\"languages\":[\"en\"]},{\"url\":\"https://voe.sx/e/f3fqk8fxyljb\",\"name\":\"Server C1\",\"languages\":[\"fr\"]},{\"url\":\"https://dood.to/e/bu8l5ohav5ci\",\"name\":\"Server A1\",\"languages\":[\"fr\"]},{\"url\":\"https://voe.sx/e/4aqupiglvpks\",\"name\":\"Server C1\",\"languages\":[\"fr\"]},{\"url\":\"https://dood.to/e/zhx23d77gblt\",\"name\":\"Server A1\",\"languages\":[\"fr\"]},{\"url\":\"https://vidoza.net/w/jum83wy7acia.html\",\"name\":\"Server O1\",\"languages\":[\"de\"]},{\"url\":\"https://luluvdo.com/d/2ttkhfhef5rs\",\"name\":\"Server Z2\",\"quality\":\"HD\",\"languages\":[\"de\"]},{\"url\":\"https://vidoza.net/xo6gs0kxouof.html\",\"name\":\"Server O1\",\"quality\":\"HD\",\"languages\":[\"de\"]},{\"url\":\"https://vidoza.net/w/thuys71x1w3b.html\",\"name\":\"Server O1\",\"languages\":[\"en\"]},{\"url\":\"https://vidoza.net/4dp1dojxzomu.html\",\"name\":\"Server O1\",\"quality\":\"HD\",\"languages\":[\"en\"]},{\"url\":\"https://vidoza.net/xo6gs0kxouof.html\",\"name\":\"Server O1\",\"quality\":\"HD\",\"languages\":[\"en\"]}]}"
+    }
+  ],
+  "expect": [
+    {
+      "url": "https://dood.to/d/354oblvbeox2",
+      "label": "Vavoo Server A1 HD",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://filemoon.to/d/920tslu253fi",
+      "label": "Vavoo Server Z1 HD",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://voe.sx/c3rsdieoidmj",
+      "label": "Vavoo Server C1",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://dood.yt/w/R7JLwNkypC",
+      "label": "Vavoo Server B1",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://dood.to/e/7xy9uv43g4nc",
+      "label": "Vavoo Server A1 HD",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://filemoon.to/d/0defi1beb5cm",
+      "label": "Vavoo Server Z1",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://voe.sx/e/o4jpuuiq7mnr",
+      "label": "Vavoo Server C1",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://dood.yt/w/XGqD3krcEL",
+      "label": "Vavoo Server B1 2160p",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://dood.to/e/csgait03qjn5",
+      "label": "Vavoo Server A1 HD",
+      "audioLangs": [
+        "en"
+      ]
+    },
+    {
+      "url": "https://dood.yt/w/Y0pifzIsEp",
+      "label": "Vavoo Server B1 2160p",
+      "audioLangs": [
+        "en"
+      ]
+    },
+    {
+      "url": "https://dood.yt/w/dDxizYoQ2A",
+      "label": "Vavoo Server B1 2160p",
+      "audioLangs": [
+        "en"
+      ]
+    },
+    {
+      "url": "https://dood.yt/w/6MqW7MZQsk",
+      "label": "Vavoo Server B1 1080p",
+      "audioLangs": [
+        "en"
+      ]
+    },
+    {
+      "url": "https://voe.sx/e/f3fqk8fxyljb",
+      "label": "Vavoo Server C1",
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://dood.to/e/bu8l5ohav5ci",
+      "label": "Vavoo Server A1",
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://voe.sx/e/4aqupiglvpks",
+      "label": "Vavoo Server C1",
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://dood.to/e/zhx23d77gblt",
+      "label": "Vavoo Server A1",
+      "audioLangs": [
+        "fr"
+      ]
+    },
+    {
+      "url": "https://vidoza.net/w/jum83wy7acia.html",
+      "label": "Vavoo Server O1",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://luluvdo.com/d/2ttkhfhef5rs",
+      "label": "Vavoo Server Z2 HD",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://vidoza.net/xo6gs0kxouof.html",
+      "label": "Vavoo Server O1 HD",
+      "audioLangs": [
+        "de"
+      ]
+    },
+    {
+      "url": "https://vidoza.net/w/thuys71x1w3b.html",
+      "label": "Vavoo Server O1",
+      "audioLangs": [
+        "en"
+      ]
+    },
+    {
+      "url": "https://vidoza.net/4dp1dojxzomu.html",
+      "label": "Vavoo Server O1 HD",
+      "audioLangs": [
+        "en"
+      ]
+    }
+  ]
+}

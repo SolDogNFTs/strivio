@@ -1,8 +1,8 @@
 {
   "format": 1,
   "kind": "extractor",
-  "recorded": "2026-11-28",
-  "now": 1795901430617,
+  "recorded": "2026-11-30",
+  "now": 1796038503468,
   "seed": 1,
   "input": {
     "url": "https://vidtube.site/stream/s-2/131394/sub",
@@ -56,24 +56,27 @@
         {
           "url": "https://0arx3.crystaldrift.world/anime/4b5ed938de41e4ff532c02c27dfd143a/ede456520a20b3eafbb954fb2e654765/subtitles/eng-2.vtt",
           "format": "vtt",
+          "default": true,
           "label": "English",
-          "lang": "en",
-          "default": true
+          "lang": "en"
         },
         {
           "url": "https://0arx3.crystaldrift.world/anime/4b5ed938de41e4ff532c02c27dfd143a/ede456520a20b3eafbb954fb2e654765/subtitles/ind-4.vtt",
           "format": "vtt",
-          "label": "Indonesian"
+          "label": "Indonesian",
+          "lang": "id"
         },
         {
           "url": "https://0arx3.crystaldrift.world/anime/4b5ed938de41e4ff532c02c27dfd143a/ede456520a20b3eafbb954fb2e654765/subtitles/tha-5.vtt",
           "format": "vtt",
-          "label": "Thai"
+          "label": "Thai",
+          "lang": "th"
         },
         {
           "url": "https://0arx3.crystaldrift.world/anime/4b5ed938de41e4ff532c02c27dfd143a/ede456520a20b3eafbb954fb2e654765/subtitles/vie-6.vtt",
           "format": "vtt",
-          "label": "Vietnamese"
+          "label": "Vietnamese",
+          "lang": "vi"
         }
       ]
     }

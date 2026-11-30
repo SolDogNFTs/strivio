@@ -9,6 +9,7 @@ import { parseJson } from "../lib/json.ts";
 import { fulfilled, stringHeaders, tmdbPath } from "../lib/media.ts";
 import { base64Link, capitalize, hostLabel, uniqueBy, webUrl } from "../lib/sources.ts";
 import { toStream } from "../lib/streams.ts";
+import { langCode } from "../lib/lang.ts";
 import { toSubtitle } from "../lib/subs.ts";
 import { embedSource, findPostId } from "../lib/wpapi.ts";
 import { xorBase64 } from "../lib/xor.ts";
@@ -37,6 +38,18 @@ test("streams.toStream picks the kind from the path and omits empty fields", () 
   assert.equal(toStream("https://c.tld/m.mpd", { label: "x" }).kind, "dash");
   assert.equal(toStream("https://c.tld/get?id=1", { label: "x", kind: "mp4" }).kind, "mp4");
   assert.equal(toStream("https://c.tld/hls/x", { label: "x", subtitles: [] }).subtitles, undefined);
+  assert.equal(toStream("https://c.tld/hls/x", { label: "x", audioLangs: [] }).audioLangs, undefined);
+  assert.deepEqual(toStream("https://c.tld/hls/x", { label: "x", audioLangs: ["hi"] }).audioLangs, ["hi"]);
+});
+
+test("lang.langCode maps names, native names and ISO codes to BCP-47", () => {
+  const cases: Array<[string, string | undefined]> = [
+    ["Croatian", "hr"], ["Русский", "ru"], ["اَلْعَرَبِيَّةُ", "ar"], ["हिन्दी", "hi"], ["中文", "zh"], ["Español", "es"],
+    ["eng", "en"], ["fre", "fr"], ["nob", "nb"], ["ita-forced", "it"], ["en-us", "en-US"], ["es-419", "es-419"],
+    ["Brazilian", "pt-BR"], ["Portuguese (Brazil)", "pt-BR"], ["Spanish - Latin America", "es-419"], ["English [CC]", "en"],
+    ["HD", undefined], ["Auto", undefined], ["t13", undefined], ["No subtitles", undefined],
+  ];
+  for (const [label, code] of cases) assert.equal(langCode(label), code, label);
 });
 
 test("subs.toSubtitle reads format, language and forced flags", () => {
@@ -44,7 +57,7 @@ test("subs.toSubtitle reads format, language and forced flags", () => {
   assert.deepEqual(toSubtitle("https://s.tld/a.srt?x=1"), { url: "https://s.tld/a.srt?x=1", format: "srt" });
   assert.equal(toSubtitle("https://s.tld/a.ass", "Italiano (forzati)").forced, true);
   assert.equal(toSubtitle("https://s.tld/a.vtt", "Español Latino").lang, "es-419");
-  assert.equal(toSubtitle("https://s.tld/a.vtt", "pt - Brasil").lang, "pt");
+  assert.equal(toSubtitle("https://s.tld/a.vtt", "pt - Brasil").lang, "pt-BR");
   assert.equal(toSubtitle("https://s.tld/a.vtt", "Track 1").lang, undefined);
   assert.equal(toSubtitle("https://s.tld/a.vtt", "English", true).default, true);
 });

@@ -1,8 +1,8 @@
 {
   "format": 1,
   "kind": "provider",
-  "recorded": "2026-11-28",
-  "now": 1795902314309,
+  "recorded": "2026-11-30",
+  "now": 1796038543074,
   "seed": 1,
   "input": {
     "kind": "episode",
@@ -21,63 +21,117 @@
       "headers": {
         "content-type": "application/json; charset=utf-8"
       },
-      "text": "{\"Nova\":{\"url\":\"8DYZgwCoZDjuLipkz5MZx4K6CAoJHewmQRKQI7e6iQRZrUfnTRpOjkoyzAwE7DVnk9W24XbBlnvsTL7zm-IoanPOZmn1UleWWbRSvMxaFUVYFkHHYuRjXGuLPPwCX0QKbZKFtviNDTJ3P7XRtrJlvMoBRB1D\",\"language\":\"English\",\"flag\":\"us\",\"type\":\"hls\"},\"Atlas\":{\"url\":\"eN4GvSqcz3KB4UpMAhXHAFy3bZHd2ZoFXcbrxIaXKoL5VUo81T6rJV90_ONg-M80KOYTkz4wx8a5Q1wqMM3flE4WZnsWpB351CczkYlVCWxCbgCG8rBT2vNCLh8H9oDK-Sxx1rMeo9_x9z6ulwotxzwt0MM1qyXPWQ\",\"language\":\"English\",\"flag\":\"us\",\"type\":\"hls\"},\"Astra\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Orion\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Luna\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Lyra\":{\"url\":\"qh_dE1h-OwaJeE7DoMUs-E5HBomgRSowu06aSQvUV3bMsq3n8YTl7xp3UV6nr3RTQNO3AZ8XLi1aZ3wnAlCAj3lUe-4PC0wvn9jdXw9VCajZ8OhPbTKqNxcrocqzNxFk8jyZIGYXJltUy1aAwcYuInv-tyHsCtHbLmonMlHkZUxkrjo4hgj1pRo4FjHUe67ABNGJFkUN3fOHfw5waLnC3y7r6nY-QL0JvSA91GQP5B0lLkxtaf33oyaozjfhyEitDuxZ3h70_YrnrLsU9pQcNsAuDQMkmwXshONGCpYI3NgRaKFLY30b7UA05SWN87JFzXEaoZl0Xdb7Hbb8WP8\",\"language\":\"English\",\"flag\":\"us\",\"type\":\"hls\"},\"Elara\":{\"url\":\"Q6jsjASrrol0zOM8QIxz0FPAuwT3XP2DycSP7ABQx9xNybjH62DpKBn0t332Krs1dSebdKUh9fyV_mqVfY3SjJ96zvjWrVrr9dOoIEFgxuAqApy-VDF8-ZuEjOhgGUyVXYA3wdPGyi_fo4iS9fQqs0aEln73O4FFdmdH9e-_ci9NLCpyrEXijXjy7JaVBIbyR3BjnnsFk6h97AQ19dweFjpUbohXX2uDwRJUsvYXliWpJZRG5xfPPFx4gjAkc-3cBIKXzPwnwejisOc89Qnqug09yM8My_wfJtXhvP8i2wzDkA_bqtS8OwOHqy8_WZpKNW9A__J_Jd-oZwvsyt8\",\"language\":\"Hindi\",\"flag\":\"ind\",\"type\":\"hls\"},\"Vega\":{\"url\":\"BvuFQlLmCxQ05Y7UFfDx2igRnqUBtI7CMzaz14r0MXa2cZNN7dFWPTecDs_lNbnoosGa_isnLP7tVEtHVFROA_-RbH1j4SxkSIsjZoGvdQc4wJ1fSoRWQaB7EhBElA0xQlxw_b0-ygq40wW6acdB3I47xNrFpRxTGjp6SGyZ3CABLFd240OOYGUa_bF3RFYULk1VFeDcTZzi_yFvatUsxa5Gxr1mL_t_kHMpOMby5NN3cJvu-Yu6ELkkNylrSU5Nmsn3mm1tX1-irZw-YduyWUsrsffkGS1dFnA4FQcEjaSU3CVOGJi4fvhIQS5DWPZPc-TBOzmuU-th2s9trt4\",\"language\":\"Tamil\",\"flag\":\"ind\",\"type\":\"hls\"},\"Aether\":{\"url\":\"6OiuF8XxssTW6BHc0sDack5mqWE1jx8sbm7aXf-bBybkrvonfywSvpoUkCqmNAfF_iHAuOjMoKD7f13UKspORCltlWXFmZ61WqYP6Sf0BiPR04jykbx2upqa2eW6rqogC0ULQGpjXOOyNTibQdw5qYVoPXTwEj0yOcBVwhslY9nqbEbffjITq2rsNshdKq4BAS9HdUDQvcbi1RXpXoQDZpg46M9u-lQ6uPXGj9EdIyBNvJWX9N2OYny6Gk3hLH9p54mK65Yi14X-L1FMblKFos35NNhF1s_-EP5qJ7kCzPnPPTLjFLOSuSoMyV59SC-sRTZEP9SYd_gACioNMGM\",\"language\":\"Hindi\",\"flag\":\"ind\",\"type\":\"hls\"},\"Solara\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Altair\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Cyra\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Seren\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Aeris\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Vela\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"}}"
+      "text": "{\"Nova\":{\"url\":\"zlKCXwv2GhoAENznCUPO79O9lagAnQnHX8awm17U-cVmhpfpFw-3De0RnlYOuDVxJl6cJ8YeshqHzrYs-9BYNSg0ckAUYLGcLslFB75V36sRDlexlB9oq4vR3mB_X46t8kis6hKbl7U3JkD_i67SLVoTFQ1v\",\"language\":\"English\",\"flag\":\"us\",\"type\":\"hls\"},\"Atlas\":{\"url\":\"g1fOedANeuv5Q-_BqkSz-s_bWPajB-HQaVLwAoSf_ycuTHfOHPHeN1N4FDkb7mEJ6Vzkpze572ZBUf88OLuWM0ZWK6qxa46afaI9DkH6CLCvHNTsHZvv48kroUNLpATocj0Bu0l8jy5FVhtzxEd3f6DkLxtaFZJd6g\",\"language\":\"English\",\"flag\":\"us\",\"type\":\"hls\"},\"Astra\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Orion\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Luna\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Lyra\":{\"url\":\"1RdJBtyQkcnJIFIEtCdmKtlQtdn0z83PC3t04634CigpI99Nh1-ZuJDqPMfLlg1FH0L_BIeF06Dq08NQjWs0MyFXQw02Q5PVYHalMcO0QFvGCaqR0FkLZp1daO1lZlA39NhE7BRWytAM-Q0vmmOp4Nk8f06QGWh20uaO2Hgus4Xg7tOjcysk405wYqSQfXXQ3n769IiFWt9AQjVjQLftn4BFa4lKY5cwbsH1xjXDwvPaTZNenPHM4bTyk2_u0PbX2bh3Vg1ntJDFTaWYtd1xp2Xjtu4zXpGJrNWrwo2G4GBDz3kK4Q5_OHj0v6Rzt4hucWAeHdZdO_sW1qtv9us\",\"language\":\"English\",\"flag\":\"us\",\"type\":\"hls\"},\"Elara\":{\"url\":\"6dF1S01F-kJDs1KDaftF-cS3DlXzDlqK4DYRW8H5ZoxCYVc2xVJ1ySBxs7oVM7KJfy-Mep3oIUC-5J4yPnKKyznxPyp7D9aBWvAg01lKST6qD77slbukenEj1CFaZlk2PVVEx6OXFaZ926poB7mKNErQlxX_5kOs4EKU18Y4gcxNg869XIHOA4L9ckp_kaTgOF8WNPg_ESYRCQjB8c8VvXTShx2fbNVNbs8DISLkSx7a-yyeZWggn9T-JPd_uXQygCOQBiN04HBp361r8P7etKZ9iC-VHmoZIeKFMn2gPvNbDSOfJaT7307W5p95uxIdlBDYwQyWbVk0E-UnGEk\",\"language\":\"Hindi\",\"flag\":\"ind\",\"type\":\"hls\"},\"Vega\":{\"url\":\"nFPLPlENMf5mmPkWr7bXfLsLV56AKcY3_7kd0IS7832WXKa4bhoaap7wf2Ql0L3e5gt7EfjzFz9SUEnJ3N7Zql_UJz75wKEWL8_mCL0OHB-wPnQV82763ukk5VlIV3fii0UoTqkFEJnrZJmd9XMqySsvz8mfAx8cOhSciv2rNlqx7NasOfNHWn5sGJOIMI0ylkCMBAzcUjXFa01eP-DeO0mRHv80RAtrvwVlx0tfeLE1twymHfEcpLgjXumRsAKaz4kI9OYrknLs65w_33IAfvsaNZM0h5lp75Q0RTGiQSgZ6mo8g9X4t4x56OdfqKZ-41I0QqtgOx0-Tl4Cb4I\",\"language\":\"Tamil\",\"flag\":\"ind\",\"type\":\"hls\"},\"Aether\":{\"url\":\"d804ACa7FoDDW1MixelIGO1bGZw0HpCgSjDzwuQlk_hEJjL5hNwsQrEaWlhOs-RCefWaKUHexfBpj6-ckY_YMbmOU8E1NL7jQFh4Al6deuLLZoHVgaHjz4BVdregOER8PPe1OaLKq0jdGmj_Qk8X43Ki3hy-AYFXfS8v2dWB_y0-N8TFh18U9ArjxGnzDSmOMauPkMpdbIXSdIrcVPho2RLDm0l3cGWjQ4cRJlz0vzedSnU-iOq-l35SdSgxfVIhHrrzcFJYjpr0SbMJKwB04zyycv6i1DBjyk1ETCp63y1On6CRss0Lgb7_r1K6-9ysXvMEnK6GkmJRkT06h7w\",\"language\":\"Telugu\",\"flag\":\"ind\",\"type\":\"hls\"},\"Solara\":{\"url\":\"Xu6XeLX9Z4Jyo4hLIj1MfyzDT-P78vFLCbiA0RpOh14W4gSfbIg9lXbJFctxgifS5zpJK80kdK7zP3lWT08GadbE1nFluAM-8OkbEk7dzSwtQV7WdpkM5BJVrNy-sW_mHJeRtURw6p7pB_e2TW2aOrq2ULeFDyJ5_l-037fVEDODDSkw0S-N-C-GgIKfyiCD5YRWfqq4_wOZaT8v03tFFpOsS_IlnUvbB_nIomKw96jnOzGl6QMPG_P1g5w5eEWh__ZytdP4Blb5mQHeqyuRjus8zpx9e-AIKYycC2Hvu_WU2cPupXtbNey1tnKhVphZN8PvgAcDwUFnZLImmEc\",\"language\":\"Hindi\",\"flag\":\"ind\",\"type\":\"hls\"},\"Altair\":{\"url\":\"v3RPZoKbu6h_shtnDaITZdkHGUK3oIpO-YM7j90FFs07wyBfAXWVlF1QHURem-JyARWygVnNeT4U07jW95GxB1sEUjV86JDIiWm4Fh42vq-Cx3B2JIQgn-qJtGeiQV-cW3-6oy09KOBOLB1BJ7TbrC6LHsXq8nKtjrDvalBySLOvp-PFELDIFfEbEjVLa3FdX_hrkBMdcTyXmCzrZB0pMwVEGMDNm27tt_dAsqY7NFvfk12SQzOHjzZTpqtTDV4-OfWHmhAddRO4R6SqZbDRnWIK-qLdxyBqUWwS4KdrXRzmGgJxrsY2yQcPXskwdraVI6A_yANVY5gdP2QIZgE\",\"language\":\"Tamil\",\"flag\":\"ind\",\"type\":\"hls\"},\"Cyra\":{\"url\":\"rifYxl9n-oeJ1A86jYODY7gIq46AOZSGJskDeo9gA7zRpCjcmifXUOEyPX8TQC4IKP0_yVybwAKEVCqp-KtV7WpttUiI0mhEnKXp9ppDw-qSTubohpjUPafa07hDQ_NEKLZ0WuRAvkKVTpSt_NC-OrDP-u8GGcGyT4hbWi-6gtBqiw7WSv9IuFrsTHIa5S6GPjmvFQ-pMyCWesGus0kN3CBXpeBgCnh6PzP9bxYBIw8OJArVGPzg4vInOGw5rw6btaIuCXIs4cYJPKUdQSpJnxSg6nsJq1VU1EBNQv1mCUp-zcSFLRPfKTKyOEXcofaJcbIdFt26NygXTCezVG8\",\"language\":\"Telugu\",\"flag\":\"ind\",\"type\":\"hls\"},\"Seren\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Aeris\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"},\"Vela\":{\"url\":\"\",\"language\":\"\",\"flag\":\"\",\"type\":\"\"}}"
     }
   ],
   "expect": [
     {
-      "url": "https://vercetti.org/tv/O79RYxkvyykO1abfM-O9ca9hebe5xyWSC54rU2dq_R4.EOVZWRGp/bigtits.m3u8",
+      "url": "https://vercetti.org/tv/O79RYxkvyykO1abfM-O9caw8uLhFOMIeTOegL7LFd3Q.nrwAbF8J/bigtits.m3u8",
       "kind": "hls",
       "label": "Nova (English)",
       "headers": {
         "Referer": "https://vidrock.net/",
         "Origin": "https://vidrock.net"
-      }
+      },
+      "audioLangs": [
+        "en"
+      ]
     },
     {
-      "url": "https://cdn2.ngcloud.app/tv/KrocDNwwmxJo7g9w9oXlBwAT-BuXh_wnbpXjyOFEYSI.Ln-eWiDy/bigtits.m3u8",
+      "url": "https://cdn2.ngcloud.app/tv/iltTxGyFc2yHsxMwWxBXcHr45hIKEdbaYMQyhyzktfI.iFEF-bAA/bigtits.m3u8",
       "kind": "hls",
       "label": "Atlas (English)",
       "headers": {
         "Referer": "https://vidrock.net/",
         "Origin": "https://vidrock.net"
-      }
+      },
+      "audioLangs": [
+        "en"
+      ]
     },
     {
-      "url": "https://img1.hscow.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/480/index_287.m3u8?Expires=1795912927&KeyName=Signature&Signature=PHvPp22NJzmpknKVC_NoIRIO5EMLrsidBN1RgKA-hUKm3YTPlQbfItDZiMg8bpfHeexXzi1OpRpWQAdPd3o9Dg==",
+      "url": "https://img1.fcxmb.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/480/index_266.m3u8?Expires=1796048495&KeyName=Signature&Signature=tEKfIynFsQOcjjXEh0oZJErJPcDRL-1QvbQQfwHwWQPrMI9Om9paI6cJIHNivhqnqVZsjnEvdtXcn-MlR7RWCQ==",
       "kind": "hls",
       "label": "Lyra (English)",
       "headers": {
         "Referer": "https://vidrock.net/",
         "Origin": "https://vidrock.net"
-      }
+      },
+      "audioLangs": [
+        "en"
+      ]
     },
     {
-      "url": "https://img1.hscow.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/720/index_287.m3u8?Expires=1795912927&KeyName=Signature&Signature=i_XHTDijNH0cveEJe0KRJc8pZ_-j12Hd7kz0w_QcO27NM2bfDib9qanHOYkk_8BhjxJysde7M_URvch1V5LEDw==",
+      "url": "https://img1.hscow.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/720/index_287.m3u8?Expires=1796048495&KeyName=Signature&Signature=Or753Fu_GihU5-QzOqPr44iD9v7gxYWr5aGzmcFvQHYcsPaBJ3N0_-zVJnOTefa22hn7WVB8XWZZtP9krkr2BQ==",
       "kind": "hls",
       "label": "Elara (Hindi)",
       "headers": {
         "Referer": "https://vidrock.net/",
         "Origin": "https://vidrock.net"
-      }
+      },
+      "audioLangs": [
+        "hi"
+      ]
     },
     {
-      "url": "https://img1.fcxmb.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/720/index_266.m3u8?Expires=1795912927&KeyName=Signature&Signature=Yn_dovNBI70nFk0mv7TwrB6Mo7CrXcoR738fj5e724Ap8Ni1hNZnuXzq1Zp_ohtM53bgtJEdxWvgmMDUyh2tCA==",
+      "url": "https://img1.fcxmb.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/720/index_266.m3u8?Expires=1796048496&KeyName=Signature&Signature=5URHgt99PT9Zmeyig4v_uQPsuLQ6IfvgrJN3-jmHVSf3qgKeykkpHgzx6uEAbm0vAh-ExVRKyHmUvrgHb9L9DQ==",
       "kind": "hls",
       "label": "Vega (Tamil)",
       "headers": {
         "Referer": "https://vidrock.net/",
         "Origin": "https://vidrock.net"
-      }
+      },
+      "audioLangs": [
+        "ta"
+      ]
     },
     {
-      "url": "https://img1.fcxmb.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/480/index_266.m3u8?Expires=1795912927&KeyName=Signature&Signature=_L2vWzSiVeaHLhXklyaKMg3Y8rOXX7l_DEjHiqu36WYE2NlVXio2J1_h6WdrjEEVL_4MSJm1C6Bs0JPHFVHxBQ==",
+      "url": "https://img1.hscow.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/720/index_287.m3u8?Expires=1796048496&KeyName=Signature&Signature=b0H7KhgzqwmWb3J-mefGgv258w_fdRBPiNj4AilvCcXJFpPkwp1cZq8Ub276mcl87vAve1ThuRfveynJUYbDCQ==",
       "kind": "hls",
-      "label": "Aether (Hindi)",
+      "label": "Aether (Telugu)",
       "headers": {
         "Referer": "https://vidrock.net/",
         "Origin": "https://vidrock.net"
-      }
+      },
+      "audioLangs": [
+        "te"
+      ]
+    },
+    {
+      "url": "https://img1.hscow.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/480/index_287.m3u8?Expires=1796048495&KeyName=Signature&Signature=kmZcaXSs9BESDQnsdFF-ibOzmkJtuswVPL55TVmzTApLbYZvyN9tBDl8qhqCFSye_SMEuy7HYBEIE8fSj8noCQ==",
+      "kind": "hls",
+      "label": "Solara (Hindi)",
+      "headers": {
+        "Referer": "https://vidrock.net/",
+        "Origin": "https://vidrock.net"
+      },
+      "audioLangs": [
+        "hi"
+      ]
+    },
+    {
+      "url": "https://img1.fcxmb.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/480/index_266.m3u8?Expires=1796048496&KeyName=Signature&Signature=U9lLP_lCJ7PYXq1KzWI7aDDyu-ov_k_N4LC8Xfh3QrxT1qtDP1EodEJIxRhxTMvPHRWOY1LjC_8nFilZVYeeBA==",
+      "kind": "hls",
+      "label": "Altair (Tamil)",
+      "headers": {
+        "Referer": "https://vidrock.net/",
+        "Origin": "https://vidrock.net"
+      },
+      "audioLangs": [
+        "ta"
+      ]
+    },
+    {
+      "url": "https://img1.hscow.com/hls_mps/7db09f7d75fb9f4e82e5c94a5c2cbf31eec22c56/480/index_287.m3u8?Expires=1796048496&KeyName=Signature&Signature=1TQTMT3mEwNrBNDq5P-qbiDyMfYVP1SeZm8ZBJ1NXxqDBO5buJuF8gYFdzuytCq-3V0xFPReiqIvme4Xq7xsDQ==",
+      "kind": "hls",
+      "label": "Cyra (Telugu)",
+      "headers": {
+        "Referer": "https://vidrock.net/",
+        "Origin": "https://vidrock.net"
+      },
+      "audioLangs": [
+        "te"
+      ]
     }
   ]
 }

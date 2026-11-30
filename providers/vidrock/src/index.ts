@@ -1,6 +1,7 @@
 // Ported from Streamflix VidrockExtractor.kt (Apache-2.0); see NOTICE.
 import type { Provider, Stream } from "@flow-ext/types";
 import { gcmOpen } from "../../../lib/gcm.ts";
+import { langCode } from "../../../lib/lang.ts";
 import { get } from "../../../lib/http.ts";
 import { parseJson } from "../../../lib/json.ts";
 import { tmdbPath } from "../../../lib/media.ts";
@@ -29,8 +30,9 @@ export default {
       if (typeof e?.url !== "string" || !e.url) return [];
       const url = decrypt(e.url);
       if (!url) return [];
-      const label = typeof e.language === "string" && e.language ? `${name} (${e.language})` : name;
-      return [toStream(url, { label, kind: e.type === "mp4" ? "mp4" : "hls", headers })];
+      const language = typeof e.language === "string" ? e.language : "";
+      const lang = langCode(language);
+      return [toStream(url, { label: language ? `${name} (${language})` : name, kind: e.type === "mp4" ? "mp4" : "hls", headers, audioLangs: lang ? [lang] : [] })];
     });
     if (!streams.length) throw flow.error.notFound();
     return streams;

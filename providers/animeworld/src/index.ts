@@ -41,7 +41,7 @@ export default {
         const info = await get(`${base}/api/episode/info?id=${encodeURIComponent(id)}&alt=0`);
         const file = parseJson<{ grabber?: unknown }>(info.text, "animeworld episode").grabber;
         if (typeof file !== "string" || !file.startsWith("https://")) throw flow.error.notFound();
-        return { ...toStream(file, { label: "AnimeWorld" }), audioLangs: [entry.dub ? "it" : "ja"] };
+        return toStream(file, { label: "AnimeWorld", audioLangs: [entry.dub ? "it" : "ja"] });
       }),
     );
   },

@@ -33,7 +33,7 @@ async function play(link: string, dub: boolean): Promise<Stream> {
   });
   const file = xorBase64(parseJson<{ d?: string }>(res.text, "animesaturn playlist").d ?? "", token);
   if (!file.startsWith("https://")) throw flow.error.notFound();
-  return { ...toStream(file, { label: "AnimeSaturn" }), audioLangs: [dub ? "it" : "ja"] };
+  return toStream(file, { label: "AnimeSaturn", audioLangs: [dub ? "it" : "ja"] });
 }
 
 export default {

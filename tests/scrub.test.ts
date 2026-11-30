@@ -63,3 +63,9 @@ test("scrub keeps a response header named in --keep", () => {
   const { case: c } = scrub(base([{ method: "GET", url: "https://a.tld/", status: 200, headers: { "x-tracking": "enc", server: "s" }, text: "" }], null), ["x-tracking"], []);
   assert.deepEqual(c.requests![0].headers, { "x-tracking": "enc" });
 });
+
+test("scrub redacts secret params of URLs inside JSON answers", () => {
+  const text = '{"stream":{"files":[{"url":"https://cdn.tld/v.mp4?sign=abc123def&id=42"}]}}';
+  const { case: c } = scrub(base([{ method: "GET", url: "https://a.tld/api", status: 200, headers: {}, text }], []), [], []);
+  assert.equal(c.requests![0].text, '{"stream":{"files":[{"url":"https://cdn.tld/v.mp4?sign=REDACTED_1&id=42"}]}}');
+});

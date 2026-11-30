@@ -1,10 +1,11 @@
 import type { Case } from "./case.ts";
 
-const SECRET_NAME = /token|auth|session|sig|signature|hash|expires|cookie|(^|[_-])key$|^(ip|t|st)$/i;
+const SECRET_NAME = /token|auth|session|sig|signature|hash|expires|cookie|(^|[_-])key$|^(ip|t|st|gk)$/i;
 const KEEP_HEADERS = new Set(["content-type", "location", "content-length", "refresh"]);
 const MIN_LEN = 6;
 
-function jsonSecrets(text: string, keep: Set<string>, out: Set<string>): void {
+// Secret-named fields, plus secret query params of URLs anywhere in the JSON (signed CDN links inside API answers).
+function jsonSecrets(text: string, keep: Set<string>, out: Set<string>, urlSecrets: (u: string) => void): void {
   let v: unknown;
   try {
     v = JSON.parse(text);
@@ -16,6 +17,7 @@ function jsonSecrets(text: string, keep: Set<string>, out: Set<string>): void {
     if (!x || typeof x !== "object") return;
     for (const [k, val] of Object.entries(x)) {
       if (typeof val === "string" && SECRET_NAME.test(k) && !keep.has(k)) out.add(val);
+      else if (typeof val === "string" && /^https?:\/\//.test(val)) urlSecrets(val);
       else walk(val);
     }
   };
@@ -40,8 +42,8 @@ export function scrub(c: Case, keep: string[], extra: string[], keepValues: stri
     }
     for (const u of [r.url, r.url_final, r.headers.location]) if (u) urlSecrets(u, r.url);
     if (r.body) for (const [k, v] of new URLSearchParams(r.body)) if (SECRET_NAME.test(k) && !keepSet.has(k)) secrets.add(v);
-    jsonSecrets(r.text, keepSet, secrets);
-    if (r.body) jsonSecrets(r.body, keepSet, secrets);
+    jsonSecrets(r.text, keepSet, secrets, urlSecrets);
+    if (r.body) jsonSecrets(r.body, keepSet, secrets, urlSecrets);
     r.headers = Object.fromEntries(Object.entries(r.headers).filter(([k]) => KEEP_HEADERS.has(k) || keepSet.has(k)));
   }
   for (const b of c.browser ?? []) for (const s of b.cookies) secrets.add(s.split(";")[0].split("=").slice(1).join("="));

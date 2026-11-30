@@ -15,11 +15,20 @@
       "status": 200,
       "headers": {},
       "text": "<script>player.src({sources: [{src: \"https:\\/\\/u1.vidzy.org\\/hls2\\/x\\/master.m3u8?t=a\", type: \"application/x-mpegURL\"}]});\nplayer.loadTracks([{kind: 'subtitles', srclang: 'fre', label: 'French', src: (function(u){try{var i=u.indexOf('://');return location.protocol+'//'+location.host+u.slice(i);}catch(e){return u;}})('https://vidzy.org/srtproxy/x_fre.vtt?dx=1')}]);</script>"
+    },
+    {
+      "method": "GET",
+      "url": "https://u1.vidzy.org/hls2/key?v=p1&cw=146.25&cw2=151.73&wg=1&ca=5f1c2a9e83d04b67&cl=7714&dpr=1&sw=1920&hw=8&ft=TOP&rf=",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"ok\":1,\"gk\":\"fake.gk+1\"}"
     }
   ],
   "expect": [
     {
-      "url": "https://u1.vidzy.org/hls2/x/master.m3u8?t=a",
+      "url": "https://u1.vidzy.org/hls2/x/master.m3u8?t=a&gk=fake.gk%2B1",
       "kind": "hls",
       "label": "Vidzy",
       "headers": {

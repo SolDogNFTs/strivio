@@ -1,12 +1,16 @@
 // Ported from Streamflix FsvidExtractor.kt, VidzyExtractor.kt and VidzySourceParser.kt (Apache-2.0); see NOTICE.
 import type { Extractor } from "@flow-ext/types";
 import { get } from "../../../lib/http.ts";
+import { parseJson } from "../../../lib/json.ts";
 import { unslash, withUnpacked } from "../../../lib/page.ts";
 import { toStream } from "../../../lib/streams.ts";
 import { toSubtitle } from "../../../lib/subs.ts";
 
 const DIRECT = /\bsources\s*:\s*\[\s*\{[^{}]*?\bsrc\s*:\s*(["'])(.*?)\1/g;
 const CIPHER = /src\s*:\s*\(function\([a-z]\)\{([\s\S]*?)\}\)\s*\(\s*["']([A-Za-z0-9+/=]+)["']\s*\)/i;
+
+// The page's browser-fingerprint probe; the key server scores it, these desktop Chrome values pass.
+const PROBE = "v=p1&cw=146.25&cw2=151.73&wg=1&ca=5f1c2a9e83d04b67&cl=7714&dpr=1&sw=1920&hw=8&ft=TOP&rf=";
 
 // http(s) with a host and no userinfo.
 const isWebUrl = (s: string) => /^https?:\/\/[^/?#@\s]+(?:[/?#]|$)/i.test(s);
@@ -23,6 +27,15 @@ function decipher(text: string, fn: string, payload: string, host: string): stri
   return bytes.map((c, i) => String.fromCharCode(c.charCodeAt(0) ^ ((base + i * step + sum + Math.floor((96 + px) * pct)) & 0xff))).join("");
 }
 
+// Segments past ~3 min answer 403 without the page's `gk` key; the CDN copies it from the master URL into every playlist line.
+async function withKey(url: string, pageUrl: string): Promise<string> {
+  // Vidzy mints it on its *.vidzy.org CDN host, FsVid on the embed page's host.
+  const keyBase = /\.vidzy\.org$/.test(new URL(url).hostname) ? url : pageUrl;
+  const res = await get(new URL(`/hls2/key?${PROBE}`, keyBase).href);
+  const { gk } = parseJson<{ gk?: unknown }>(res.text, "fsvid key");
+  return typeof gk === "string" && gk ? `${url}${url.includes("?") ? "&" : "?"}gk=${encodeURIComponent(gk)}` : url;
+}
+
 export default {
   async extract(src) {
     const u = new URL(src.url);
@@ -35,6 +48,6 @@ export default {
     if (!isWebUrl(url)) throw flow.error.notFound();
     const tracks = /loadTracks\s*\(\s*\[([\s\S]*?)\]\s*\)\s*;/.exec(text)?.[1] ?? "";
     const subtitles = [...tracks.matchAll(/label\s*:\s*'([^']*)'\s*,\s*src\s*:[\s\S]*?'(https?:\/\/[^']+)'/g)].map(([, label, file]) => toSubtitle(file, label));
-    return [toStream(url, { label: src.label, headers: { Referer: page.url }, subtitles })];
+    return [toStream(await withKey(url, page.url), { label: src.label, headers: { Referer: page.url }, subtitles })];
   },
 } satisfies Extractor;

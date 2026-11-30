@@ -6,7 +6,7 @@
   "kind": "extractor",
   "languages": [],
   "permissions": {
-    "hosts": ["fsvid.lol", "vidzy.live", "vidzy.org"],
+    "hosts": ["fsvid.lol", "vidzy.live", "vidzy.org", "*.vidzy.org"],
     "eval": false,
     "browser": false
   },

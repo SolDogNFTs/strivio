@@ -15,6 +15,15 @@
       "status": 200,
       "headers": {},
       "text": "<div style=\"width:calc(1in + 56px)\"></div><script>videojs('p',{sources:[{src:(function(s){var r='';for(var i=0;i<b.length;i++){var kk=(0x21 + i * 7 + H + bc)&255;}var w='width:40%';return r;})(\"wITZjvKnq7Oz2N+E3LKk/OTpVR8DCXAzOT8xXRocVTA3K3lziIGG\")}]});</script>"
+    },
+    {
+      "method": "GET",
+      "url": "https://fsvid.lol/hls2/key?v=p1&cw=146.25&cw2=151.73&wg=1&ca=5f1c2a9e83d04b67&cl=7714&dpr=1&sw=1920&hw=8&ft=TOP&rf=",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"ok\":0}"
     }
   ],
   "expect": [

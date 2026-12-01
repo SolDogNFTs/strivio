@@ -1,5 +1,30 @@
 {
   "name": "Strivio",
   "key_id": "strivio-2026",
-  "config_overrides": {}
+  "config_overrides": {
+    "dev.strivio.provider.cb01": {
+      "base_url": "https://cb01official.uno",
+      "hosts": [
+        "cb01official.uno"
+      ]
+    },
+    "dev.strivio.provider.guardaflix": {
+      "base_url": "https://guardaplay.cam",
+      "hosts": [
+        "guardaplay.cam"
+      ]
+    },
+    "dev.strivio.provider.frenchstream": {
+      "base_url": "https://fs3.site",
+      "hosts": [
+        "fs3.site"
+      ]
+    },
+    "dev.strivio.provider.doramasflix": {
+      "base_url": "https://doramasflix.in",
+      "hosts": [
+        "doramasflix.in"
+      ]
+    }
+  }
 }

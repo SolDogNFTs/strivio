@@ -32,9 +32,12 @@ const config = Object.fromEntries((values.config ?? "").split(",").filter(Boolea
 const requests: RecordedRequest[] = [];
 // Node has no browser: a browser.load is recorded as refused, so replay reproduces the same `blocked`.
 const pages: RecordedBrowser[] = [];
+const inFlight = new Set<Promise<unknown>>();
 const recording = createFlow(m, config, async (r, init) => {
   const base = { method: r.method, url: r.url, ...(r.body !== undefined && { body: r.body }) };
-  const res = await liveFetch(r, init).catch((e: Error) => {
+  const live = liveFetch(r, init);
+  inFlight.add(live);
+  const res = await live.finally(() => inFlight.delete(live)).catch((e: Error) => {
     requests.push({ ...base, status: 0, headers: {}, text: "", error: e.message.replace(/^network: /, "") });
     throw e;
   });
@@ -64,6 +67,9 @@ const expect = await deterministic(now, 1, () => invoke(ext, kind, input)).then(
   },
 );
 
+// Servers that answered after lib/media.ts's cut-off are still recorded; replay gets them in time, so it sets `expect`.
+const late = inFlight.size;
+await Promise.allSettled([...inFlight]);
 for (const r of requests) if (r.body && [...randomOutputs].some((v) => r.body!.includes(v))) r.matchBody = false;
 
 const raw: Case = {
@@ -83,6 +89,10 @@ const extra = (process.env.RECORD_SCRUB ?? "").split(",").filter(Boolean);
 const keep = (values.keep ?? "").split(",").filter(Boolean);
 // Values that also come out of a ciphertext can't be redacted consistently; drop them from redaction until replay matches.
 const keepValues: string[] = [];
+if (late) {
+  raw.expect = await replay(ext, m, raw);
+  console.log(`${late} request(s) answered after the call returned; expect taken from replay`);
+}
 let c: Case;
 for (;;) {
   const { case: scrubbed, redacted } = scrub(structuredClone(raw), keep, extra, keepValues);

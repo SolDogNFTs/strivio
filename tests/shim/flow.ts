@@ -113,7 +113,8 @@ export function createFlow(
         return r;
       },
     },
-    sleep: async () => {},
+    // Unref'd so a pending cut-off in lib/media.ts doesn't keep a finished run alive.
+    sleep: (ms) => new Promise((r) => setTimeout(r, ms).unref()),
     userAgent: USER_AGENT,
     cache: {
       get: (k) => cache.get(k) ?? null,

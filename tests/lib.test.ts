@@ -21,6 +21,7 @@ const manifest = testManifest(["a.tld"]);
 const respond = (status: number, text = "") => {
   (globalThis as { flow?: unknown }).flow = createFlow(manifest, {}, async (r): Promise<FetchResponse> => ({ status, url: r.url, headers: {}, setCookies: [], text }), async () => assert.fail());
 };
+const flushed = () => new Promise((r) => setImmediate(r));
 const kindOf = (e: unknown) => (e as { kind: string }).kind;
 
 test("http.get maps statuses and challenges to flow errors", async () => {
@@ -123,12 +124,29 @@ test("xor.xorBase64 undoes a repeating-key XOR", () => {
 });
 
 test("media helpers: tmdbPath, fulfilled, stringHeaders", async () => {
+  respond(200);
   assert.equal(tmdbPath({ kind: "movie", tmdb: 603, title: "x" }), "movie/603");
   assert.equal(tmdbPath({ kind: "episode", tmdb: 1399, title: "x", season: 1, episode: 2 }), "tv/1399/1/2");
   assert.deepEqual(await fulfilled([Promise.resolve(1), Promise.reject(new Error("a")), Promise.resolve(3)]), [1, 3]);
   await assert.rejects(fulfilled([Promise.reject(new Error("first")), Promise.reject(new Error("second"))]), /first/);
   assert.deepEqual(stringHeaders({ Referer: "r", Connection: "c", n: 1, e: "" }, ["Connection"]), { Referer: "r" });
   assert.deepEqual(stringHeaders(null), {});
+});
+
+test("media.fulfilled stops waiting for hung servers at the cut-off", async (t) => {
+  respond(200);
+  t.mock.timers.enable({ apis: ["setTimeout"] });
+  const hung = new Promise<number>(() => {});
+  const first = fulfilled([hung, Promise.resolve(2)]);
+  await flushed();
+  t.mock.timers.tick(6000);
+  assert.deepEqual(await first, [2]);
+  let answer = (_: number) => {};
+  const late = fulfilled([hung, new Promise<number>((r) => (answer = r))]);
+  await flushed();
+  t.mock.timers.tick(6000);
+  answer(3);
+  assert.deepEqual(await late, [3], "after the cut-off, the first to answer");
 });
 
 test("gcm.gcmOpen reads iv12 ‖ ct ‖ tag16", async () => {

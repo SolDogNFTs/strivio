@@ -3,7 +3,7 @@ import type { Provider, Stream } from "@flow-ext/types";
 import { get } from "../../../lib/http.ts";
 import { langCode } from "../../../lib/lang.ts";
 import { parseJson } from "../../../lib/json.ts";
-import { tmdbPath } from "../../../lib/media.ts";
+import { fulfilled, tmdbPath } from "../../../lib/media.ts";
 import { toStream } from "../../../lib/streams.ts";
 import { toSubtitle } from "../../../lib/subs.ts";
 
@@ -23,19 +23,21 @@ export default {
     const t = q.t;
     if (!t || !servers.length) throw flow.error.notFound();
     const qs = new URLSearchParams({ type: q.type ?? "", id: q.id ?? "", s: String(q.s ?? 0), e: String(q.e ?? 0), t });
-    const json = <T>(url: string) => get(url, { headers }).then((r) => parseJson<T>(r.text, "videm api")).catch(() => undefined);
-    const [subs, ...plays] = await Promise.all([
-      json<{ subs?: Array<{ label?: string; ref?: string }> }>(`${base}/api.php?a=subs&${qs}`),
-      ...servers.map((s) => json<{ url?: unknown; type?: unknown }>(`${base}/api.php?${new URLSearchParams({ a: "play", ref: s.ref!, t })}`)),
+    const json = <T>(url: string) => get(url, { headers }).then((r) => parseJson<T>(r.text, "videm api"));
+    const [subs, plays] = await Promise.all([
+      json<{ subs?: Array<{ label?: string; ref?: string }> }>(`${base}/api.php?a=subs&${qs}`).catch(() => undefined),
+      fulfilled(
+        servers.map(async (server) => {
+          const play = await json<{ url?: unknown; type?: unknown }>(`${base}/api.php?${new URLSearchParams({ a: "play", ref: server.ref!, t })}`);
+          if (typeof play.url !== "string") throw flow.error.notFound();
+          return { server, url: play.url, kind: play.type === "mp4" ? ("mp4" as const) : ("hls" as const) };
+        }),
+      ),
     ]);
     const subtitles = (subs?.subs ?? []).flatMap((s) => (s.ref ? [toSubtitle(`${base}/api.php?a=sub&ref=${encodeURIComponent(s.ref)}`, s.label)] : []));
-    const streams = plays.flatMap((play, i): Stream[] => {
-      if (typeof play?.url !== "string") return [];
-      const lang = typeof servers[i].lang === "string" ? langCode(servers[i].lang) : undefined;
-      const kind = play.type === "mp4" ? "mp4" : "hls";
-      return [toStream(new URL(play.url, base).href, { label: servers[i].name ?? "Videm", kind, headers, subtitles, audioLangs: lang ? [lang] : [] })];
+    return plays.map(({ server, url, kind }): Stream => {
+      const lang = typeof server.lang === "string" ? langCode(server.lang) : undefined;
+      return toStream(new URL(url, base).href, { label: server.name ?? "Videm", kind, headers, subtitles, audioLangs: lang ? [lang] : [] });
     });
-    if (!streams.length) throw flow.error.notFound();
-    return streams;
   },
 } satisfies Provider;

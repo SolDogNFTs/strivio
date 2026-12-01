@@ -106,6 +106,9 @@ export type Playback = {
 // A skippable part of the video, as the player site marks it.
 export type Skip = { kind: "intro" | "outro" | "recap"; startMs: number; endMs: number };
 
+// A separate full-length audio file (or audio playlist) the player plays in sync with the video.
+export type AudioTrack = { url: string; lang?: string };
+
 export type Stream = {
   url: string;
   kind: "hls" | "dash" | "mp4";
@@ -113,6 +116,8 @@ export type Stream = {
   height?: number;
   sizeBytes?: number;
   audioLangs?: string[];
+  // Extra audio beyond the muxed track(s) that `audioLangs` describes; fetched with the same `headers`.
+  audioTracks?: AudioTrack[];
   headers?: Record<string, string>;
   subtitles?: Subtitle[];
   expiresAtMs?: number;

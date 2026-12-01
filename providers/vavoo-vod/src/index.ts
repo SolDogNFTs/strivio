@@ -15,7 +15,8 @@ export default {
     const res = await get(`${flow.config("base_url")}/vod/source/${id}.json`);
     const items = parseJson<{ sources?: Item[] }>(res.text, "vavoo sources").sources;
     const sources = (items ?? []).flatMap((s): Source[] => {
-      if (!s.url?.startsWith("https://")) return [];
+      // Dood's CDN sends ~30 KB/s per connection, too slow for any player to start.
+      if (!s.url?.startsWith("https://") || new URL(s.url).hostname.startsWith("dood.")) return [];
       const src: Source = { url: s.url, label: `Vavoo ${s.name ?? ""} ${s.quality ?? ""}`.trim() };
       const langs = (Array.isArray(s.languages) ? s.languages : []).flatMap((l) => (typeof l === "string" && langCode(l)) || []);
       if (langs.length) src.audioLangs = langs;

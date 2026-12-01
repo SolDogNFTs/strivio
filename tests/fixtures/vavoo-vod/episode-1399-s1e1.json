@@ -27,13 +27,6 @@
   ],
   "expect": [
     {
-      "url": "https://dood.to/d/354oblvbeox2",
-      "label": "Vavoo Server A1 HD",
-      "audioLangs": [
-        "de"
-      ]
-    },
-    {
       "url": "https://filemoon.to/d/920tslu253fi",
       "label": "Vavoo Server Z1 HD",
       "audioLangs": [
@@ -43,20 +36,6 @@
     {
       "url": "https://voe.sx/c3rsdieoidmj",
       "label": "Vavoo Server C1",
-      "audioLangs": [
-        "de"
-      ]
-    },
-    {
-      "url": "https://dood.yt/w/R7JLwNkypC",
-      "label": "Vavoo Server B1",
-      "audioLangs": [
-        "de"
-      ]
-    },
-    {
-      "url": "https://dood.to/e/7xy9uv43g4nc",
-      "label": "Vavoo Server A1 HD",
       "audioLangs": [
         "de"
       ]
@@ -76,41 +55,6 @@
       ]
     },
     {
-      "url": "https://dood.yt/w/XGqD3krcEL",
-      "label": "Vavoo Server B1 2160p",
-      "audioLangs": [
-        "de"
-      ]
-    },
-    {
-      "url": "https://dood.to/e/csgait03qjn5",
-      "label": "Vavoo Server A1 HD",
-      "audioLangs": [
-        "en"
-      ]
-    },
-    {
-      "url": "https://dood.yt/w/Y0pifzIsEp",
-      "label": "Vavoo Server B1 2160p",
-      "audioLangs": [
-        "en"
-      ]
-    },
-    {
-      "url": "https://dood.yt/w/dDxizYoQ2A",
-      "label": "Vavoo Server B1 2160p",
-      "audioLangs": [
-        "en"
-      ]
-    },
-    {
-      "url": "https://dood.yt/w/6MqW7MZQsk",
-      "label": "Vavoo Server B1 1080p",
-      "audioLangs": [
-        "en"
-      ]
-    },
-    {
       "url": "https://voe.sx/e/f3fqk8fxyljb",
       "label": "Vavoo Server C1",
       "audioLangs": [
@@ -118,22 +62,8 @@
       ]
     },
     {
-      "url": "https://dood.to/e/bu8l5ohav5ci",
-      "label": "Vavoo Server A1",
-      "audioLangs": [
-        "fr"
-      ]
-    },
-    {
       "url": "https://voe.sx/e/4aqupiglvpks",
       "label": "Vavoo Server C1",
-      "audioLangs": [
-        "fr"
-      ]
-    },
-    {
-      "url": "https://dood.to/e/zhx23d77gblt",
-      "label": "Vavoo Server A1",
       "audioLangs": [
         "fr"
       ]

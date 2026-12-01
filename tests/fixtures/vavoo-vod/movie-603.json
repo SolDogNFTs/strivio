@@ -32,13 +32,6 @@
   ],
   "expect": [
     {
-      "url": "https://dood.to/e/kcgfx3zmb59l",
-      "label": "Vavoo Server A1 HD",
-      "audioLangs": [
-        "de"
-      ]
-    },
-    {
       "url": "https://supervideo.cc/e/xv7aaegss8c0",
       "label": "Vavoo Server M2",
       "audioLangs": [
@@ -57,62 +50,6 @@
       "label": "Vavoo Server C1",
       "audioLangs": [
         "de"
-      ]
-    },
-    {
-      "url": "https://dood.yt/w/ixrhufopZu",
-      "label": "Vavoo Server B1",
-      "audioLangs": [
-        "de"
-      ]
-    },
-    {
-      "url": "https://dood.to/d/99tt0bu2oqta",
-      "label": "Vavoo Server A1 HD",
-      "audioLangs": [
-        "de"
-      ]
-    },
-    {
-      "url": "https://dood.yt/w/B6nEhbJXeA",
-      "label": "Vavoo Server B1 800p",
-      "audioLangs": [
-        "de"
-      ]
-    },
-    {
-      "url": "https://dood.to/d/abuak7j0dc9o",
-      "label": "Vavoo Server A1 HD",
-      "audioLangs": [
-        "de"
-      ]
-    },
-    {
-      "url": "https://dood.yt/w/xQZoAsamAl",
-      "label": "Vavoo Server B1 800p",
-      "audioLangs": [
-        "de"
-      ]
-    },
-    {
-      "url": "https://dood.to/d/2c56n0at3evo",
-      "label": "Vavoo Server A1 HD",
-      "audioLangs": [
-        "de"
-      ]
-    },
-    {
-      "url": "https://dood.yt/w/PbO1pTbn4h",
-      "label": "Vavoo Server B1 800p",
-      "audioLangs": [
-        "en"
-      ]
-    },
-    {
-      "url": "https://dood.yt/w/va1WBJWfLu",
-      "label": "Vavoo Server B1 800p",
-      "audioLangs": [
-        "en"
       ]
     }
   ]

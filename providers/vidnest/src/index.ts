@@ -33,12 +33,13 @@ function decode(text: string): Body {
 const lang = (i: Item | null, l: string) => typeof i?.language === "string" && i.language.toLowerCase() === l.toLowerCase();
 const list = <T>(v: unknown): Array<T | null> => (Array.isArray(v) ? v : []);
 
-// Sigma lists LS-25 and GS-25 and the site plays GS-25; other stream lists prefer English, then Original.
+// Sigma lists LS-25 and GS-25 and the site plays GS-25; Alfa plays only Original or Multi; others prefer English, then Original.
+const PREFS: Record<string, string[]> = { Sigma: ["GS-25", "English", "EN", "Original"], Alfa: ["Original", "Multi"] };
+
 function pick(server: string, b: Body): Item | undefined {
   if (typeof b.url === "string") return b;
   const streams = list<Item>(b.streams);
-  const prefs = server === "Sigma" ? ["GS-25", "English", "EN", "Original"] : ["English", "EN", "Original"];
-  for (const p of prefs) {
+  for (const p of PREFS[server] ?? ["English", "EN", "Original"]) {
     const hit = streams.find((s) => lang(s, p));
     if (hit) return hit;
   }
@@ -58,14 +59,20 @@ export default {
         const res = await get(`${flow.config("base_url")}/${endpoint}/${path}?_n=${nonce()}`, { headers: { Referer: `${site}/`, Origin: site } });
         const body = decode(res.text);
         const item = pick(name, body);
-        if (typeof item?.url !== "string" || !/^https?:\/\//.test(item.url)) throw flow.error.notFound();
+        // Alfa answers with paths that the site's player serves from its proxies, picking them in turn.
+        const proxies = flow.config("alfa_proxies")!.split(",");
+        let proxy = 0;
+        const absolute = (u: string) => (/^https?:\/\//.test(u) ? u : name === "Alfa" && u.startsWith("/") ? `${proxies[proxy++ % proxies.length]}${u}` : undefined);
+        const url = typeof item?.url === "string" && absolute(item.url);
+        if (!item || !url) throw flow.error.notFound();
         // Connection is hop-by-hop, not a header the player can forward per request.
         const headers = stringHeaders(item.headers, ["Connection"]);
-        const subtitles = list<{ url?: unknown; lang?: unknown }>(body.subtitles).flatMap((s) =>
-          typeof s?.url === "string" ? [toSubtitle(s.url, typeof s.lang === "string" ? s.lang : undefined)] : [],
-        );
+        const subtitles = list<{ url?: unknown; lang?: unknown }>(body.subtitles).flatMap((s) => {
+          const sub = typeof s?.url === "string" && absolute(s.url);
+          return sub ? [toSubtitle(sub, typeof s?.lang === "string" ? s.lang : undefined)] : [];
+        });
         const hls = body.hls === true || item.type === "hls";
-        return toStream(item.url, {
+        return toStream(url, {
           label: `Vidnest ${name}`,
           kind: hls ? "hls" : item.type === "mp4" ? "mp4" : undefined,
           headers: Object.keys(headers).length ? headers : undefined,

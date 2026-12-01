@@ -114,6 +114,480 @@
       }
     },
     {
+      "url": "https://vidrift-cf.money-2.workers.dev/hls/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvb3Jpb24vNzg2Nzk0YmEyNzEyNWRjZjc1ZTA2ZjIzM2U5NTc2YzUvbWFzdGVyLm0zdTgiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9LCJtIjp7ImsiOiJ0diIsImlkIjoiMTM5OSIsInMiOjEsImUiOjEsImwiOiJPcmlnaW5hbCJ9fQ/master.m3u8",
+      "kind": "hls",
+      "label": "Vidnest Alfa",
+      "subtitles": [
+        {
+          "url": "https://vidrift-cf.money-3.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2VuIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "English",
+          "lang": "en"
+        },
+        {
+          "url": "https://vidrift-cf.money-4.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2VuLTIiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "English 2",
+          "lang": "en"
+        },
+        {
+          "url": "https://vidrift-cf.money-6.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2VuLTMiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "English 3",
+          "lang": "en"
+        },
+        {
+          "url": "https://vidrift-cf.money-10.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2FyIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Arabic",
+          "lang": "ar"
+        },
+        {
+          "url": "https://vidrift-cf.money-11.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2FyLTIiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Arabic 2",
+          "lang": "ar"
+        },
+        {
+          "url": "https://vidrift-cf.money-12.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2FyLTMiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Arabic 3",
+          "lang": "ar"
+        },
+        {
+          "url": "https://vidrift-cf.money-13.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Bulgarian",
+          "lang": "bg"
+        },
+        {
+          "url": "https://vidrift-cf.money-2.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyLTIiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Bulgarian 2",
+          "lang": "bg"
+        },
+        {
+          "url": "https://vidrift-cf.money-3.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyLTMiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Bulgarian 3",
+          "lang": "bg"
+        },
+        {
+          "url": "https://vidrift-cf.money-4.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gzIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Croatian",
+          "lang": "hr"
+        },
+        {
+          "url": "https://vidrift-cf.money-6.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gzLTIiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Croatian 2",
+          "lang": "hr"
+        },
+        {
+          "url": "https://vidrift-cf.money-10.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gzLTMiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Croatian 3",
+          "lang": "hr"
+        },
+        {
+          "url": "https://vidrift-cf.money-11.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2NzIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Czech",
+          "lang": "cs"
+        },
+        {
+          "url": "https://vidrift-cf.money-12.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2NzLTIiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Czech 2",
+          "lang": "cs"
+        },
+        {
+          "url": "https://vidrift-cf.money-13.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2NzLTMiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Czech 3",
+          "lang": "cs"
+        },
+        {
+          "url": "https://vidrift-cf.money-2.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3g1IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Danish",
+          "lang": "da"
+        },
+        {
+          "url": "https://vidrift-cf.money-3.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3g1LTIiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Danish 2",
+          "lang": "da"
+        },
+        {
+          "url": "https://vidrift-cf.money-4.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3g2IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Dutch",
+          "lang": "nl"
+        },
+        {
+          "url": "https://vidrift-cf.money-6.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3g2LTIiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Dutch 2",
+          "lang": "nl"
+        },
+        {
+          "url": "https://vidrift-cf.money-10.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3g3IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Estonian",
+          "lang": "et"
+        },
+        {
+          "url": "https://vidrift-cf.money-11.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3g4IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Finnish",
+          "lang": "fi"
+        },
+        {
+          "url": "https://vidrift-cf.money-12.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3g4LTIiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Finnish 2",
+          "lang": "fi"
+        },
+        {
+          "url": "https://vidrift-cf.money-13.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3g4LTMiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Finnish 3",
+          "lang": "fi"
+        },
+        {
+          "url": "https://vidrift-cf.money-2.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2ZyIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "French",
+          "lang": "fr"
+        },
+        {
+          "url": "https://vidrift-cf.money-3.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2ZyLTIiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "French 2",
+          "lang": "fr"
+        },
+        {
+          "url": "https://vidrift-cf.money-4.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2ZyLTMiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "French 3",
+          "lang": "fr"
+        },
+        {
+          "url": "https://vidrift-cf.money-6.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxMCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Greek",
+          "lang": "el"
+        },
+        {
+          "url": "https://vidrift-cf.money-10.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxMC0yIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Greek 2",
+          "lang": "el"
+        },
+        {
+          "url": "https://vidrift-cf.money-11.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxMC0zIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Greek 3",
+          "lang": "el"
+        },
+        {
+          "url": "https://vidrift-cf.money-12.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxMSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Hebrew",
+          "lang": "he"
+        },
+        {
+          "url": "https://vidrift-cf.money-13.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxMS0yIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Hebrew 2",
+          "lang": "he"
+        },
+        {
+          "url": "https://vidrift-cf.money-2.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxMS0zIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Hebrew 3",
+          "lang": "he"
+        },
+        {
+          "url": "https://vidrift-cf.money-3.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxMiIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Hungarian",
+          "lang": "hu"
+        },
+        {
+          "url": "https://vidrift-cf.money-4.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxMi0yIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Hungarian 2",
+          "lang": "hu"
+        },
+        {
+          "url": "https://vidrift-cf.money-6.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxMi0zIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Hungarian 3",
+          "lang": "hu"
+        },
+        {
+          "url": "https://vidrift-cf.money-10.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxMyIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Icelandic",
+          "lang": "is"
+        },
+        {
+          "url": "https://vidrift-cf.money-11.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxNCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Indonesian",
+          "lang": "id"
+        },
+        {
+          "url": "https://vidrift-cf.money-12.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2l0IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Italian",
+          "lang": "it"
+        },
+        {
+          "url": "https://vidrift-cf.money-13.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2l0LTIiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Italian 2",
+          "lang": "it"
+        },
+        {
+          "url": "https://vidrift-cf.money-2.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2l0LTMiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Italian 3",
+          "lang": "it"
+        },
+        {
+          "url": "https://vidrift-cf.money-3.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxNiIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Latvian",
+          "lang": "lv"
+        },
+        {
+          "url": "https://vidrift-cf.money-4.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxNyIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Lithuanian",
+          "lang": "lt"
+        },
+        {
+          "url": "https://vidrift-cf.money-6.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxOCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Macedonian",
+          "lang": "mk"
+        },
+        {
+          "url": "https://vidrift-cf.money-10.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gxOSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Malayalam"
+        },
+        {
+          "url": "https://vidrift-cf.money-11.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyMCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Norwegian",
+          "lang": "nb"
+        },
+        {
+          "url": "https://vidrift-cf.money-12.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyMC0yIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Norwegian 2",
+          "lang": "nb"
+        },
+        {
+          "url": "https://vidrift-cf.money-13.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3BsIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Polish",
+          "lang": "pl"
+        },
+        {
+          "url": "https://vidrift-cf.money-2.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3BsLTIiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Polish 2",
+          "lang": "pl"
+        },
+        {
+          "url": "https://vidrift-cf.money-3.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3BsLTMiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Polish 3",
+          "lang": "pl"
+        },
+        {
+          "url": "https://vidrift-cf.money-4.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3B0IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Portuguese",
+          "lang": "pt"
+        },
+        {
+          "url": "https://vidrift-cf.money-6.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3B0LTIiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Portuguese 2",
+          "lang": "pt"
+        },
+        {
+          "url": "https://vidrift-cf.money-10.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3B0LTMiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Portuguese 3",
+          "lang": "pt"
+        },
+        {
+          "url": "https://vidrift-cf.money-11.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyMyIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Portuguese (BR)",
+          "lang": "pt"
+        },
+        {
+          "url": "https://vidrift-cf.money-12.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyMy0yIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Portuguese (BR) 2",
+          "lang": "pt"
+        },
+        {
+          "url": "https://vidrift-cf.money-13.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyMy0zIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Portuguese (BR) 3",
+          "lang": "pt"
+        },
+        {
+          "url": "https://vidrift-cf.money-2.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyNCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Romanian",
+          "lang": "ro"
+        },
+        {
+          "url": "https://vidrift-cf.money-3.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyNC0yIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Romanian 2",
+          "lang": "ro"
+        },
+        {
+          "url": "https://vidrift-cf.money-4.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyNC0zIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Romanian 3",
+          "lang": "ro"
+        },
+        {
+          "url": "https://vidrift-cf.money-6.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyNSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Russian",
+          "lang": "ru"
+        },
+        {
+          "url": "https://vidrift-cf.money-10.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyNS0yIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Russian 2",
+          "lang": "ru"
+        },
+        {
+          "url": "https://vidrift-cf.money-11.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyNS0zIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Russian 3",
+          "lang": "ru"
+        },
+        {
+          "url": "https://vidrift-cf.money-12.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyNiIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Serbian",
+          "lang": "sr"
+        },
+        {
+          "url": "https://vidrift-cf.money-13.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyNi0yIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Serbian 2",
+          "lang": "sr"
+        },
+        {
+          "url": "https://vidrift-cf.money-2.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyNi0zIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Serbian 3",
+          "lang": "sr"
+        },
+        {
+          "url": "https://vidrift-cf.money-3.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3NrIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Slovak",
+          "lang": "sk"
+        },
+        {
+          "url": "https://vidrift-cf.money-4.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyOCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Slovene",
+          "lang": "sl"
+        },
+        {
+          "url": "https://vidrift-cf.money-6.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyOSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Slovenian",
+          "lang": "sl"
+        },
+        {
+          "url": "https://vidrift-cf.money-10.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyOS0yIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Slovenian 2",
+          "lang": "sl"
+        },
+        {
+          "url": "https://vidrift-cf.money-11.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gyOS0zIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Slovenian 3",
+          "lang": "sl"
+        },
+        {
+          "url": "https://vidrift-cf.money-12.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2VzIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Spanish",
+          "lang": "es"
+        },
+        {
+          "url": "https://vidrift-cf.money-13.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2VzLTIiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Spanish 2",
+          "lang": "es"
+        },
+        {
+          "url": "https://vidrift-cf.money-2.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL2VzLTMiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Spanish 3",
+          "lang": "es"
+        },
+        {
+          "url": "https://vidrift-cf.money-3.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gzMSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Swedish",
+          "lang": "sv"
+        },
+        {
+          "url": "https://vidrift-cf.money-4.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gzMS0yIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Swedish 2",
+          "lang": "sv"
+        },
+        {
+          "url": "https://vidrift-cf.money-6.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3gzMiIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcmlmdC5uZXQvIn19",
+          "format": "vtt",
+          "label": "Tamil",
+          "lang": "ta"
+        },
+        {
+          "url": "https://vidrift-cf.money-10.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3RyIiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyaWZ0Lm5ldC8ifX0",
+          "format": "vtt",
+          "label": "Turkish",
+          "lang": "tr"
+        },
+        {
+          "url": "https://vidrift-cf.money-11.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3RyLTIiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Turkish 2",
+          "lang": "tr"
+        },
+        {
+          "url": "https://vidrift-cf.money-12.workers.dev/sub/eyJ1IjoiaHR0cHM6Ly9lbWJlZC52aWRyaWZ0Lm5ldC9hcGkvc3VidGl0bGVzL3R2LzEzOTkvMS8xL3RyLTMiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJpZnQubmV0LyJ9fQ",
+          "format": "vtt",
+          "label": "Turkish 3",
+          "lang": "tr"
+        }
+      ]
+    },
+    {
       "url": "https://ss-cf.money-10.workers.dev/hls/eyJ2IjpbeyJ1IjoiaHR0cHM6Ly9wcm9tb3gudmlkbmVzdC5mdW4vbW92eS9wbC9leUoxSWpvaWFIUjBjSE02THk5dGIyOXVMbWR2YkdSbGJtdHBkR1V1ZEc5d0wzWmtMMVV5Y0VsVFJVWjVUVmhTY2xkSVZrWk9SMUp2WXpCYVJGWXphM2xWVkhCRVlUSjBlRk13VG14V1ZFVXlUVVZOZDFWV2J6Uk5NVkUwVkZVeFZrMUdhRlZXTUVaQ1RWZFdTMWxwTUROYVNFNHdWbGR3Y1dKRWFFb3ZhVzVrWlhndGN6SXhOakJ3TFhZeExXRXhMbTB6ZFRnX2N6MXpNUzR4TnprMU9USXlOakkwTGpRdVIyRTBiemRSWkZCWGFYQllOWEZ2VTJoaVQwRmtRaUlzSW1VaU9qRXhNU3dpZUNJNk1UYzVOVGt3T0RJeU5IMCIsInEiOiIyMTYwcCJ9LHsidSI6Imh0dHBzOi8vcHJvbW94LnZpZG5lc3QuZnVuL21vdnkvcGwvZXlKMUlqb2lhSFIwY0hNNkx5OXRiMjl1TG1kdmJHUmxibXRwZEdVdWRHOXdMM1prTDFVeWNFbFRSVVo1VFZoU2NsZElWa1pPUjFKdll6QmFSRll6YTNsVlZIQkVZVEowZUZNd1RteFdWRVV5VFVWTmQxVldielJOTVZFMFZGVXhWazFHYUZWV01FWkNUVmRXUzFscE1ETmFTRTR3Vmxkd2NXSkVhRW92YVc1a1pYZ3RjekV3T0RCd0xYWXhMV0V4TG0wemRUZ19jejF6TVM0eE56azFPVEl5TmpJMExqUXVSMkUwYnpkUlpGQlhhWEJZTlhGdlUyaGlUMEZrUWlJc0ltVWlPakV4TVN3aWVDSTZNVGM1TlRrd09ESXlOSDAiLCJxIjoiMTA4MHAifSx7InUiOiJodHRwczovL3Byb21veC52aWRuZXN0LmZ1bi9tb3Z5L3BsL2V5SjFJam9pYUhSMGNITTZMeTl0YjI5dUxtZHZiR1JsYm10cGRHVXVkRzl3TDNaa0wxVXljRWxUUlVaNVRWaFNjbGRJVmtaT1IxSnZZekJhUkZZemEzbFZWSEJFWVRKMGVGTXdUbXhXVkVVeVRVVk5kMVZXYnpSTk1WRTBWRlV4VmsxR2FGVldNRVpDVFZkV1MxbHBNRE5hU0U0d1ZsZHdjV0pFYUVvdmFXNWtaWGd0Y3pjeU1IQXRkakV0WVRFdWJUTjFPRDl6UFhNeExqRTNPVFU1TWpJMk1qUXVOQzVIWVRSdk4xRmtVRmRwY0ZnMWNXOVRhR0pQUVdSQ0lpd2laU0k2TVRFeExDSjRJam94TnprMU9UQTRNakkwZlEiLCJxIjoiNzIwcCJ9LHsidSI6Imh0dHBzOi8vcHJvbW94LnZpZG5lc3QuZnVuL21vdnkvcGwvZXlKMUlqb2lhSFIwY0hNNkx5OXRiMjl1TG1kdmJHUmxibXRwZEdVdWRHOXdMM1prTDFVeWNFbFRSVVo1VFZoU2NsZElWa1pPUjFKdll6QmFSRll6YTNsVlZIQkVZVEowZUZNd1RteFdWRVV5VFVWTmQxVldielJOTVZFMFZGVXhWazFHYUZWV01FWkNUVmRXUzFscE1ETmFTRTR3Vmxkd2NXSkVhRW92YVc1a1pYZ3RjelE0TUhBdGRqRXRZVEV1YlROMU9EOXpQWE14TGpFM09UVTVNakkyTWpRdU5DNUhZVFJ2TjFGa1VGZHBjRmcxY1c5VGFHSlBRV1JDSWl3aVpTSTZNVEV4TENKNElqb3hOemsxT1RBNE1qSTBmUSIsInEiOiI0ODBwIn1dLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3d3dy5tb3Z5LnN4LyJ9fQ/master.m3u8",
       "kind": "hls",
       "label": "Vidnest Beta"

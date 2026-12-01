@@ -9,6 +9,7 @@
   "config": {
     "base_url": "https://promox.vidnest.fun",
     "site_url": "https://vidnest.fun",
+    "alfa_proxies": "https://vidrift-cf.money-2.workers.dev,https://vidrift-cf.money-3.workers.dev,https://vidrift-cf.money-4.workers.dev,https://vidrift-cf.money-6.workers.dev,https://vidrift-cf.money-10.workers.dev,https://vidrift-cf.money-11.workers.dev,https://vidrift-cf.money-12.workers.dev,https://vidrift-cf.money-13.workers.dev",
     "secret": "K3p8vQ2mX9rL5wZ0fN7bG1sH4tJ6dC9_y8S3wM1nQ5pL2"
   }
 }

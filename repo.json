@@ -25,6 +25,11 @@
       "hosts": [
         "doramasflix.in"
       ]
+    },
+    "dev.strivio.extractor.voe": {
+      "hosts": [
+        "loritrainingstate.com"
+      ]
     }
   }
 }

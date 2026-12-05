@@ -30,6 +30,18 @@
       "hosts": [
         "loritrainingstate.com"
       ]
+    },
+    "dev.strivio.provider.megakino": {
+      "base_url": "https://megakino31.com",
+      "hosts": [
+        "megakino31.com"
+      ]
+    },
+    "dev.strivio.provider.seriesflix": {
+      "base_url": "https://seriesflixhd.digital",
+      "hosts": [
+        "seriesflixhd.digital"
+      ]
     }
   }
 }

@@ -28,7 +28,8 @@
     },
     "dev.strivio.extractor.voe": {
       "hosts": [
-        "loritrainingstate.com"
+        "loritrainingstate.com",
+        "juliaeachsomeone.com"
       ]
     },
     "dev.strivio.provider.megakino": {

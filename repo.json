@@ -29,7 +29,8 @@
     "dev.strivio.extractor.voe": {
       "hosts": [
         "loritrainingstate.com",
-        "juliaeachsomeone.com"
+        "juliaeachsomeone.com",
+        "allisonargueworker.com"
       ]
     },
     "dev.strivio.provider.megakino": {
@@ -40,9 +41,10 @@
       ]
     },
     "dev.strivio.provider.seriesflix": {
-      "base_url": "https://seriesflixhd.digital",
+      "base_url": "https://seriesflixhd.homes",
       "hosts": [
-        "seriesflixhd.digital"
+        "seriesflixhd.digital",
+        "seriesflixhd.homes"
       ]
     },
     "dev.strivio.provider.vidflix": {

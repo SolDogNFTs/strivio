@@ -15,9 +15,10 @@
       ]
     },
     "dev.strivio.provider.frenchstream": {
-      "base_url": "https://fs3.site",
+      "base_url": "https://fs11.site",
       "hosts": [
-        "fs3.site"
+        "fs3.site",
+        "fs11.site"
       ]
     },
     "dev.strivio.provider.doramasflix": {

@@ -53,6 +53,11 @@
       "hosts": [
         "vidflix.club"
       ]
+    },
+    "dev.strivio.extractor.filemoon": {
+      "hosts": [
+        "bxpway.org"
+      ]
     }
   }
 }

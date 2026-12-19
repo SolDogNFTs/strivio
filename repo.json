@@ -35,10 +35,11 @@
       ]
     },
     "dev.strivio.provider.megakino": {
-      "base_url": "https://megakino32.com",
+      "base_url": "https://megakino33.com",
       "hosts": [
         "megakino31.com",
-        "megakino32.com"
+        "megakino32.com",
+        "megakino33.com"
       ]
     },
     "dev.strivio.provider.seriesflix": {

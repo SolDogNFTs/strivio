@@ -15,10 +15,11 @@
       ]
     },
     "dev.strivio.provider.frenchstream": {
-      "base_url": "https://fs11.site",
+      "base_url": "https://fs2.site",
       "hosts": [
         "fs3.site",
-        "fs11.site"
+        "fs11.site",
+        "fs2.site"
       ]
     },
     "dev.strivio.provider.doramasflix": {

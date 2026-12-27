@@ -62,6 +62,12 @@
         "bxpway.org",
         "ahetxy.org"
       ]
+    },
+    "dev.strivio.provider.animeunity": {
+      "base_url": "https://animeunity.cv",
+      "hosts": [
+        "animeunity.cv"
+      ]
     }
   }
 }

@@ -65,7 +65,7 @@
       ]
     },
     "dev.strivio.provider.animeunity": {
-      "base_url": "https://animeunity.cv",
+      "base_url": "https://animeunity.cx",
       "hosts": [
         "animeunity.cv"
       ]
